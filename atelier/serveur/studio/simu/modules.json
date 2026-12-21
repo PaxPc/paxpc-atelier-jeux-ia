@@ -1,0 +1,110 @@
+[
+ {
+  "id": "01-socle",
+  "titre": "Socle",
+  "resume": "HDRI locaux, PBR, chargement, AO+bloom+ACES+FXAA, pause et ombre suiveuse. Chaîne cinéma de la bibliothèque (SSR, rayons, perspective aérienne, nuages, flou, LUT, grain), cascades d'ombres, ciels 4K : À GARDER.",
+  "depend_de": [],
+  "personnaliser": "NUIT_AU_DEPART, teintes et HDRI ; garder chargement, post-traitement et planchers nocturnes."
+ },
+ {
+  "id": "02-circuit",
+  "titre": "Circuit",
+  "resume": "Asphalte PBR photo, terrain à mélange altitude/pente, rails, grille et portique à deux faces. Route réaliste de la bibliothèque (asphalte photo, trajectoire gommée, vibreurs en relief, accotements fondus).",
+  "depend_de": [
+   "01-socle"
+  ],
+  "personnaliser": "RAYONS (la forme du plan s'obtient UNIQUEMENT par ces 9 rayons autour du centre : creux = rayon plus petit ; ne réécris jamais pts, rubanPiste ni la ligne droite), HAUTEURS, noms des textures du catalogue et panneaux ; garder les cartes normales/ORM et les UV."
+ },
+ {
+  "id": "03-voiture",
+  "titre": "Voiture",
+  "resume": "Voiture glTF générée (FLUX.2 klein + TRELLIS.2), peinture vernie, roues aux moyeux ; physique complète inchangée.",
+  "depend_de": [
+   "01-socle",
+   "02-circuit"
+  ],
+  "personnaliser": "Nom et caractère de la voiture ; garder chargerVoiture, quatre roues glTF, dimensions réelles et physique."
+ },
+ {
+  "id": "04-cameras",
+  "titre": "Caméras",
+  "resume": "Poursuite amortie et vue capot par C.",
+  "depend_de": [
+   "03-voiture"
+  ],
+  "personnaliser": "Recul et hauteur de la poursuite."
+ },
+ {
+  "id": "05-hud",
+  "titre": "Instruments",
+  "resume": "Compteur et compte-tours dessinés, rapport et bandeau de course.",
+  "depend_de": [
+   "03-voiture"
+  ],
+  "personnaliser": "Accent, marque, typographie système et habillage des cadrans."
+ },
+ {
+  "id": "06-tours",
+  "titre": "Tours",
+  "resume": "Progression et chronométrage protégés par le passage à mi-course.",
+  "depend_de": [
+   "02-circuit",
+   "03-voiture",
+   "05-hud"
+  ],
+  "personnaliser": "Texte des annonces ; conserver le comptage et la synchronisation debug."
+ },
+ {
+  "id": "07-adversaires",
+  "titre": "Adversaires",
+  "resume": "Quatre modèles glTF et caractères distincts : rythme, freinage, corde, erreurs et dépassements dans creerPilotesIA ; joueur soumis à la vraie physique.",
+  "depend_de": [
+   "02-circuit",
+   "03-voiture",
+   "06-tours"
+  ],
+  "personnaliser": "Noms et couleurs des pilotes, modèles _hd distincts du catalogue ; conserver toutes les valeurs de conduite de PROFILS_PILOTES et l'appel RESSOURCES.creerPilotesIA. Ne pas uniformiser les profils ni réécrire leur conduite. Livrées blanches par défaut."
+ },
+ {
+  "id": "08-course",
+  "titre": "Course",
+  "resume": "Menu, grille, décompte et classement final complet.",
+  "depend_de": [
+   "05-hud",
+   "06-tours",
+   "07-adversaires"
+  ],
+  "personnaliser": "TITRE, nom du joueur et présentation des écrans."
+ },
+ {
+  "id": "09-ambiance",
+  "titre": "Ambiance",
+  "resume": "7 500 arbres de 19 à 29 m, 62 160 plantes/rochers instanciés, LOD/imposteurs, montagnes PBR, heure et phares.",
+  "depend_de": [
+   "02-circuit",
+   "03-voiture"
+  ],
+  "personnaliser": "Espèces selon le thème, densités, HEURE_DEPART (coucher du soleil doré = 17,3 ; DUREE_JOUR reste >= 14 400 s pour que la course garde sa lumière) ; garder au moins 7 500 arbres d'au moins 12 m et 52 000 petites plantes, les distances de placement (lisière épaisse, bois, pentes), HDRI et lumières nocturnes. METEO_PLUIE = 0 sauf si la demande parle de pluie."
+ },
+ {
+  "id": "10-sons",
+  "titre": "Sons",
+  "resume": "Moteurs OGG charge/levée, deux micros, adversaires HRTF, foule, vent, chocs et limiteur.",
+  "depend_de": [
+   "03-voiture",
+   "08-course"
+  ],
+  "personnaliser": "Volume et noms OGG du catalogue ; garder fondu régime, HRTF et geste initial, aucun son synthétique."
+ },
+ {
+  "id": "11-finition",
+  "titre": "Finition",
+  "resume": "Traces, fumée et poussière à fondu, gravillons instanciés, mini-carte et FOV. Traces de pneus et fumée de la bibliothèque, pour toutes les voitures.",
+  "depend_de": [
+   "02-circuit",
+   "03-voiture",
+   "07-adversaires"
+  ],
+  "personnaliser": "Budgets et palette des effets, habillage de la mini-carte ; garder les textures et leur fondu."
+ }
+]

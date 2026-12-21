@@ -1,0 +1,92 @@
+[
+  {
+    "id": "fir_sapling_medium",
+    "carte": "twigs_alpha",
+    "fichier": "ressources-brutes/preparation/alpha/fir_sapling_medium_twigs_alpha_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/fir_sapling_medium/fir_sapling_medium_twigs_alpha_1k.png",
+    "md5": "02ab808c8b2ff77ad9fdb2f92892db80",
+    "licence": "CC0 1.0",
+    "verification": "https://polyhaven.com/license",
+    "page": "https://polyhaven.com/a/fir_sapling_medium"
+  },
+  {
+    "id": "pine_sapling_small",
+    "carte": "twig_alpha",
+    "fichier": "ressources-brutes/preparation/alpha/pine_sapling_small_twig_alpha_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/pine_sapling_small/pine_sapling_small_twig_alpha_1k.png",
+    "md5": "9890eccee0444fd263dad2133338583f",
+    "licence": "CC0 1.0",
+    "verification": "https://polyhaven.com/license",
+    "page": "https://polyhaven.com/a/pine_sapling_small"
+  },
+  {
+    "id": "jacaranda_tree",
+    "carte": "leaves_alpha",
+    "fichier": "ressources-brutes/preparation/alpha/jacaranda_tree_leaves_alpha_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/jacaranda_tree/jacaranda_tree_leaves_alpha_1k.png",
+    "md5": "740214de7b900e30737009ff4ee2c01a",
+    "licence": "CC0 1.0",
+    "verification": "https://polyhaven.com/license",
+    "page": "https://polyhaven.com/a/jacaranda_tree"
+  },
+  {
+    "id": "island_tree_02",
+    "carte": "leaves_alpha",
+    "fichier": "ressources-brutes/preparation/alpha/island_tree_02_leaves_alpha_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/island_tree_02/island_tree_02_leaves_alpha_1k.png",
+    "md5": "5ad9fb9a06e70c069bd3d3ba23577375",
+    "licence": "CC0 1.0",
+    "verification": "https://polyhaven.com/license",
+    "page": "https://polyhaven.com/a/island_tree_02"
+  },
+  {
+    "id": "shrub_02",
+    "carte": "Alpha",
+    "fichier": "ressources-brutes/preparation/alpha/shrub_02_alpha_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/shrub_02/shrub_02_alpha_1k.png",
+    "md5": "64a1f609d80ea076b43412498a3d2db5",
+    "licence": "CC0 1.0",
+    "verification": "https://polyhaven.com/license",
+    "page": "https://polyhaven.com/a/shrub_02"
+  },
+  {
+    "id": "shrub_03",
+    "carte": "Alpha",
+    "fichier": "ressources-brutes/preparation/alpha/shrub_03_alpha_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/shrub_03/shrub_03_alpha_1k.png",
+    "md5": "57a2d0fd7ea02ebeb8de321652f9f58a",
+    "licence": "CC0 1.0",
+    "verification": "https://polyhaven.com/license",
+    "page": "https://polyhaven.com/a/shrub_03"
+  },
+  {
+    "id": "fern_02",
+    "carte": "Alpha",
+    "fichier": "ressources-brutes/preparation/alpha/fern_02_alpha_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/fern_02/fern_02_alpha_1k.png",
+    "md5": "1421e5e36946c23a7ddcc907de89025c",
+    "licence": "CC0 1.0",
+    "verification": "https://polyhaven.com/license",
+    "page": "https://polyhaven.com/a/fern_02"
+  },
+  {
+    "id": "grass_medium_01",
+    "carte": "Alpha",
+    "fichier": "ressources-brutes/preparation/alpha/grass_medium_01_alpha_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/grass_medium_01/grass_medium_01_alpha_1k.png",
+    "md5": "6b5b251ef1ca9a69ab9f49def66d758a",
+    "licence": "CC0 1.0",
+    "verification": "https://polyhaven.com/license",
+    "page": "https://polyhaven.com/a/grass_medium_01"
+  },
+  {
+    "id": "grass_medium_02",
+    "carte": "Alpha",
+    "fichier": "ressources-brutes/preparation/alpha/grass_medium_02_alpha_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/grass_medium_02/grass_medium_02_alpha_1k.png",
+    "md5": "b231cd6a1b5eb7ae21e7c2e626f8318c",
+    "licence": "CC0 1.0",
+    "verification": "https://polyhaven.com/license",
+    "page": "https://polyhaven.com/a/grass_medium_02"
+  }
+]

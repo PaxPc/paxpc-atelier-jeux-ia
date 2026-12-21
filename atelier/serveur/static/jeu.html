@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Jeu de l'atelier</title>
+<style>
+html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #000; }
+iframe { display: block; width: 100%; height: 100%; border: 0; }
+</style>
+</head>
+<body>
+<iframe id="jeu-interne" title="Jeu" tabindex="-1" allow="autoplay"></iframe>
+<script>
+// Seule l'enveloppe accède au jeu. L'atelier, sur .1, communique par messages vérifiés.
+const parametres = new URLSearchParams(location.search);
+const generation = parametres.get('generation');
+const origineAtelier = new URL(location.href);
+origineAtelier.hostname = '127.0.0.1';
+const atelier = origineAtelier.origin;
+const cadre = document.getElementById('jeu-interne');
+let charge = false, simulation = false, renduPret = false, annonce = false;
+let imagesDepart = 0, imagesChauffe = 0, pause = false, visible = false, sonsActifs = true;
+const contextes = new WeakSet(), mesures = new Map();
+let taillePreparee = null;
+
+function envoyer(message) { parent.postMessage({ ...message, generation }, atelier); }
+function relayerPause() {
+  cadre.contentWindow.postMessage({ type: 'pause-rendu', pause }, location.origin);
+  synchroniserSons();
+}
+function synchroniserSons(forcer = false) {
+  const actifs = sonsActifs && visible && !pause;
+  for (const c of cadre.contentWindow.__contextes || []) {
+    const nouveau = !contextes.has(c);
+    if (nouveau) {
+      contextes.add(c);
+      // Un contexte créé ou repris par le jeu pendant l'écoute reste coupé.
+      c.addEventListener('statechange', () => {
+        if (!(sonsActifs && visible && !pause) && c.state === 'running') c.suspend().catch(() => {});
+      });
+    }
+    if (nouveau || forcer) {
+      const action = actifs ? c.resume() : c.suspend();
+      action.catch(() => {});
+    }
+  }
+}
+function focaliser() {
+  if (!visible || pause) return;
+  cadre.focus();
+  cadre.contentWindow.focus();
+}
+function redimensionner() {
+  if (!charge) return;
+  const taille = innerWidth + 'x' + innerHeight;
+  // Le tampon chauffe déjà à sa taille finale. Ne réalloue pas ses cibles WebGL
+  // au passage devant si la mise en page n'a pas changé cette taille.
+  if (taille === taillePreparee) return;
+  taillePreparee = taille;
+  for (const ms of [100, 600]) setTimeout(() => {
+    if (charge) cadre.contentWindow.dispatchEvent(new Event('resize'));
+  }, ms);
+}
+function clavier(ev) {
+  if (!visible || pause) return;
+  if (ev.code === 'Enter' || ev.code === 'NumpadEnter' || ev.code === 'Tab') {
+    ev.preventDefault();
+    if (!ev.repeat) envoyer({ type: ev.code === 'Tab' ? 'basculer-code' : 'parler' });
+  }
+}
+addEventListener('keydown', clavier);
+addEventListener('focus', focaliser);
+addEventListener('resize', redimensionner);
+cadre.addEventListener('load', () => {
+  if (!cadre.getAttribute('src')) return;
+  charge = true;
+  const jeu = cadre.contentWindow;
+  // Les simulations peuvent attendre leurs ressources après load : elles doivent annoncer leur rendu.
+  simulation = renduPret || [...jeu.document.scripts].some(s => s.textContent.includes('rendu-pret'));
+  jeu.addEventListener('keydown', clavier, true);
+  relayerPause();
+  synchroniserSons(true);
+  redimensionner();
+  focaliser();
+});
+function mesurer(ms, id) {
+  ms = Math.max(50, Math.min(60000, Number(ms) || 1000));
+  const debut = performance.now(), images = cadre.contentWindow.etatJeu?.images;
+  let avant = debut, pire = 0, intervalles = 0, longues = 0, raf;
+  function image(t) {
+    const intervalle = t - avant;
+    pire = Math.max(pire, intervalle);
+    if (intervalle > 50) longues++;
+    intervalles++;
+    avant = t;
+    raf = requestAnimationFrame(image);
+  }
+  raf = requestAnimationFrame(image);
+  function finir() {
+    const fin = performance.now();
+    cancelAnimationFrame(raf);
+    clearTimeout(delai);
+    mesures.delete(id);
+    envoyer({ type: 'mesure', id,
+      jeu_fps: 1000 * (Number.isFinite(images) ? (cadre.contentWindow.etatJeu.images - images) : intervalles) / (fin - debut),
+      jeu_pire_ms: Math.max(pire, fin - avant), intervalles,
+      images_sup_50_ms: longues + (fin - avant > 50 ? 1 : 0), duree_ms: fin - debut,
+      hote: location.hostname });
+  }
+  const delai = setTimeout(finir, ms);
+  mesures.set(id, finir);
+}
+addEventListener('message', e => {
+  if (e.source === cadre.contentWindow && e.origin === location.origin && e.data?.type === 'rendu-pret') {
+    if (renduPret) return;
+    renduPret = simulation = true;
+    imagesDepart = cadre.contentWindow.etatJeu?.images || 0;
+    relayerPause();
+    envoyer({ type: 'rendu-pret' });
+    return;
+  }
+  if (e.source !== parent || e.origin !== atelier || e.data?.generation !== generation) return;
+  if (e.data.type === 'pause-rendu' && typeof e.data.pause === 'boolean') {
+    if (pause !== e.data.pause) precedente = null;
+    pause = e.data.pause;
+    relayerPause();
+    synchroniserSons(true);
+  } else if (e.data.type === 'afficher') {
+    visible = !!e.data.visible;
+    synchroniserSons(true);
+    if (visible) { redimensionner(); focaliser(); }
+  } else if (e.data.type === 'focus') focaliser();
+  else if (e.data.type === 'sons' && typeof e.data.actifs === 'boolean') {
+    sonsActifs = e.data.actifs;
+    synchroniserSons(true);
+  } else if (e.data.type === 'mesurer') mesurer(e.data.ms, e.data.id);
+  else if (e.data.type === 'terminer-mesure') mesures.get(e.data.id)?.();
+});
+
+// Journal absolu, y compris la chauffe derrière le contenu visible.
+let precedente = null;
+function veiller(t) {
+  if (precedente !== null && t - precedente > 50 && !pause)
+    envoyer({ type: 'image-longue', t: Math.round(performance.timeOrigin + t), ms: Math.round(t - precedente),
+      visible: visible && annonce, hote: location.hostname,
+      etape: renduPret ? 'rendu+' + ((cadre.contentWindow.etatJeu?.images || 0) - imagesDepart) : 'chargement' });
+  precedente = t;
+  synchroniserSons();
+  if (!annonce && (simulation ? renduPret : charge)) {
+    // Compte les images du moteur pour la simulation, celles de l'enveloppe pour les jeux rapides.
+    const images = simulation ? (cadre.contentWindow.etatJeu?.images || 0) - imagesDepart : ++imagesChauffe;
+    if (images >= 10) {
+      annonce = true;
+      envoyer({ type: 'jeu-pret', simulation, images });
+    }
+  }
+  requestAnimationFrame(veiller);
+}
+const jeu = new URL(parametres.get('jeu') || '', location.origin);
+if (['127.0.0.4', '127.0.0.5'].includes(location.hostname) && jeu.origin === location.origin && parametres.has('jeu')) {
+  jeu.searchParams.set('vram', 'partagee');   // le modèle reste chargé : ciels 2K (voir chargerCiel)
+  cadre.src = jeu.href;
+  requestAnimationFrame(veiller);
+}
+</script>
+</body>
+</html>

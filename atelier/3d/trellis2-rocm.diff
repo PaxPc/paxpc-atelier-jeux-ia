@@ -1,0 +1,207 @@
+# Correctifs ROCm (R9700, gfx1201) pour TRELLIS.2 commit 75fbf01.
+# D'après github.com/bioritmovideo/trellis2-rocm-gfx1201 (MIT) et Aero-Ex (sdpa), + rotary_emb pour transformers 5.2x.
+diff --git a/trellis2/models/sc_vaes/sparse_unet_vae.py b/trellis2/models/sc_vaes/sparse_unet_vae.py
+index b9902a1..16b566c 100644
+--- a/trellis2/models/sc_vaes/sparse_unet_vae.py
++++ b/trellis2/models/sc_vaes/sparse_unet_vae.py
+@@ -1,4 +1,5 @@
+ from typing import *
++import os
+ import torch
+ import torch.nn as nn
+ import torch.nn.functional as F
+@@ -496,8 +497,23 @@ class SparseUnetVaeDecoder(nn.Module):
+                 else:
+                     h = block(h)
+         h = h.type(x.dtype)
+-        h = h.replace(F.layer_norm(h.feats, h.feats.shape[-1:]))
+-        h = self.output_layer(h)
++        # --- PATCH ROCm gfx1201 (2026-08-09): i GEMM fp32 con M > 2^19 righe sono
++        # silenziosamente corrotti su questo stack (limite gridDim.y=65536 sforato:
++        # le righe >= 524288 restano bias/garbage; repro: diag_sgemm2.py).
++        # layer_norm + output_layer applicati a blocchi di righe: matematicamente
++        # identico, nessun effetto sotto soglia. TRELLIS2_ROWCHUNK=0 per disattivare.
++        _rowchunk = int(os.environ.get('TRELLIS2_ROWCHUNK', '262144'))
++        if _rowchunk > 0 and h.feats.shape[0] > _rowchunk:
++            _f = h.feats
++            _out = torch.empty(_f.shape[0], self.output_layer.out_features, dtype=_f.dtype, device=_f.device)
++            for _i in range(0, _f.shape[0], _rowchunk):
++                _c = _f[_i:_i + _rowchunk]
++                _c = F.layer_norm(_c, _c.shape[-1:])
++                _out[_i:_i + _rowchunk] = F.linear(_c, self.output_layer.weight, self.output_layer.bias)
++            h = h.replace(_out)
++        else:
++            h = h.replace(F.layer_norm(h.feats, h.feats.shape[-1:]))
++            h = self.output_layer(h)
+         if self.training and self.pred_subdiv:
+             return h, subs_gt, subs
+         else:
+diff --git a/trellis2/modules/image_feature_extractor.py b/trellis2/modules/image_feature_extractor.py
+index c3cb515..85a49c8 100644
+--- a/trellis2/modules/image_feature_extractor.py
++++ b/trellis2/modules/image_feature_extractor.py
+@@ -81,9 +81,12 @@ class DinoV3FeatureExtractor:
+     def extract_features(self, image: torch.Tensor) -> torch.Tensor:
+         image = image.to(self.model.embeddings.patch_embeddings.weight.dtype)
+         hidden_states = self.model.embeddings(image, bool_masked_pos=None)
+-        position_embeddings = self.model.rope_embeddings(image)
++        rope = getattr(self.model, 'rotary_emb', None) or self.model.rope_embeddings   # transformers 5.2x : rotary_emb
++        position_embeddings = rope(image)
+ 
+-        for i, layer_module in enumerate(self.model.layer):
++        # transformers 5.x: i layer stanno in model.model.layer (DINOv3ViTEncoder)
++        _layers = self.model.layer if hasattr(self.model, "layer") else self.model.model.layer
++        for i, layer_module in enumerate(_layers):
+             hidden_states = layer_module(
+                 hidden_states,
+                 position_embeddings=position_embeddings,
+diff --git a/trellis2/modules/sparse/attention/full_attn.py b/trellis2/modules/sparse/attention/full_attn.py
+index 4eb74d2..165f31e 100644
+--- a/trellis2/modules/sparse/attention/full_attn.py
++++ b/trellis2/modules/sparse/attention/full_attn.py
+@@ -169,6 +169,25 @@ def sparse_scaled_dot_product_attention(*args, **kwargs):
+             k = k.reshape(N * L, H, CI)     # [T_KV, H, Ci]
+             v = v.reshape(N * L, H, CO)     # [T_KV, H, Co]
+ 
++
++    def _sdpa_varlen(q, k, v, q_seqlen, kv_seqlen):
++        # ROCm port: per-sequence torch SDPA (from Aero-Ex ComfyUI-Trellis2-GGUF)
++        outs = []
++        q_off = 0
++        kv_off = 0
++        for n in range(len(q_seqlen)):
++            qn = q_seqlen[n]
++            kn = kv_seqlen[n]
++            q_i = q[q_off:q_off + qn].transpose(0, 1).unsqueeze(0)
++            k_i = k[kv_off:kv_off + kn].transpose(0, 1).unsqueeze(0)
++            v_i = v[kv_off:kv_off + kn].transpose(0, 1).unsqueeze(0)
++            out_i = torch.nn.functional.scaled_dot_product_attention(
++                q_i, k_i, v_i, dropout_p=0.0, is_causal=False)[0]
++            outs.append(out_i.transpose(0, 1))
++            q_off += qn
++            kv_off += kn
++        return torch.cat(outs, dim=0)
++
+     if config.ATTN == 'xformers':
+         if 'xops' not in globals():
+             import xformers.ops as xops
+@@ -211,6 +230,12 @@ def sparse_scaled_dot_product_attention(*args, **kwargs):
+             max_q_seqlen = max(q_seqlen)
+             max_kv_seqlen = max(kv_seqlen)
+         out = flash_attn_3.flash_attn_varlen_func(q, k, v, cu_seqlens_q, cu_seqlens_kv, max_q_seqlen, max_kv_seqlen)
++    elif config.ATTN == 'sdpa':
++        if num_all_args == 1:
++            q, k, v = qkv.unbind(dim=1)
++        elif num_all_args == 2:
++            k, v = kv.unbind(dim=1)
++        out = _sdpa_varlen(q, k, v, q_seqlen, kv_seqlen)
+     else:
+         raise ValueError(f"Unknown attention module: {config.ATTN}")
+     
+diff --git a/trellis2/modules/sparse/config.py b/trellis2/modules/sparse/config.py
+index a5f4d53..1f62cc7 100644
+--- a/trellis2/modules/sparse/config.py
++++ b/trellis2/modules/sparse/config.py
+@@ -21,7 +21,7 @@ def __from_env():
+         CONV = env_sparse_conv_backend
+     if env_sparse_debug is not None:
+         DEBUG = env_sparse_debug == '1'
+-    if env_sparse_attn_backend is not None and env_sparse_attn_backend in ['xformers', 'flash_attn', 'flash_attn_3']:
++    if env_sparse_attn_backend is not None and env_sparse_attn_backend in ['xformers', 'flash_attn', 'flash_attn_3', 'sdpa']:
+         ATTN = env_sparse_attn_backend
+         
+     print(f"[SPARSE] Conv backend: {CONV}; Attention backend: {ATTN}")
+diff --git a/trellis2/pipelines/rembg/BiRefNet.py b/trellis2/pipelines/rembg/BiRefNet.py
+index c71a992..3c9db85 100644
+--- a/trellis2/pipelines/rembg/BiRefNet.py
++++ b/trellis2/pipelines/rembg/BiRefNet.py
+@@ -10,6 +10,8 @@ class BiRefNet:
+         self.model = AutoModelForImageSegmentation.from_pretrained(
+             model_name, trust_remote_code=True
+         )
++        # ROCm port fix: fp16 BiRefNet produce maschera tutta-zero su gfx1201; forza fp32
++        self.model.float()
+         self.model.eval()
+         self.transform_image = transforms.Compose(
+             [
+@@ -31,6 +33,8 @@ class BiRefNet:
+     def __call__(self, image: Image.Image) -> Image.Image:
+         image_size = image.size
+         input_images = self.transform_image(image).unsqueeze(0).to("cuda")
++        # ROCm port fix: match model dtype (checkpoint may be fp16)
++        input_images = input_images.to(next(self.model.parameters()).dtype)
+         # Prediction
+         with torch.no_grad():
+             preds = self.model(input_images)[-1].sigmoid().cpu()
+diff --git a/trellis2/renderers/mesh_renderer.py b/trellis2/renderers/mesh_renderer.py
+index e20efc5..1dac1b8 100644
+--- a/trellis2/renderers/mesh_renderer.py
++++ b/trellis2/renderers/mesh_renderer.py
+@@ -5,6 +5,17 @@ from ..representations.mesh import Mesh, MeshWithVoxel, MeshWithPbrMaterial, Tex
+ import torch.nn.functional as F
+ 
+ 
++
++
++def _chunked_bmm(a, b, chunk=262144):
++    """PATCH ROCm gfx1201 (2026-08-09): mm/bmm/linear fp32 con M > 2^19 righe
++    corrompono le righe >= 524288 (gridDim.y > 65536). Chunking sulle righe:
++    matematicamente identico. Vedi PORTING_LOG e diag_sgemm2.py."""
++    import torch as _t
++    if a.shape[1] <= chunk:
++        return _t.bmm(a, b)
++    return _t.cat([_t.bmm(a[:, _i:_i + chunk], b) for _i in range(0, a.shape[1], chunk)], dim=1)
++
+ def intrinsics_to_projection(
+         intrinsics: torch.Tensor,
+         near: float,
+@@ -118,10 +129,10 @@ class MeshRenderer:
+         vertices = mesh.vertices.unsqueeze(0)
+         vertices_homo = torch.cat([vertices, torch.ones_like(vertices[..., :1])], dim=-1)
+         if transformation is not None:
+-            vertices_homo = torch.bmm(vertices_homo, transformation.unsqueeze(0).transpose(-1, -2))
++            vertices_homo = _chunked_bmm(vertices_homo, transformation.unsqueeze(0).transpose(-1, -2))
+             vertices = vertices_homo[..., :3].contiguous()
+-        vertices_camera = torch.bmm(vertices_homo, extrinsics.transpose(-1, -2))
+-        vertices_clip = torch.bmm(vertices_homo, full_proj.transpose(-1, -2))
++        vertices_camera = _chunked_bmm(vertices_homo, extrinsics.transpose(-1, -2))
++        vertices_clip = _chunked_bmm(vertices_homo, full_proj.transpose(-1, -2))
+         faces = mesh.faces
+         
+         if 'normal' in return_types:
+diff --git a/trellis2/renderers/pbr_mesh_renderer.py b/trellis2/renderers/pbr_mesh_renderer.py
+index b3b4655..d2efa2c 100644
+--- a/trellis2/renderers/pbr_mesh_renderer.py
++++ b/trellis2/renderers/pbr_mesh_renderer.py
+@@ -7,6 +7,17 @@ from ..representations.mesh import Mesh, MeshWithVoxel, MeshWithPbrMaterial, Tex
+ import torch.nn.functional as F
+ 
+ 
++
++
++def _chunked_bmm(a, b, chunk=262144):
++    """PATCH ROCm gfx1201 (2026-08-09): mm/bmm/linear fp32 con M > 2^19 righe
++    corrompono le righe >= 524288 (gridDim.y > 65536). Chunking sulle righe:
++    matematicamente identico. Vedi PORTING_LOG e diag_sgemm2.py."""
++    import torch as _t
++    if a.shape[1] <= chunk:
++        return _t.bmm(a, b)
++    return _t.cat([_t.bmm(a[:, _i:_i + chunk], b) for _i in range(0, a.shape[1], chunk)], dim=1)
++
+ def cube_to_dir(s, x, y):
+     if s == 0:   rx, ry, rz = torch.ones_like(x), -x, -y
+     elif s == 1: rx, ry, rz = -torch.ones_like(x), x, -y
+@@ -277,10 +288,10 @@ class PbrMeshRenderer:
+         vertices_orig = vertices.clone()
+         vertices_homo = torch.cat([vertices, torch.ones_like(vertices[..., :1])], dim=-1)
+         if transformation is not None:
+-            vertices_homo = torch.bmm(vertices_homo, transformation.unsqueeze(0).transpose(-1, -2))
++            vertices_homo = _chunked_bmm(vertices_homo, transformation.unsqueeze(0).transpose(-1, -2))
+             vertices = vertices_homo[..., :3].contiguous()
+-        vertices_camera = torch.bmm(vertices_homo, extrinsics.transpose(-1, -2))
+-        vertices_clip = torch.bmm(vertices_homo, full_proj.transpose(-1, -2))
++        vertices_camera = _chunked_bmm(vertices_homo, extrinsics.transpose(-1, -2))
++        vertices_clip = _chunked_bmm(vertices_homo, full_proj.transpose(-1, -2))
+         faces = mesh.faces
+         
+         v0 = vertices[0, mesh.faces[:, 0], :3]

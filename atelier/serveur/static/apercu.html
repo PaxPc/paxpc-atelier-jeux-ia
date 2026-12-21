@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Aperçu du jeu</title>
+<style>
+html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #000; }
+iframe { display: block; width: 100%; height: 100%; border: 0; }
+</style>
+</head>
+<body>
+<iframe id="jeu" title="Jeu en aperçu" tabindex="-1"></iframe>
+<script>
+// Seule cette enveloppe accède au jeu, sur sa propre origine. L'atelier reste isolé.
+const parametres = new URLSearchParams(location.search);
+const generation = parametres.get('generation');
+const origineAtelier = new URL(location.href);
+origineAtelier.hostname = '127.0.0.1';
+const atelier = origineAtelier.origin;
+const cadre = document.getElementById('jeu');
+let renduPret = false, annonce = false, demarre = false, imagesDepart = 0, pause = false;
+const mesures = new Map();
+
+function envoyer(message) {
+  parent.postMessage({ ...message, generation }, atelier);
+}
+function relayerPause() {
+  cadre.contentWindow.postMessage({ type: 'pause-rendu', pause }, location.origin);
+}
+function demarrer() {
+  const jeu = cadre.contentWindow;
+  if (!demarre) {
+    demarre = true;
+    jeu.debugJeu?.demarrer?.();
+    jeu.debugJeu?.pilotageAuto?.(true);
+  }
+  jeu.dispatchEvent(new Event('resize'));
+}
+function mesurer(ms, id) {
+  ms = Math.max(50, Math.min(60000, Number(ms) || 1000));
+  const debut = performance.now(), images = cadre.contentWindow.etatJeu?.images || 0;
+  let avant = debut, pire = 0, raf, intervalles = 0, longues = 0;
+  function image() {
+    const maintenant = performance.now();
+    const intervalle = maintenant - avant;
+    pire = Math.max(pire, intervalle);
+    intervalles++;
+    if (intervalle > 50) longues++;
+    avant = maintenant;
+    raf = requestAnimationFrame(image);
+  }
+  raf = requestAnimationFrame(image);
+  function finir() {
+    // Inclut aussi un blocage qui aurait retardé la dernière callback rAF.
+    const fin = performance.now();
+    cancelAnimationFrame(raf);
+    clearTimeout(delai);
+    mesures.delete(id);
+    envoyer({ type: 'mesure', id,
+      jeu_fps: 1000 * ((cadre.contentWindow.etatJeu?.images || 0) - images) / (fin - debut),
+      jeu_pire_ms: Math.max(pire, fin - avant), hote: location.hostname,
+      intervalles, images_sup_50_ms: longues + (fin - avant > 50 ? 1 : 0), duree_ms: fin - debut });
+  }
+  const delai = setTimeout(finir, ms);
+  mesures.set(id, finir);
+}
+addEventListener('message', e => {
+  if (e.source === cadre.contentWindow && e.data?.type === 'jalon') { envoyer({ type: 'image-longue', t: e.data.t, ms: 0, visible: false, hote: location.hostname, etape: e.data.nom }); return; }
+  if (e.source === cadre.contentWindow && e.origin === location.origin && e.data?.type === 'rendu-pret') {
+    if (renduPret) return;
+    renduPret = true;
+    imagesDepart = cadre.contentWindow.etatJeu?.images || 0;
+    demarrer();
+    relayerPause();
+    return;
+  }
+  if (e.source !== parent || e.origin !== atelier || e.data?.generation !== generation) return;
+  if (e.data.type === 'pause-rendu' && typeof e.data.pause === 'boolean') {
+    pause = e.data.pause;
+    relayerPause();
+  } else if (e.data.type === 'demarrer' && renduPret) demarrer();
+  else if (e.data.type === 'mesurer') mesurer(e.data.ms, e.data.id);
+  // Le banc arrête une mesure à la bascule, avant de libérer l'ancien tampon.
+  else if (e.data.type === 'terminer-mesure') mesures.get(e.data.id)?.();
+});
+// Journal continu : chaque image > 50 ms de ce processus est signalée à l'atelier (horodatage absolu), en précisant si
+// l'aperçu était déjà visible (après « demarrer ») ou encore en chauffe derrière l'autre.
+let precedente = null;
+(function veiller(t) {
+  if (precedente !== null && t - precedente > 50 && !pause)
+    envoyer({ type: 'image-longue', t: Math.round(performance.timeOrigin + t), ms: Math.round(t - precedente),
+      visible: demarre && annonce, hote: location.hostname,
+      etape: renduPret ? 'rendu+' + ((cadre.contentWindow.etatJeu?.images || 0) - imagesDepart) : 'chargement' });
+  precedente = t; requestAnimationFrame(veiller);
+})(performance.now());
+function chauffer() {
+  if (!annonce && renduPret && (cadre.contentWindow.etatJeu?.images || 0) - imagesDepart >= 30) {
+    annonce = true;
+    envoyer({ type: 'apercu-pret' });
+  }
+  if (!annonce) requestAnimationFrame(chauffer);
+}
+const jeu = new URL(parametres.get('jeu') || '', location.origin);
+if (['127.0.0.2', '127.0.0.3'].includes(location.hostname) && jeu.origin === location.origin && parametres.has('jeu')) {
+  jeu.searchParams.set('apercu', '1');
+  cadre.src = jeu.href;
+  requestAnimationFrame(chauffer);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+# Ciels HDRI de l'atelier : originaux 4K téléchargés chez Poly Haven (CC0), 2K recalculés sur place (ciels_2k.py).
+# nom|taille_4k|sha256_4k|url_4k|taille_2k|sha256_2k
+jour|20674857|3061c00a16ecae748e84fd6c44c04804f539c118bb66325db858bad87b11bf88|https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/kloofendal_48d_partly_cloudy_puresky_4k.hdr|5546489|dca9e8b83187b9b4473071885802930891dba4b5e5871e41bda74d14228a5a1f
+coucher|17385661|1bebd7cbbfb5c48a642f03d93bffbabb2c42d0b109061f37a72259d1cbdb3053|https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/kloppenheim_06_puresky_4k.hdr|4659237|f735cd39ce21e6737138d6e0f25ecd755121c710ef7c9a566b3fdbf761d58d4d
+nuit|21972975|b394c19453ac25d1e55af9320c70bcf0a8bd91e041305f471f6f1dfdbd2507df|https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/kloppenheim_02_puresky_4k.hdr|5659483|7177ddf8d146542c3d8bb0c108247feecfa42dcb399a133183951c413fb6a7d3
+coucher_dore|17420114|cafc52b99ce15d84bd039826a0333f5ab0259d8c1f4feb2f7faf5fafa039108a|https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/belfast_sunset_puresky_4k.hdr|4738883|da74dcb136fdf1ed4ba7a514c51e587b0865d5da36cbe358c25e8ee9262a01a7
+couvert|16953534|77ade807bd208195073a51b970dea574fa70cd80cf666aeedf5cd416ab5c8abd|https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/kloofendal_overcast_puresky_4k.hdr|4539669|2f41a087dd5509b0e7d805e6b275f50ddec1d00321131b4893ba62beb4e3f92d

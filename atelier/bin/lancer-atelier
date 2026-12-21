@@ -1,0 +1,153 @@
+#!/usr/bin/env bash
+# lancer-atelier : démarre l'atelier de jeux vidéo IA (icône « Atelier jeux IA ») et l'ouvre dans Firefox, plein écran.
+#   1. Vérifie l'accès à la carte (/dev/kfd) et sa mémoire vidéo réellement libre (écran branché dessus : le bureau
+#      en occupe une part, le modèle s'adapte au reste).
+#   2. Whisper (8182), puis le modèle (llama.cpp, 8180, ajusté à la mémoire libre), le serveur de l'atelier (8190) et
+#      Firefox en mode kiosque.
+set -uo pipefail
+source "$(dirname "$(readlink -f "$0")")/commun.sh"
+source "$JEU/config/modele.conf"
+LOG=$JEU/logs/lancer-atelier.log
+mkdir -p "$JEU/logs"
+exec > >(tee -a "$LOG") 2>&1
+ok() { printf '\033[32m✔ %s\033[0m\n' "$*"; }
+info() { printf '\033[36m• %s\033[0m\n' "$*"; }
+ko() { printf '\033[31m✖ %s\033[0m\n' "$*"; }
+LIBRE_MIN=${LIBRE_MIN:-16000}   # Mio libres au minimum : en dessous, le modèle tournerait surtout sur le processeur (trop lent)
+PROFIL=$JEU/firefox-profil
+echo "=== $(date '+%F %T') lancer-atelier ==="
+
+ouvrir_firefox() {
+  [[ ${ATELIER_SANS_NAVIGATEUR:-} == 1 ]] && return   # tests automatiques : pas de fenêtre
+  if pgrep -f "[f]irefox.*--profile $PROFIL" >/dev/null; then
+    ok "Firefox de l'atelier déjà ouvert."
+    return
+  fi
+  mkdir -p "$PROFIL"
+  # profil dédié (aucun réglage de la démo touché), plein écran (kiosque), survit au terminal (setsid)
+  [[ -f $PROFIL/user.js ]] || cat > "$PROFIL/user.js" <<'EOF'
+user_pref("browser.shell.checkDefaultBrowser", false);
+user_pref("browser.startup.homepage_override.mstone", "ignore");
+user_pref("datareporting.policy.dataSubmissionEnabled", false);
+user_pref("browser.aboutwelcome.enabled", false);
+user_pref("toolkit.telemetry.reportingpolicy.firstRun", false);
+user_pref("browser.sessionstore.resume_from_crash", false);
+user_pref("webgl.force-enabled", true);
+user_pref("browser.translations.automaticallyPopup", false);
+EOF
+  # session précédente oubliée : sans cela, après un redémarrage ou un plantage, Firefox affiche en haut de l'atelier
+  # le bandeau « Rouvrir les onglets précédents ? »
+  rm -rf "$PROFIL/sessionstore.jsonlz4" "$PROFIL/sessionstore-backups"
+  local opt=()   # tests/fermer-bouton.py seulement : pilotage Marionette (port 2828), fichier témoin effacé après le test
+  [[ -f $JEU/config/test-marionette ]] && opt=(--marionette)
+  # Rendu WebGL sur la R9700, désignée par son adresse PCI (DRI_PRIME=1 désignerait « l'autre carte » : la puce
+  # intégrée quand l'écran est branché sur la R9700). Écran sur la puce intégrée : 27 i/s au lieu de 60 mesurés.
+  local pci; pci=$(basename "$(readlink -f "$(carte_r9700)")" | tr ':.' '__')
+  command -v firefox >/dev/null || { setsid -f env -u XDG_CACHE_HOME xdg-open "http://127.0.0.1:$PORT_ATELIER/" >/dev/null 2>&1 </dev/null; return; }
+  # Firefox suivi par son numéro de processus (identique tout au long de la chaîne snap) : un pgrep sur la ligne de
+  # commande ne voit pas toujours le Firefox snap pendant sa première seconde (cas vu après un redémarrage)
+  local ff=0
+  lancer_ff() {
+    env "$@" MOZ_DISABLE_AUTO_SAFE_MODE=1 MOZ_CRASHREPORTER_DISABLE=1 setsid env -u XDG_CACHE_HOME firefox --profile "$PROFIL" \
+      --no-remote --kiosk "${opt[@]}" "http://127.0.0.1:$PORT_ATELIER/" >/dev/null 2>&1 </dev/null &
+    ff=$!; disown
+  }
+  ff_vivant() { [[ -r /proc/$ff/status ]] && ! grep -q '^State:[[:space:]]*Z' "/proc/$ff/status" 2>/dev/null; }
+  tient_15s() { local i; for i in $(seq 15); do sleep 1; ff_vivant || return 1; done; }
+  lancer_ff DRI_PRIME=pci-$pci
+  # filet : si l'affichage refuse les images rendues sur la R9700 (Firefox se ferme aussitôt), rendu par défaut
+  if ! tient_15s; then
+    info "Firefox s'est fermé au démarrage sur la R9700 : réouverture avec le rendu par défaut de l'écran."
+    local i; for i in $(seq 20); do pgrep -f "[f]irefox.*--profile $PROFIL" >/dev/null || break; sleep 0.5; done
+    rm -rf "$PROFIL/sessionstore.jsonlz4" "$PROFIL/sessionstore-backups"
+    lancer_ff
+    if ! tient_15s; then
+      ko "Firefox ne s'ouvre pas. Ouvrez l'adresse http://127.0.0.1:$PORT_ATELIER/ dans votre navigateur."
+      return
+    fi
+  fi
+  ok "Atelier ouvert dans Firefox (plein écran ; bouton « Fermer » en haut à droite)."
+}
+
+if curl -sf -m 2 "http://127.0.0.1:$PORT_ATELIER/api/etat" >/dev/null; then
+  ok "L'atelier tourne déjà."
+  ouvrir_firefox
+  exit 0
+fi
+
+# --- accès à la carte : groupe « render » ou droit de la session ouverte (uaccess) -------------------------------
+if ! [[ -r /dev/kfd && -w /dev/kfd ]]; then
+  ko "L'accès au calcul sur la carte (/dev/kfd) n'est pas encore actif pour $(id -un)."
+  if ! id -nG | tr ' ' '\n' | grep -qx render && getent group render | grep -qw "$(id -un)"; then
+    ko "L'installation vous a ajouté au groupe « render » : fermez la session (ou redémarrez l'ordinateur), puis relancez l'icône."
+  else
+    ko "Redémarrez l'ordinateur, puis relancez l'icône. Si cela persiste, relancez l'installeur."
+  fi
+  exit 1
+fi
+
+# --- garde thermique (installée par l'installeur : sans elle, la mémoire de la carte dépasse 90 °C en charge) ----
+if ! pgrep -f '[g]arde-thermique|[r]9700-guard' >/dev/null; then
+  if [[ -f /etc/systemd/system/atelier-garde-thermique.service ]]; then
+    ko "La garde thermique de la carte ne tourne pas. Redémarrez l'ordinateur, puis relancez l'icône."
+  else
+    ko "La garde thermique de la carte n'est pas installée. Relancez l'installeur, puis l'icône."
+  fi
+  ko "L'atelier n'est PAS lancé : sans cette garde, la carte peut trop chauffer pendant les créations."
+  exit 1
+fi
+
+# --- mémoire vidéo réellement libre -------------------------------------------------------------------------
+atelier_en_marche && "$JEU/bin/arreter-atelier" --silencieux   # restes d'un atelier mal fermé
+V=$(vram_mio); T=$(vram_totale_mio); L=$(( T - V ))
+if (( L < LIBRE_MIN )); then
+  ko "La R9700 est trop occupée : $V Mio utilisés sur $T Mio, il en faut au moins $LIBRE_MIN libres."
+  echo "  Processus qui utilisent la carte :"
+  for p in $(fuser /dev/kfd 2>/dev/null); do echo "   - $p $(ps -o args= -p "$p" | cut -c1-120)"; done
+  # affichage (gnome-shell, jeux, navigateur) : mémoire vidéo tenue par le pilote graphique, pas par /dev/kfd
+  adr=$(basename "$(readlink -f "$(carte_r9700)")")
+  for f in /proc/[0-9]*/fdinfo/*; do
+    awk -v a="$adr" '/^drm-pdev:/{d=$2} /^drm-memory-vram:/{v=$2} END{if(d==a && v>102400) print v}' "$f" 2>/dev/null \
+      | sed "s|^|$(cut -d/ -f3 <<<"$f") |"
+  done | sort -u -k1,1 | while read -r p v; do echo "   - $p $(ps -o comm= -p "$p") : $((v/1024)) Mio (affichage)"; done
+  ko "L'atelier n'est PAS lancé (rien n'a été chargé). Fermez ces programmes (jeux, autre IA…), puis relancez l'icône."
+  exit 1
+fi
+if (( V > 1500 )); then ok "R9700 : $V Mio déjà utilisés (écran ou autre programme), $L Mio libres : le modèle s'y adapte."
+else ok "R9700 libre : $V Mio de VRAM utilisés."; fi
+
+# --- 3. modèle, Whisper, serveur ----------------------------------------------------------------
+# Whisper d'abord : sa mémoire vidéo est déjà prise quand le modèle mesure la place libre (--fit)
+setsid -f "$JEU/bin/serveur-whisper.sh" > "$JEU/logs/whisper.log" 2>&1 </dev/null
+T0=$(date +%s)
+until curl -s -m 2 -o /dev/null "http://127.0.0.1:$PORT_WHISPER/"; do
+  if { (( $(date +%s) - T0 > 5 )) && ! pgrep -f "[w]hisper-server .*--port $PORT_WHISPER|[s]erveur-whisper.sh" >/dev/null; } \
+      || (( $(date +%s) - T0 > 180 )); then
+    ko "Whisper n'a pas démarré (logs/whisper.log)."; "$JEU/bin/arreter-atelier" --silencieux; exit 1
+  fi
+  sleep 1
+done
+ok "Reconnaissance vocale (Whisper) prête."
+info "Chargement du modèle $MODELE…"
+setsid -f "$JEU/bin/serveur-modele.sh" > "$JEU/logs/modele.log" 2>&1 </dev/null
+T0=$(date +%s)
+until curl -sf -m 2 "http://127.0.0.1:$PORT_MODELE/health" >/dev/null; do
+  # (délai de grâce : juste après setsid, le processus est encore le script serveur-modele.sh)
+  if { (( $(date +%s) - T0 > 5 )) && ! pgrep -f "[l]lama-server .*--port $PORT_MODELE|[s]erveur-modele.sh" >/dev/null; } \
+      || (( $(date +%s) - T0 > 180 )); then
+    ko "Le modèle n'a pas démarré. Dernières lignes de logs/modele.log :"; tail -5 "$JEU/logs/modele.log"
+    "$JEU/bin/arreter-atelier" --silencieux; exit 1
+  fi
+  sleep 1
+done
+ok "Modèle prêt en $(( $(date +%s) - T0 )) s."
+export HIP_R9700=$(hip_r9700)   # numéro HIP de la R9700 pour le générateur 3D (l'iGPU est aussi vu par ROCm)
+( cd "$JEU/serveur" && setsid -f "$JEU/.venv/bin/python" servir.py --port $PORT_ATELIER \
+    --log-level warning > "$JEU/logs/atelier.log" 2>&1 </dev/null )
+for i in $(seq 60); do curl -sf -m 2 "http://127.0.0.1:$PORT_ATELIER/api/etat" >/dev/null && break; sleep 0.5; done
+if ! curl -sf -m 2 "http://127.0.0.1:$PORT_ATELIER/api/etat" >/dev/null; then
+  ko "Le serveur de l'atelier n'a pas démarré (logs/atelier.log) :"; tail -5 "$JEU/logs/atelier.log"
+  "$JEU/bin/arreter-atelier" --silencieux; exit 1
+fi
+ok "Atelier prêt (http://127.0.0.1:$PORT_ATELIER). VRAM : $(vram_mio) / $(vram_totale_mio) Mio."
+ouvrir_firefox

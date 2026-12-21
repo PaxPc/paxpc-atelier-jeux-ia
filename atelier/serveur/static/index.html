@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Atelier jeux IA</title>
+<link rel="stylesheet" href="/static/atelier.css">
+</head>
+<body>
+<div class="atelier" id="atelier">
+  <header class="entete">
+    <div class="marque"><span class="pax">PAX</span><span class="pc">PC</span><span class="titre">Atelier de jeux vidéo IA</span></div>
+    <div class="badge local">100 % local · Radeon AI PRO R9700</div>
+    <div class="mesures">
+      <div class="mesure"><span class="lib">Modèle</span><span class="val petit" id="m-modele">—</span></div>
+      <div class="mesure vram"><span class="lib">VRAM</span><span class="val" id="m-vram">—</span>
+        <div class="jauge"><div id="m-vram-j"></div></div></div>
+      <div class="mesure"><span class="lib">Vitesse</span><span class="val" id="m-vitesse">—</span></div>
+      <div class="mesure"><span class="lib">Jetons</span><span class="val" id="m-jetons">0</span></div>
+      <div class="mesure chrono"><span class="lib">Chrono</span><span class="val" id="m-chrono">0,0 s</span></div>
+    </div>
+    <button class="fermer" id="fermer" title="Fermer l'atelier (modèle, Whisper, fenêtre)">✕ Fermer</button>
+  </header>
+
+  <main class="corps">
+    <aside class="colonne">
+      <button class="parler" id="parler" title="Parler (Espace ; Entrée pendant le jeu)">
+        <span class="anneau" id="anneau"></span>
+        <span class="icone">🎙</span>
+        <span class="texte" id="parler-texte">Parler</span>
+      </button>
+      <div class="aide" id="aide">Espace pour parler · micro : <b id="micro-nom">…</b></div>
+      <div class="phase" id="phase">Prêt. Décris le jeu que tu veux.</div>
+      <section class="bulle moi"><div class="qui">Tu as dit</div><div class="dit" id="dit">—</div></section>
+      <section class="bulle ia"><div class="qui">L'IA</div><div class="dit" id="ia-dit">—</div></section>
+      <section class="plan" id="plan" hidden>
+        <div class="plan-tete"><span>Plan du jeu</span><span id="plan-avance">0 / 0</span></div>
+        <div class="plan-titre" id="plan-titre">…</div>
+        <div class="plan-idee" id="plan-idee"></div>
+        <div class="jauge plan-jauge"><div id="plan-jauge"></div></div>
+        <ol id="etapes"></ol>
+      </section>
+      <section class="histo">
+        <div class="histo-tete"><span>Jeux créés</span><button id="nouveau" title="Le prochain jeu repart de zéro">＋ Nouveau</button></div>
+        <ol id="historique"></ol>
+      </section>
+    </aside>
+
+    <section class="scene" id="scene">
+      <div class="onglets">
+        <button id="o-code" class="actif">Code</button>
+        <button id="o-jeu" disabled>Jeu</button>
+        <span class="info-code" id="info-code"></span>
+      </div>
+      <div class="scene-contenu">
+        <pre class="code" id="code"><span class="invite">Le code du jeu s'écrira ici, en direct.</span></pre>
+        <iframe class="jeu" id="jeu" hidden title="Jeu" allow="autoplay"></iframe>
+        <iframe class="jeu jeu-precharge" id="jeu-suivant" hidden title="Préchargement du jeu" tabindex="-1" allow="autoplay"></iframe>
+      </div>
+      <div class="bandeau" id="bandeau" hidden></div>
+      <div class="apercu" id="apercu" hidden>
+        <div class="apercu-tete"><span id="apercu-info">Aperçu</span>
+          <button id="apercu-jouer" title="Jouer à la version en cours (Tab pour revenir au code)">▶ Jouer à cette version</button></div>
+        <div class="apercu-cadres">
+          <iframe id="apercu-jeu" class="apercu-cadre" title="Aperçu du jeu" tabindex="-1" style="z-index: 2"></iframe>
+          <iframe id="apercu-suivant" class="apercu-cadre" title="Préchargement du jeu" tabindex="-1" style="z-index: 1"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+<div class="fermeture" id="fermeture" hidden>Fermeture de l'atelier…</div>
+<script src="/static/atelier.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+# arreter-atelier : arrête l'atelier de jeux IA (icône « Arrêter l'atelier ») et libère la R9700.
+#   serveur de l'atelier (8190 : micro et voix fermés), modèle llama.cpp (8180), Whisper (8182), Firefox de l'atelier.
+#   arreter-atelier --silencieux : sans messages (scripts de test).
+source "$(dirname "$(readlink -f "$0")")/commun.sh"
+S=${1:-}
+dire() { [[ $S == --silencieux ]] || printf '%b\n' "$*"; }
+curl -sf -m 3 -X POST "http://127.0.0.1:$PORT_ATELIER/api/arreter" >/dev/null 2>&1 && sleep 1
+fuser -k $PORT_ATELIER/tcp >/dev/null 2>&1
+pkill -f "[l]lama-server .*--port $PORT_MODELE"
+pkill -f "[w]hisper-server .*--port $PORT_WHISPER"
+pkill -f "[g]enerer_objets.py"                                     # générateur 3D (s'il fabrique un objet)
+fuser -k 8191/tcp >/dev/null 2>&1                                  # serveur de fichiers des tests
+pkill -f "[f]irefox.*--profile $JEU/firefox-profil"
+for i in $(seq 40); do atelier_en_marche || break; sleep 0.25; done
+if atelier_en_marche; then
+  pkill -9 -f "[l]lama-server .*--port $PORT_MODELE"; pkill -9 -f "[w]hisper-server .*--port $PORT_WHISPER"; pkill -9 -f "[g]enerer_objets.py"
+  fuser -k -9 $PORT_ATELIER/tcp >/dev/null 2>&1; sleep 1
+fi
+for i in $(seq 20); do (( $(vram_mio) < 1000 )) && break; sleep 0.25; done
+[[ $S == --silencieux ]] && exit 0
+if atelier_en_marche; then
+  dire "\033[31m✖ Un processus de l'atelier refuse de s'arrêter :\033[0m"
+  pgrep -af "[l]lama-server .*--port $PORT_MODELE|[w]hisper-server .*--port $PORT_WHISPER|[g]enerer_objets.py"
+  exit 1
+fi
+dire "\033[32m✔ Atelier arrêté : serveur, modèle, Whisper et Firefox de l'atelier fermés.\033[0m"
+dire "VRAM de la R9700 : $(vram_mio) Mio utilisés sur $(vram_totale_mio) Mio."

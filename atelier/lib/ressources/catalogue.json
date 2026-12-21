@@ -1,0 +1,4326 @@
+{
+ "version": 1,
+ "base": "/lib/ressources/",
+ "unite": "metre",
+ "three": "0.160.0",
+ "textures": {
+  "asphalte": {
+   "nom": "asphalte",
+   "type": "texture",
+   "dimensions": [
+    2048,
+    2048
+   ],
+   "espace_couleur": {
+    "couleur": "sRGB",
+    "normale": "lineaire OpenGL",
+    "orm": "lineaire R=AO G=rugosite B=0 (avant JPEG)"
+   },
+   "tuilable": true,
+   "usage": "Sol ou matériau PBR répétable ; repetition = nombre de tuiles par surface.",
+   "source": {
+    "source": "Poly Haven",
+    "id": "asphalt_02",
+    "page": "https://polyhaven.com/a/asphalt_02",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Rob Tuytel"
+    ],
+    "fichiers": [
+     "textures/asphalte/couleur.jpg",
+     "textures/asphalte/normale.jpg",
+     "textures/asphalte/rugosite.jpg",
+     "textures/asphalte/ao.jpg"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "textures/asphalte/couleur.jpg",
+     "octets": 2053128
+    },
+    {
+     "fichier": "textures/asphalte/normale.jpg",
+     "octets": 2653733
+    },
+    {
+     "fichier": "textures/asphalte/orm.jpg",
+     "octets": 2358548
+    }
+   ],
+   "octets": 7065409,
+   "fichiers_jeu": [
+    {
+     "fichier": "textures/asphalte/couleur_1k.jpg",
+     "octets": 547646
+    },
+    {
+     "fichier": "textures/asphalte/normale_1k.jpg",
+     "octets": 809950
+    },
+    {
+     "fichier": "textures/asphalte/orm_1k.jpg",
+     "octets": 760455
+    }
+   ]
+  },
+  "asphalte_piste": {
+   "nom": "asphalte_piste",
+   "type": "texture",
+   "dimensions": [
+    2048,
+    2048
+   ],
+   "espace_couleur": {
+    "couleur": "sRGB",
+    "normale": "lineaire OpenGL",
+    "orm": "lineaire R=AO G=rugosite B=0 (avant JPEG)"
+   },
+   "tuilable": true,
+   "usage": "Sol ou matériau PBR répétable ; repetition = nombre de tuiles par surface.",
+   "source": {
+    "source": "Poly Haven",
+    "id": "asphalt_track",
+    "page": "https://polyhaven.com/a/asphalt_track",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Dimitrios Savva"
+    ],
+    "fichiers": [
+     "textures/asphalte_piste/couleur.jpg",
+     "textures/asphalte_piste/normale.jpg",
+     "textures/asphalte_piste/rugosite.jpg",
+     "textures/asphalte_piste/ao.jpg"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "textures/asphalte_piste/couleur.jpg",
+     "octets": 1501145
+    },
+    {
+     "fichier": "textures/asphalte_piste/normale.jpg",
+     "octets": 1392568
+    },
+    {
+     "fichier": "textures/asphalte_piste/orm.jpg",
+     "octets": 707865
+    }
+   ],
+   "octets": 3601578,
+   "fichiers_jeu": [
+    {
+     "fichier": "textures/asphalte_piste/couleur_1k.jpg",
+     "octets": 368471
+    },
+    {
+     "fichier": "textures/asphalte_piste/normale_1k.jpg",
+     "octets": 343743
+    },
+    {
+     "fichier": "textures/asphalte_piste/orm_1k.jpg",
+     "octets": 164422
+    }
+   ]
+  },
+  "herbe": {
+   "nom": "herbe",
+   "type": "texture",
+   "dimensions": [
+    2048,
+    2048
+   ],
+   "espace_couleur": {
+    "couleur": "sRGB",
+    "normale": "lineaire OpenGL",
+    "orm": "lineaire R=AO G=rugosite B=0 (avant JPEG)"
+   },
+   "tuilable": true,
+   "usage": "Sol ou matériau PBR répétable ; repetition = nombre de tuiles par surface.",
+   "source": {
+    "source": "Poly Haven",
+    "id": "leafy_grass",
+    "page": "https://polyhaven.com/a/leafy_grass",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Charlotte Baglioni"
+    ],
+    "fichiers": [
+     "textures/herbe/couleur.jpg",
+     "textures/herbe/normale.jpg",
+     "textures/herbe/rugosite.jpg",
+     "textures/herbe/ao.jpg"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "textures/herbe/couleur.jpg",
+     "octets": 2201363
+    },
+    {
+     "fichier": "textures/herbe/normale.jpg",
+     "octets": 3090207
+    },
+    {
+     "fichier": "textures/herbe/orm.jpg",
+     "octets": 2357593
+    }
+   ],
+   "octets": 7649163,
+   "fichiers_jeu": [
+    {
+     "fichier": "textures/herbe/couleur_1k.jpg",
+     "octets": 644627
+    },
+    {
+     "fichier": "textures/herbe/normale_1k.jpg",
+     "octets": 1008078
+    },
+    {
+     "fichier": "textures/herbe/orm_1k.jpg",
+     "octets": 662934
+    }
+   ]
+  },
+  "herbe_seche": {
+   "nom": "herbe_seche",
+   "type": "texture",
+   "dimensions": [
+    2048,
+    2048
+   ],
+   "espace_couleur": {
+    "couleur": "sRGB",
+    "normale": "lineaire OpenGL",
+    "orm": "lineaire R=AO G=rugosite B=0 (avant JPEG)"
+   },
+   "tuilable": true,
+   "usage": "Sol ou matériau PBR répétable ; repetition = nombre de tuiles par surface.",
+   "source": {
+    "source": "Poly Haven",
+    "id": "sparse_grass",
+    "page": "https://polyhaven.com/a/sparse_grass",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Amal Kumar"
+    ],
+    "fichiers": [
+     "textures/herbe_seche/couleur.jpg",
+     "textures/herbe_seche/normale.jpg",
+     "textures/herbe_seche/rugosite.jpg",
+     "textures/herbe_seche/ao.jpg"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "textures/herbe_seche/couleur.jpg",
+     "octets": 1504259
+    },
+    {
+     "fichier": "textures/herbe_seche/normale.jpg",
+     "octets": 2979304
+    },
+    {
+     "fichier": "textures/herbe_seche/orm.jpg",
+     "octets": 2090686
+    }
+   ],
+   "octets": 6574249,
+   "fichiers_jeu": [
+    {
+     "fichier": "textures/herbe_seche/couleur_1k.jpg",
+     "octets": 449476
+    },
+    {
+     "fichier": "textures/herbe_seche/normale_1k.jpg",
+     "octets": 982692
+    },
+    {
+     "fichier": "textures/herbe_seche/orm_1k.jpg",
+     "octets": 629211
+    }
+   ]
+  },
+  "terre": {
+   "nom": "terre",
+   "type": "texture",
+   "dimensions": [
+    2048,
+    2048
+   ],
+   "espace_couleur": {
+    "couleur": "sRGB",
+    "normale": "lineaire OpenGL",
+    "orm": "lineaire R=AO G=rugosite B=0 (avant JPEG)"
+   },
+   "tuilable": true,
+   "usage": "Sol ou matériau PBR répétable ; repetition = nombre de tuiles par surface.",
+   "source": {
+    "source": "Poly Haven",
+    "id": "brown_mud_leaves_01",
+    "page": "https://polyhaven.com/a/brown_mud_leaves_01",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Rob Tuytel"
+    ],
+    "fichiers": [
+     "textures/terre/couleur.jpg",
+     "textures/terre/normale.jpg",
+     "textures/terre/rugosite.jpg",
+     "textures/terre/ao.jpg"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "textures/terre/couleur.jpg",
+     "octets": 2080002
+    },
+    {
+     "fichier": "textures/terre/normale.jpg",
+     "octets": 2877674
+    },
+    {
+     "fichier": "textures/terre/orm.jpg",
+     "octets": 2025817
+    }
+   ],
+   "octets": 6983493,
+   "fichiers_jeu": [
+    {
+     "fichier": "textures/terre/couleur_1k.jpg",
+     "octets": 646567
+    },
+    {
+     "fichier": "textures/terre/normale_1k.jpg",
+     "octets": 1030310
+    },
+    {
+     "fichier": "textures/terre/orm_1k.jpg",
+     "octets": 631415
+    }
+   ]
+  },
+  "roche": {
+   "nom": "roche",
+   "type": "texture",
+   "dimensions": [
+    2048,
+    2048
+   ],
+   "espace_couleur": {
+    "couleur": "sRGB",
+    "normale": "lineaire OpenGL",
+    "orm": "lineaire R=AO G=rugosite B=0 (avant JPEG)"
+   },
+   "tuilable": true,
+   "usage": "Sol ou matériau PBR répétable ; repetition = nombre de tuiles par surface.",
+   "source": {
+    "source": "Poly Haven",
+    "id": "rock_face_03",
+    "page": "https://polyhaven.com/a/rock_face_03",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Dario Barresi",
+     "Rico Cilliers"
+    ],
+    "fichiers": [
+     "textures/roche/couleur.jpg",
+     "textures/roche/normale.jpg",
+     "textures/roche/rugosite.jpg",
+     "textures/roche/ao.jpg"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "textures/roche/couleur.jpg",
+     "octets": 1530848
+    },
+    {
+     "fichier": "textures/roche/normale.jpg",
+     "octets": 1995040
+    },
+    {
+     "fichier": "textures/roche/orm.jpg",
+     "octets": 1304573
+    }
+   ],
+   "octets": 4830461,
+   "fichiers_jeu": [
+    {
+     "fichier": "textures/roche/couleur_1k.jpg",
+     "octets": 426497
+    },
+    {
+     "fichier": "textures/roche/normale_1k.jpg",
+     "octets": 657284
+    },
+    {
+     "fichier": "textures/roche/orm_1k.jpg",
+     "octets": 380024
+    }
+   ]
+  },
+  "roche_aerienne": {
+   "nom": "roche_aerienne",
+   "type": "texture",
+   "dimensions": [
+    2048,
+    2048
+   ],
+   "espace_couleur": {
+    "couleur": "sRGB",
+    "normale": "lineaire OpenGL",
+    "orm": "lineaire R=AO G=rugosite B=0 (avant JPEG)"
+   },
+   "tuilable": true,
+   "usage": "Sol ou matériau PBR répétable ; repetition = nombre de tuiles par surface.",
+   "source": {
+    "source": "Poly Haven",
+    "id": "aerial_rocks_02",
+    "page": "https://polyhaven.com/a/aerial_rocks_02",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Rob Tuytel"
+    ],
+    "fichiers": [
+     "textures/roche_aerienne/couleur.jpg",
+     "textures/roche_aerienne/normale.jpg",
+     "textures/roche_aerienne/rugosite.jpg",
+     "textures/roche_aerienne/ao.jpg"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "textures/roche_aerienne/couleur.jpg",
+     "octets": 1718822
+    },
+    {
+     "fichier": "textures/roche_aerienne/normale.jpg",
+     "octets": 2417957
+    },
+    {
+     "fichier": "textures/roche_aerienne/orm.jpg",
+     "octets": 1447774
+    }
+   ],
+   "octets": 5584553,
+   "fichiers_jeu": [
+    {
+     "fichier": "textures/roche_aerienne/couleur_1k.jpg",
+     "octets": 532882
+    },
+    {
+     "fichier": "textures/roche_aerienne/normale_1k.jpg",
+     "octets": 803724
+    },
+    {
+     "fichier": "textures/roche_aerienne/orm_1k.jpg",
+     "octets": 470970
+    }
+   ]
+  },
+  "neige": {
+   "nom": "neige",
+   "type": "texture",
+   "dimensions": [
+    2048,
+    2048
+   ],
+   "espace_couleur": {
+    "couleur": "sRGB",
+    "normale": "lineaire OpenGL",
+    "orm": "lineaire R=AO G=rugosite B=0 (avant JPEG)"
+   },
+   "tuilable": true,
+   "usage": "Sol ou matériau PBR répétable ; repetition = nombre de tuiles par surface.",
+   "source": {
+    "source": "Poly Haven",
+    "id": "snow_02",
+    "page": "https://polyhaven.com/a/snow_02",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Rob Tuytel"
+    ],
+    "fichiers": [
+     "textures/neige/couleur.jpg",
+     "textures/neige/normale.jpg",
+     "textures/neige/rugosite.jpg",
+     "textures/neige/ao.jpg"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "textures/neige/couleur.jpg",
+     "octets": 723888
+    },
+    {
+     "fichier": "textures/neige/normale.jpg",
+     "octets": 2477546
+    },
+    {
+     "fichier": "textures/neige/orm.jpg",
+     "octets": 708377
+    }
+   ],
+   "octets": 3909811,
+   "fichiers_jeu": [
+    {
+     "fichier": "textures/neige/couleur_1k.jpg",
+     "octets": 206113
+    },
+    {
+     "fichier": "textures/neige/normale_1k.jpg",
+     "octets": 666280
+    },
+    {
+     "fichier": "textures/neige/orm_1k.jpg",
+     "octets": 200276
+    }
+   ]
+  },
+  "ecorce": {
+   "nom": "ecorce",
+   "type": "texture",
+   "dimensions": [
+    2048,
+    2048
+   ],
+   "espace_couleur": {
+    "couleur": "sRGB",
+    "normale": "lineaire OpenGL",
+    "orm": "lineaire R=AO G=rugosite B=0 (avant JPEG)"
+   },
+   "tuilable": true,
+   "usage": "Sol ou matériau PBR répétable ; repetition = nombre de tuiles par surface.",
+   "source": {
+    "source": "Poly Haven",
+    "id": "bark_brown_02",
+    "page": "https://polyhaven.com/a/bark_brown_02",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Rob Tuytel"
+    ],
+    "fichiers": [
+     "textures/ecorce/couleur.jpg",
+     "textures/ecorce/normale.jpg",
+     "textures/ecorce/rugosite.jpg",
+     "textures/ecorce/ao.jpg"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "textures/ecorce/couleur.jpg",
+     "octets": 1500472
+    },
+    {
+     "fichier": "textures/ecorce/normale.jpg",
+     "octets": 2068037
+    },
+    {
+     "fichier": "textures/ecorce/orm.jpg",
+     "octets": 1481570
+    }
+   ],
+   "octets": 5050079,
+   "fichiers_jeu": [
+    {
+     "fichier": "textures/ecorce/couleur_1k.jpg",
+     "octets": 527973
+    },
+    {
+     "fichier": "textures/ecorce/normale_1k.jpg",
+     "octets": 777200
+    },
+    {
+     "fichier": "textures/ecorce/orm_1k.jpg",
+     "octets": 520925
+    }
+   ]
+  },
+  "ecorce_pin": {
+   "nom": "ecorce_pin",
+   "type": "texture",
+   "dimensions": [
+    2048,
+    2048
+   ],
+   "espace_couleur": {
+    "couleur": "sRGB",
+    "normale": "lineaire OpenGL",
+    "orm": "lineaire R=AO G=rugosite B=0 (avant JPEG)"
+   },
+   "tuilable": true,
+   "usage": "Sol ou matériau PBR répétable ; repetition = nombre de tuiles par surface.",
+   "source": {
+    "source": "Poly Haven",
+    "id": "pine_bark",
+    "page": "https://polyhaven.com/a/pine_bark",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Dimitrios Savva"
+    ],
+    "fichiers": [
+     "textures/ecorce_pin/couleur.jpg",
+     "textures/ecorce_pin/normale.jpg",
+     "textures/ecorce_pin/rugosite.jpg",
+     "textures/ecorce_pin/ao.jpg"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "textures/ecorce_pin/couleur.jpg",
+     "octets": 1210598
+    },
+    {
+     "fichier": "textures/ecorce_pin/normale.jpg",
+     "octets": 2109127
+    },
+    {
+     "fichier": "textures/ecorce_pin/orm.jpg",
+     "octets": 1358758
+    }
+   ],
+   "octets": 4678483,
+   "fichiers_jeu": [
+    {
+     "fichier": "textures/ecorce_pin/couleur_1k.jpg",
+     "octets": 376743
+    },
+    {
+     "fichier": "textures/ecorce_pin/normale_1k.jpg",
+     "octets": 689053
+    },
+    {
+     "fichier": "textures/ecorce_pin/orm_1k.jpg",
+     "octets": 437906
+    }
+   ]
+  },
+  "gravier": {
+   "nom": "gravier",
+   "type": "texture",
+   "dimensions": [
+    2048,
+    2048
+   ],
+   "espace_couleur": {
+    "couleur": "sRGB",
+    "normale": "lineaire OpenGL",
+    "orm": "lineaire R=AO G=rugosite B=0 (avant JPEG)"
+   },
+   "tuilable": true,
+   "usage": "Sol ou matériau PBR répétable ; repetition = nombre de tuiles par surface.",
+   "source": {
+    "source": "Poly Haven",
+    "id": "gravelly_sand",
+    "page": "https://polyhaven.com/a/gravelly_sand",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Dario Barresi"
+    ],
+    "fichiers": [
+     "textures/gravier/couleur.jpg",
+     "textures/gravier/normale.jpg",
+     "textures/gravier/rugosite.jpg",
+     "textures/gravier/ao.jpg"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "textures/gravier/couleur.jpg",
+     "octets": 1934016
+    },
+    {
+     "fichier": "textures/gravier/normale.jpg",
+     "octets": 2994721
+    },
+    {
+     "fichier": "textures/gravier/orm.jpg",
+     "octets": 1596428
+    }
+   ],
+   "octets": 6525165,
+   "fichiers_jeu": [
+    {
+     "fichier": "textures/gravier/couleur_1k.jpg",
+     "octets": 520606
+    },
+    {
+     "fichier": "textures/gravier/normale_1k.jpg",
+     "octets": 918605
+    },
+    {
+     "fichier": "textures/gravier/orm_1k.jpg",
+     "octets": 438788
+    }
+   ]
+  },
+  "sol_foret": {
+   "nom": "sol_foret",
+   "type": "texture",
+   "dimensions": [
+    2048,
+    2048
+   ],
+   "tuilable": true,
+   "source": {
+    "source": "Poly Haven",
+    "id": "forest_floor",
+    "page": "https://polyhaven.com/a/forest_floor",
+    "auteurs": [
+     "eye-candy.xyz"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+     "api": "https://api.polyhaven.com/info/forest_floor",
+     "politique": "https://polyhaven.com/license",
+     "champ_licence_api": null,
+     "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": [
+     "textures/sol_foret/couleur.jpg",
+     "textures/sol_foret/normale.jpg",
+     "textures/sol_foret/rugosite.jpg",
+     "textures/sol_foret/ao.jpg"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "textures/sol_foret/couleur.jpg",
+     "octets": 2597820
+    },
+    {
+     "fichier": "textures/sol_foret/normale.jpg",
+     "octets": 2635028
+    },
+    {
+     "fichier": "textures/sol_foret/orm.jpg",
+     "octets": 1850581
+    }
+   ],
+   "fichiers_jeu": [
+    {
+     "fichier": "textures/sol_foret/couleur_1k.jpg",
+     "octets": 642806
+    },
+    {
+     "fichier": "textures/sol_foret/normale_1k.jpg",
+     "octets": 840681
+    },
+    {
+     "fichier": "textures/sol_foret/orm_1k.jpg",
+     "octets": 425092
+    }
+   ],
+   "octets": 7083429,
+   "espace_couleur": {
+    "couleur": "sRGB",
+    "normale": "lineaire OpenGL",
+    "orm": "lineaire R=AO G=rugosite B=0 (avant JPEG)"
+   },
+   "usage": "Sous-bois : feuilles et humus ; varier rotation et échelle de tuile."
+  },
+  "sol_rocheux": {
+   "nom": "sol_rocheux",
+   "type": "texture",
+   "dimensions": [
+    2048,
+    2048
+   ],
+   "tuilable": true,
+   "source": {
+    "source": "Poly Haven",
+    "id": "rocky_terrain_02",
+    "page": "https://polyhaven.com/a/rocky_terrain_02",
+    "auteurs": [
+     "Amal Kumar"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+     "api": "https://api.polyhaven.com/info/rocky_terrain_02",
+     "politique": "https://polyhaven.com/license",
+     "champ_licence_api": null,
+     "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": [
+     "textures/sol_rocheux/couleur.jpg",
+     "textures/sol_rocheux/normale.jpg",
+     "textures/sol_rocheux/rugosite.jpg",
+     "textures/sol_rocheux/ao.jpg"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "textures/sol_rocheux/couleur.jpg",
+     "octets": 1215695
+    },
+    {
+     "fichier": "textures/sol_rocheux/normale.jpg",
+     "octets": 1751731
+    },
+    {
+     "fichier": "textures/sol_rocheux/orm.jpg",
+     "octets": 626610
+    }
+   ],
+   "fichiers_jeu": [
+    {
+     "fichier": "textures/sol_rocheux/couleur_1k.jpg",
+     "octets": 333105
+    },
+    {
+     "fichier": "textures/sol_rocheux/normale_1k.jpg",
+     "octets": 446906
+    },
+    {
+     "fichier": "textures/sol_rocheux/orm_1k.jpg",
+     "octets": 170663
+    }
+   ],
+   "octets": 3594036,
+   "espace_couleur": {
+    "couleur": "sRGB",
+    "normale": "lineaire OpenGL",
+    "orm": "lineaire R=AO G=rugosite B=0 (avant JPEG)"
+   },
+   "usage": "Terrain rocheux moussu, petites pierres et terre ; transition verte des bas-côtés vers les affleurements."
+  }
+ },
+ "ciels": {
+  "jour": {
+   "nom": "jour",
+   "type": "ciel",
+   "dimensions": [
+    2048,
+    1024
+   ],
+   "format": "Radiance RGBE HDR 2K, réduction linéaire 2×2 ; original 4K conservé, PMREM séparée.",
+   "usage": "Fond HDR net sans bandes et éclairage, compromis chargement du jeu ; original_4k disponible pour exports.",
+   "source": {
+    "source": "Poly Haven",
+    "id": "kloofendal_48d_partly_cloudy_puresky",
+    "page": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Greg Zaal",
+     "Jarod Guest"
+    ],
+    "fichiers": [
+     "ciels/jour_4k.hdr"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "ciels/jour_2k.hdr",
+     "octets": 5546489
+    }
+   ],
+   "octets": 5546489,
+   "original_4k": "ciels/jour_4k.hdr",
+   "direction_lumiere": [
+    0.5545620062863689,
+    0.7419804117208311,
+    0.3767307391310449
+   ],
+   "fond_4k": {
+    "fichier": "ciels/jour_4k.hdr",
+    "octets": 20674857,
+    "dimensions": [
+     4096,
+     2048
+    ]
+   }
+  },
+  "coucher": {
+   "nom": "coucher",
+   "type": "ciel",
+   "dimensions": [
+    2048,
+    1024
+   ],
+   "format": "Radiance RGBE HDR 2K, réduction linéaire 2×2 ; original 4K conservé, PMREM séparée.",
+   "usage": "Fond HDR net sans bandes et éclairage, compromis chargement du jeu ; original_4k disponible pour exports.",
+   "source": {
+    "source": "Poly Haven",
+    "id": "kloppenheim_06_puresky",
+    "page": "https://polyhaven.com/a/kloppenheim_06_puresky",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Greg Zaal",
+     "Jarod Guest"
+    ],
+    "fichiers": [
+     "ciels/coucher_4k.hdr"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "ciels/coucher_2k.hdr",
+     "octets": 4659237
+    }
+   ],
+   "octets": 4659237,
+   "original_4k": "ciels/coucher_4k.hdr",
+   "direction_lumiere": [
+    0.7557054630227001,
+    0.18,
+    0.6498568719839308
+   ],
+   "fond_4k": {
+    "fichier": "ciels/coucher_4k.hdr",
+    "octets": 17385661,
+    "dimensions": [
+     4096,
+     2048
+    ]
+   }
+  },
+  "nuit": {
+   "nom": "nuit",
+   "type": "ciel",
+   "dimensions": [
+    2048,
+    1024
+   ],
+   "format": "Radiance RGBE HDR 2K, réduction linéaire 2×2 ; original 4K conservé, PMREM séparée.",
+   "usage": "Fond HDR net sans bandes et éclairage, compromis chargement du jeu ; original_4k disponible pour exports.",
+   "source": {
+    "source": "Poly Haven",
+    "id": "kloppenheim_02_puresky",
+    "page": "https://polyhaven.com/a/kloppenheim_02_puresky",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Greg Zaal",
+     "Jarod Guest"
+    ],
+    "fichiers": [
+     "ciels/nuit_4k.hdr"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "ciels/nuit_2k.hdr",
+     "octets": 5659483
+    }
+   ],
+   "octets": 5659483,
+   "original_4k": "ciels/nuit_4k.hdr",
+   "direction_lumiere": [
+    0.7777676879927574,
+    0.2917522632349894,
+    0.5567387541851763
+   ],
+   "fond_4k": {
+    "fichier": "ciels/nuit_4k.hdr",
+    "octets": 21972975,
+    "dimensions": [
+     4096,
+     2048
+    ]
+   }
+  },
+  "coucher_dore": {
+   "nom": "coucher_dore",
+   "type": "ciel",
+   "dimensions": [
+    2048,
+    1024
+   ],
+   "format": "Radiance RGBE HDR 2K, moyenne linéaire 2×2 ; fond 4K natif séparé, PMREM locale.",
+   "source": {
+    "source": "Poly Haven",
+    "id": "belfast_sunset_puresky",
+    "page": "https://polyhaven.com/a/belfast_sunset_puresky",
+    "auteurs": [
+     "Greg Zaal",
+     "Dimitrios Savva",
+     "Jarod Guest"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+     "api": "https://api.polyhaven.com/info/belfast_sunset_puresky",
+     "politique": "https://polyhaven.com/license",
+     "champ_licence_api": null,
+     "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": [
+     "ciels/belfast_sunset_puresky_4k.hdr"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "ciels/coucher_dore_2k.hdr",
+     "octets": 4738883
+    }
+   ],
+   "original_4k": "ciels/coucher_dore_4k.hdr",
+   "direction_lumiere": [
+    0.7911238762474169,
+    0.0360407415207063,
+    0.6105932176022755
+   ],
+   "mesure_lumiere": {
+    "methode": "Pixel de luminance maximale de l’hémisphère supérieur du HDRI 4K ; convention RGBELoader/three.js r160 ; direction unitaire sans hauteur artificielle.",
+    "pixel_4k": [
+     2476,
+     1000
+    ],
+    "elevation_degres": 2.065,
+    "luminance_pic": 29.4318,
+    "direction_diffuse": false
+   },
+   "usage": "Fin d’après-midi dorée, soleil bas et nuages.",
+   "octets": 4738883,
+   "fond_4k": {
+    "fichier": "ciels/coucher_dore_4k.hdr",
+    "octets": 17420114,
+    "dimensions": [
+     4096,
+     2048
+    ]
+   }
+  },
+  "couvert": {
+   "nom": "couvert",
+   "type": "ciel",
+   "dimensions": [
+    2048,
+    1024
+   ],
+   "format": "Radiance RGBE HDR 2K, moyenne linéaire 2×2 ; fond 4K natif séparé, PMREM locale.",
+   "source": {
+    "source": "Poly Haven",
+    "id": "kloofendal_overcast_puresky",
+    "page": "https://polyhaven.com/a/kloofendal_overcast_puresky",
+    "auteurs": [
+     "Greg Zaal"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+     "api": "https://api.polyhaven.com/info/kloofendal_overcast_puresky",
+     "politique": "https://polyhaven.com/license",
+     "champ_licence_api": null,
+     "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": [
+     "ciels/couvert_4k.hdr"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "ciels/couvert_2k.hdr",
+     "octets": 4539669
+    }
+   ],
+   "original_4k": "ciels/couvert_4k.hdr",
+   "direction_lumiere": [
+    0.8008432534542493,
+    0.39187614445292235,
+    0.45286109438273175
+   ],
+   "mesure_lumiere": {
+    "methode": "Pixel de luminance maximale de l’hémisphère supérieur du HDRI 4K ; convention RGBELoader/three.js r160 ; direction unitaire sans hauteur artificielle.",
+    "pixel_4k": [
+     2383,
+     761
+    ],
+    "elevation_degres": 23.071,
+    "luminance_pic": 6.000143749999999,
+    "direction_diffuse": true
+   },
+   "usage": "Ciel gris couvert pour météo pluvieuse ; éclairage diffus, faible ombre directionnelle conseillée.",
+   "octets": 4539669,
+   "fond_4k": {
+    "fichier": "ciels/couvert_4k.hdr",
+    "octets": 16953534,
+    "dimensions": [
+     4096,
+     2048
+    ]
+   }
+  }
+ },
+ "modeles": {
+  "sapin": {
+   "nom": "sapin",
+   "type": "arbre",
+   "source": {
+    "source": "Poly Haven",
+    "id": "fir_sapling_medium",
+    "page": "https://polyhaven.com/a/fir_sapling_medium",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Rob Tuytel",
+     "Rico Cilliers"
+    ],
+    "fichiers": [
+     "modeles/fir_sapling_medium/fir_sapling_medium_1k.gltf",
+     "modeles/fir_sapling_medium/textures/fir_sapling_medium_branches_nor_gl_1k.jpg",
+     "modeles/fir_sapling_medium/textures/fir_sapling_medium_branches_diff_1k.jpg",
+     "modeles/fir_sapling_medium/textures/fir_sapling_medium_branches_arm_1k.jpg",
+     "modeles/fir_sapling_medium/textures/fir_sapling_medium_twigs_nor_gl_1k.jpg",
+     "modeles/fir_sapling_medium/textures/fir_sapling_medium_twigs_diff_1k.jpg",
+     "modeles/fir_sapling_medium/textures/fir_sapling_medium_twigs_arm_1k.jpg",
+     "modeles/fir_sapling_medium/fir_sapling_medium.bin"
+    ]
+   },
+   "variante": "fir_sapling_medium_a_LOD0",
+   "triangles_originaux_variante": 685046,
+   "feuillage": "Cartes photographiques regroupées, deux nappes de rameaux tournées de 0,42 rad, alphaTest 0,34 ; LOD et imposteurs régénérés.",
+   "dimensions": [
+    4.98789,
+    8.82633,
+    5.27587
+   ],
+   "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+   "usage": "Instancier ; LOD0 proche, LOD1 moyen, atlas 8 vues loin. ; rameaux densifiés (deux nappes tournées, alphaTest .34). ; rameaux densifiés (deux nappes tournées, alphaTest .34).",
+   "lods": {
+    "LOD0": {
+     "fichier": "modeles/sapin.glb",
+     "octets": 3475324,
+     "triangles": 18961,
+     "textures": 1024,
+     "primitives": 3,
+     "dimensions": [
+      4.98789,
+      8.82633,
+      5.27587
+     ]
+    },
+    "LOD1": {
+     "fichier": "modeles/sapin_lod1.glb",
+     "octets": 989372,
+     "triangles": 4678,
+     "textures": 512,
+     "primitives": 3,
+     "dimensions": [
+      4.98789,
+      8.82633,
+      5.27587
+     ]
+    }
+   },
+   "imposteur": {
+    "taille_metres": 9.708963,
+    "centre_y": 4.413165,
+    "vues": 8,
+    "pas_angle": 0.7853981633974483,
+    "origine_angle": "+Z vers +X, atan2(x,z), rotation Y du modèle soustraite",
+    "tuile": [
+     512,
+     512
+    ],
+    "colonnes": 8,
+    "lignes": 1,
+    "couleurs": {
+     "fichier": "imposteurs/sapin.png",
+     "octets": 1292814
+    },
+    "normales": {
+     "fichier": "imposteurs/sapin_normales.png",
+     "octets": 2100325
+    },
+    "dimensions": [
+     4096,
+     512
+    ],
+    "triangles": 2,
+    "usage": "Couleur albédo et normales monde, éclairage dynamique ; interpolation des deux angles voisins. Même centre et emprise que LOD0."
+   },
+   "fichiers": [
+    {
+     "fichier": "modeles/sapin.glb",
+     "octets": 3475324
+    },
+    {
+     "fichier": "modeles/sapin_lod1.glb",
+     "octets": 989372
+    },
+    {
+     "fichier": "imposteurs/sapin.png",
+     "octets": 1292814
+    },
+    {
+     "fichier": "imposteurs/sapin_normales.png",
+     "octets": 2100325
+    }
+   ],
+   "octets": 7857835
+  },
+  "pin": {
+   "nom": "pin",
+   "type": "arbre",
+   "source": {
+    "source": "Poly Haven",
+    "id": "pine_sapling_small",
+    "page": "https://polyhaven.com/a/pine_sapling_small",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Rob Tuytel",
+     "Rico Cilliers"
+    ],
+    "fichiers": [
+     "modeles/pine_sapling_small/pine_sapling_small_1k.gltf",
+     "modeles/pine_sapling_small/textures/pine_sapling_small_twig_arm_1k.jpg",
+     "modeles/pine_sapling_small/textures/pine_sapling_small_twig_diff_1k.jpg",
+     "modeles/pine_sapling_small/textures/pine_sapling_small_bark_nor_gl_1k.jpg",
+     "modeles/pine_sapling_small/pine_sapling_small.bin",
+     "modeles/pine_sapling_small/textures/pine_sapling_small_bark_diff_1k.jpg",
+     "modeles/pine_sapling_small/textures/pine_sapling_small_bark_arm_1k.jpg",
+     "modeles/pine_sapling_small/textures/pine_sapling_small_twig_nor_gl_1k.jpg"
+    ]
+   },
+   "variante": "pine_sapling_small_a",
+   "triangles_originaux_variante": 142506,
+   "feuillage": "Cartes photographiques regroupées, deux nappes de rameaux tournées de 0,42 rad, alphaTest 0,34 ; LOD et imposteurs régénérés.",
+   "dimensions": [
+    0.78767,
+    1.29896,
+    0.72742
+   ],
+   "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+   "usage": "Instancier ; LOD0 proche, LOD1 moyen, atlas 8 vues loin. ; rameaux densifiés (deux nappes tournées, alphaTest .34). ; rameaux densifiés (deux nappes tournées, alphaTest .34).",
+   "lods": {
+    "LOD0": {
+     "fichier": "modeles/pin.glb",
+     "octets": 4223192,
+     "triangles": 23140,
+     "textures": 1024,
+     "primitives": 2,
+     "dimensions": [
+      0.78767,
+      1.29896,
+      0.72742
+     ]
+    },
+    "LOD1": {
+     "fichier": "modeles/pin_lod1.glb",
+     "octets": 1195056,
+     "triangles": 5350,
+     "textures": 512,
+     "primitives": 2,
+     "dimensions": [
+      0.78767,
+      1.29896,
+      0.72742
+     ]
+    }
+   },
+   "imposteur": {
+    "taille_metres": 1.428856,
+    "centre_y": 0.64948,
+    "vues": 8,
+    "pas_angle": 0.7853981633974483,
+    "origine_angle": "+Z vers +X, atan2(x,z), rotation Y du modèle soustraite",
+    "tuile": [
+     512,
+     512
+    ],
+    "colonnes": 8,
+    "lignes": 1,
+    "couleurs": {
+     "fichier": "imposteurs/pin.png",
+     "octets": 1095848
+    },
+    "normales": {
+     "fichier": "imposteurs/pin_normales.png",
+     "octets": 1416779
+    },
+    "dimensions": [
+     4096,
+     512
+    ],
+    "triangles": 2,
+    "usage": "Couleur albédo et normales monde, éclairage dynamique ; interpolation des deux angles voisins. Même centre et emprise que LOD0."
+   },
+   "fichiers": [
+    {
+     "fichier": "modeles/pin.glb",
+     "octets": 4223192
+    },
+    {
+     "fichier": "modeles/pin_lod1.glb",
+     "octets": 1195056
+    },
+    {
+     "fichier": "imposteurs/pin.png",
+     "octets": 1095848
+    },
+    {
+     "fichier": "imposteurs/pin_normales.png",
+     "octets": 1416779
+    }
+   ],
+   "octets": 7930875
+  },
+  "jacaranda": {
+   "nom": "jacaranda",
+   "type": "arbre",
+   "source": {
+    "source": "Poly Haven",
+    "id": "jacaranda_tree",
+    "page": "https://polyhaven.com/a/jacaranda_tree",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Rob Tuytel",
+     "Rico Cilliers"
+    ],
+    "fichiers": [
+     "modeles/jacaranda_tree/jacaranda_tree_1k.gltf",
+     "modeles/jacaranda_tree/textures/jacaranda_tree_branches_nor_gl_1k.jpg",
+     "modeles/jacaranda_tree/textures/jacaranda_tree_branches_diff_1k.jpg",
+     "modeles/jacaranda_tree/textures/jacaranda_tree_branches_arm_1k.jpg",
+     "modeles/jacaranda_tree/textures/jacaranda_tree_trunk_nor_gl_1k.jpg",
+     "modeles/jacaranda_tree/textures/jacaranda_tree_trunk_diff_1k.jpg",
+     "modeles/jacaranda_tree/textures/jacaranda_tree_trunk_arm_1k.jpg",
+     "modeles/jacaranda_tree/textures/jacaranda_tree_leaves_nor_gl_1k.jpg",
+     "modeles/jacaranda_tree/textures/jacaranda_tree_leaves_diff_1k.jpg",
+     "modeles/jacaranda_tree/textures/jacaranda_tree_leaves_arm_1k.jpg",
+     "modeles/jacaranda_tree/jacaranda_tree.bin"
+    ]
+   },
+   "variante": "jacaranda_tree_LOD0",
+   "triangles_originaux_variante": 3863832,
+   "feuillage": "Regroupement spatial des aiguilles ou folioles en bouquets de cartes croisées utilisant le rameau alpha original ; densité compensée au LOD1.",
+   "dimensions": [
+    24.41705,
+    19.46888,
+    19.15458
+   ],
+   "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+   "usage": "Instancier ; LOD0 proche, LOD1 moyen, atlas 8 vues loin.",
+   "lods": {
+    "LOD0": {
+     "fichier": "modeles/jacaranda.glb",
+     "octets": 4470960,
+     "triangles": 11741,
+     "textures": 1024,
+     "primitives": 3,
+     "dimensions": [
+      24.41705,
+      19.46888,
+      19.15458
+     ]
+    },
+    "LOD1": {
+     "fichier": "modeles/jacaranda_lod1.glb",
+     "octets": 1276208,
+     "triangles": 2752,
+     "textures": 512,
+     "primitives": 3,
+     "dimensions": [
+      24.41705,
+      19.46888,
+      19.15458
+     ]
+    }
+   },
+   "imposteur": {
+    "taille_metres": 26.858755000000002,
+    "centre_y": 9.73444,
+    "vues": 8,
+    "pas_angle": 0.7853981633974483,
+    "origine_angle": "+Z vers +X, atan2(x,z), rotation Y du modèle soustraite",
+    "tuile": [
+     512,
+     512
+    ],
+    "colonnes": 8,
+    "lignes": 1,
+    "couleurs": {
+     "fichier": "imposteurs/jacaranda.png",
+     "octets": 841535
+    },
+    "normales": {
+     "fichier": "imposteurs/jacaranda_normales.png",
+     "octets": 1275040
+    },
+    "dimensions": [
+     4096,
+     512
+    ],
+    "triangles": 2,
+    "usage": "Couleur albédo et normales monde, éclairage dynamique ; interpolation des deux angles voisins. Même centre et emprise que LOD0."
+   },
+   "fichiers": [
+    {
+     "fichier": "modeles/jacaranda.glb",
+     "octets": 4470960
+    },
+    {
+     "fichier": "modeles/jacaranda_lod1.glb",
+     "octets": 1276208
+    },
+    {
+     "fichier": "imposteurs/jacaranda.png",
+     "octets": 841535
+    },
+    {
+     "fichier": "imposteurs/jacaranda_normales.png",
+     "octets": 1275040
+    }
+   ],
+   "octets": 7863743
+  },
+  "arbre_ile": {
+   "nom": "arbre_ile",
+   "type": "arbre",
+   "source": {
+    "source": "Poly Haven",
+    "id": "island_tree_02",
+    "page": "https://polyhaven.com/a/island_tree_02",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Rob Tuytel",
+     "Rico Cilliers"
+    ],
+    "fichiers": [
+     "modeles/island_tree_02/island_tree_02_1k.gltf",
+     "modeles/island_tree_02/textures/island_tree_02_nor_gl_1k.jpg",
+     "modeles/island_tree_02/textures/island_tree_02_diff_1k.jpg",
+     "modeles/island_tree_02/textures/island_tree_02_arm_1k.jpg",
+     "modeles/island_tree_02/textures/island_tree_02_leaves_nor_gl_1k.jpg",
+     "modeles/island_tree_02/textures/island_tree_02_leaves_diff_1k.jpg",
+     "modeles/island_tree_02/textures/island_tree_02_leaves_arm_1k.jpg",
+     "modeles/island_tree_02/textures/island_tree_02_branches_nor_gl_1k.jpg",
+     "modeles/island_tree_02/textures/island_tree_02_branches_diff_1k.jpg",
+     "modeles/island_tree_02/textures/island_tree_02_branches_arm_1k.jpg",
+     "modeles/island_tree_02/island_tree_02.bin"
+    ]
+   },
+   "variante": "island_tree_02_LOD0",
+   "triangles_originaux_variante": 1072213,
+   "feuillage": "Simplification meshoptimizer avec préservation des attributs et élagage des petites composantes.",
+   "dimensions": [
+    4.20775,
+    3.40661,
+    4.0707
+   ],
+   "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+   "usage": "Instancier ; LOD0 proche, LOD1 moyen, atlas 8 vues loin.",
+   "lods": {
+    "LOD0": {
+     "fichier": "modeles/arbre_ile.glb",
+     "octets": 3765084,
+     "triangles": 11674,
+     "textures": 1024,
+     "primitives": 3,
+     "dimensions": [
+      4.20775,
+      3.40661,
+      4.0707
+     ]
+    },
+    "LOD1": {
+     "fichier": "modeles/arbre_ile_lod1.glb",
+     "octets": 1117924,
+     "triangles": 2914,
+     "textures": 512,
+     "primitives": 3,
+     "dimensions": [
+      4.20775,
+      3.40661,
+      4.0707
+     ]
+    }
+   },
+   "imposteur": {
+    "taille_metres": 4.628525000000001,
+    "centre_y": 1.703305,
+    "vues": 8,
+    "pas_angle": 0.7853981633974483,
+    "origine_angle": "+Z vers +X, atan2(x,z), rotation Y du modèle soustraite",
+    "tuile": [
+     512,
+     512
+    ],
+    "colonnes": 8,
+    "lignes": 1,
+    "couleurs": {
+     "fichier": "imposteurs/arbre_ile.png",
+     "octets": 980845
+    },
+    "normales": {
+     "fichier": "imposteurs/arbre_ile_normales.png",
+     "octets": 1274524
+    },
+    "dimensions": [
+     4096,
+     512
+    ],
+    "triangles": 2,
+    "usage": "Couleur albédo et normales monde, éclairage dynamique ; interpolation des deux angles voisins. Même centre et emprise que LOD0."
+   },
+   "fichiers": [
+    {
+     "fichier": "modeles/arbre_ile.glb",
+     "octets": 3765084
+    },
+    {
+     "fichier": "modeles/arbre_ile_lod1.glb",
+     "octets": 1117924
+    },
+    {
+     "fichier": "imposteurs/arbre_ile.png",
+     "octets": 980845
+    },
+    {
+     "fichier": "imposteurs/arbre_ile_normales.png",
+     "octets": 1274524
+    }
+   ],
+   "octets": 7138377
+  },
+  "buisson_1": {
+   "nom": "buisson_1",
+   "type": "buisson",
+   "source": {
+    "source": "Poly Haven",
+    "id": "shrub_02",
+    "page": "https://polyhaven.com/a/shrub_02",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Rico Cilliers"
+    ],
+    "fichiers": [
+     "modeles/shrub_02/shrub_02_1k.gltf",
+     "modeles/shrub_02/textures/shrub_02_arm_1k.jpg",
+     "modeles/shrub_02/textures/shrub_02_nor_gl_1k.jpg",
+     "modeles/shrub_02/shrub_02.bin",
+     "modeles/shrub_02/textures/shrub_02_diff_1k.jpg"
+    ]
+   },
+   "variante": "shrub_02_a",
+   "triangles_originaux_variante": 7590,
+   "feuillage": "Simplification meshoptimizer avec préservation des attributs et élagage des petites composantes.",
+   "dimensions": [
+    1.31201,
+    1.68898,
+    1.64101
+   ],
+   "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+   "usage": "Instancier ; masquer progressivement au-delà de la distance utile.",
+   "lods": {
+    "LOD0": {
+     "fichier": "modeles/buisson_1.glb",
+     "octets": 1571064,
+     "triangles": 2498,
+     "textures": 1024,
+     "primitives": 1,
+     "dimensions": [
+      1.31201,
+      1.68898,
+      1.64101
+     ]
+    },
+    "LOD1": {
+     "fichier": "modeles/buisson_1_lod1.glb",
+     "octets": 377212,
+     "triangles": 613,
+     "textures": 512,
+     "primitives": 1,
+     "dimensions": [
+      1.31201,
+      1.68898,
+      1.64101
+     ]
+    }
+   },
+   "fichiers": [
+    {
+     "fichier": "modeles/buisson_1.glb",
+     "octets": 1571064
+    },
+    {
+     "fichier": "modeles/buisson_1_lod1.glb",
+     "octets": 377212
+    }
+   ],
+   "octets": 1948276
+  },
+  "buisson_2": {
+   "nom": "buisson_2",
+   "type": "buisson",
+   "source": {
+    "source": "Poly Haven",
+    "id": "shrub_03",
+    "page": "https://polyhaven.com/a/shrub_03",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Rico Cilliers"
+    ],
+    "fichiers": [
+     "modeles/shrub_03/shrub_03_1k.gltf",
+     "modeles/shrub_03/shrub_03.bin",
+     "modeles/shrub_03/textures/shrub_03_arm_1k.jpg",
+     "modeles/shrub_03/textures/shrub_03_diff_1k.jpg",
+     "modeles/shrub_03/textures/shrub_03_nor_gl_1k.jpg"
+    ]
+   },
+   "variante": "shrub_03_a",
+   "triangles_originaux_variante": 2385,
+   "feuillage": "Simplification meshoptimizer avec préservation des attributs et élagage des petites composantes.",
+   "dimensions": [
+    0.20062,
+    0.40278,
+    0.1512
+   ],
+   "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+   "usage": "Instancier ; masquer progressivement au-delà de la distance utile.",
+   "lods": {
+    "LOD0": {
+     "fichier": "modeles/buisson_2.glb",
+     "octets": 1950208,
+     "triangles": 2385,
+     "textures": 1024,
+     "primitives": 1,
+     "dimensions": [
+      0.20062,
+      0.40278,
+      0.1512
+     ]
+    },
+    "LOD1": {
+     "fichier": "modeles/buisson_2_lod1.glb",
+     "octets": 400160,
+     "triangles": 625,
+     "textures": 512,
+     "primitives": 1,
+     "dimensions": [
+      0.20062,
+      0.40278,
+      0.1512
+     ]
+    }
+   },
+   "fichiers": [
+    {
+     "fichier": "modeles/buisson_2.glb",
+     "octets": 1950208
+    },
+    {
+     "fichier": "modeles/buisson_2_lod1.glb",
+     "octets": 400160
+    }
+   ],
+   "octets": 2350368
+  },
+  "fougere": {
+   "nom": "fougere",
+   "type": "buisson",
+   "source": {
+    "source": "Poly Haven",
+    "id": "fern_02",
+    "page": "https://polyhaven.com/a/fern_02",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Rob Tuytel",
+     "Rico Cilliers"
+    ],
+    "fichiers": [
+     "modeles/fern_02/fern_02_1k.gltf",
+     "modeles/fern_02/textures/fern_02_arm_1k.jpg",
+     "modeles/fern_02/textures/fern_02_diff_1k.jpg",
+     "modeles/fern_02/textures/fern_02_nor_gl_1k.jpg",
+     "modeles/fern_02/fern_02.bin"
+    ]
+   },
+   "variante": "fern_02_b",
+   "triangles_originaux_variante": 2384,
+   "feuillage": "Simplification meshoptimizer avec préservation des attributs et élagage des petites composantes.",
+   "dimensions": [
+    0.98975,
+    0.42769,
+    0.89369
+   ],
+   "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+   "usage": "Instancier ; masquer progressivement au-delà de la distance utile.",
+   "lods": {
+    "LOD0": {
+     "fichier": "modeles/fougere.glb",
+     "octets": 1397116,
+     "triangles": 2384,
+     "textures": 1024,
+     "primitives": 1,
+     "dimensions": [
+      0.98975,
+      0.42769,
+      0.89369
+     ]
+    },
+    "LOD1": {
+     "fichier": "modeles/fougere_lod1.glb",
+     "octets": 308620,
+     "triangles": 625,
+     "textures": 512,
+     "primitives": 1,
+     "dimensions": [
+      0.98975,
+      0.42769,
+      0.89369
+     ]
+    }
+   },
+   "fichiers": [
+    {
+     "fichier": "modeles/fougere.glb",
+     "octets": 1397116
+    },
+    {
+     "fichier": "modeles/fougere_lod1.glb",
+     "octets": 308620
+    }
+   ],
+   "octets": 1705736
+  },
+  "herbe_haute": {
+   "nom": "herbe_haute",
+   "type": "herbe",
+   "source": {
+    "source": "Poly Haven",
+    "id": "grass_medium_01",
+    "page": "https://polyhaven.com/a/grass_medium_01",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Rob Tuytel",
+     "Rico Cilliers"
+    ],
+    "fichiers": [
+     "modeles/grass_medium_01/grass_medium_01_1k.gltf",
+     "modeles/grass_medium_01/textures/grass_medium_01_nor_gl_1k.jpg",
+     "modeles/grass_medium_01/textures/grass_medium_01_diff_1k.jpg",
+     "modeles/grass_medium_01/textures/grass_medium_01_arm_1k.jpg",
+     "modeles/grass_medium_01/grass_medium_01.bin"
+    ]
+   },
+   "variante": "grass_medium_01_tall_a_LOD0",
+   "triangles_originaux_variante": 290,
+   "feuillage": "Simplification meshoptimizer avec préservation des attributs et élagage des petites composantes.",
+   "dimensions": [
+    0.16096,
+    0.32255,
+    0.15853
+   ],
+   "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+   "usage": "Instancier ; masquer progressivement au-delà de la distance utile.",
+   "lods": {
+    "LOD0": {
+     "fichier": "modeles/herbe_haute.glb",
+     "octets": 2001884,
+     "triangles": 290,
+     "textures": 1024,
+     "primitives": 1,
+     "dimensions": [
+      0.16096,
+      0.32255,
+      0.15853
+     ]
+    },
+    "LOD1": {
+     "fichier": "modeles/herbe_haute_lod1.glb",
+     "octets": 611900,
+     "triangles": 75,
+     "textures": 512,
+     "primitives": 1,
+     "dimensions": [
+      0.16096,
+      0.32255,
+      0.15853
+     ]
+    }
+   },
+   "fichiers": [
+    {
+     "fichier": "modeles/herbe_haute.glb",
+     "octets": 2001884
+    },
+    {
+     "fichier": "modeles/herbe_haute_lod1.glb",
+     "octets": 611900
+    }
+   ],
+   "octets": 2613784
+  },
+  "herbe_fine": {
+   "nom": "herbe_fine",
+   "type": "herbe",
+   "source": {
+    "source": "Poly Haven",
+    "id": "grass_medium_02",
+    "page": "https://polyhaven.com/a/grass_medium_02",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Rico Cilliers"
+    ],
+    "fichiers": [
+     "modeles/grass_medium_02/grass_medium_02_1k.gltf",
+     "modeles/grass_medium_02/textures/grass_medium_02_nor_gl_1k.jpg",
+     "modeles/grass_medium_02/textures/grass_medium_02_diff_1k.jpg",
+     "modeles/grass_medium_02/textures/grass_medium_02_arm_1k.jpg",
+     "modeles/grass_medium_02/grass_medium_02.bin"
+    ]
+   },
+   "variante": "grass_medium_02_e",
+   "triangles_originaux_variante": 1664,
+   "feuillage": "Simplification meshoptimizer avec préservation des attributs et élagage des petites composantes.",
+   "dimensions": [
+    0.35557,
+    0.40324,
+    0.43325
+   ],
+   "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+   "usage": "Instancier ; masquer progressivement au-delà de la distance utile.",
+   "lods": {
+    "LOD0": {
+     "fichier": "modeles/herbe_fine.glb",
+     "octets": 636040,
+     "triangles": 300,
+     "textures": 1024,
+     "primitives": 1,
+     "dimensions": [
+      0.35557,
+      0.40324,
+      0.43325
+     ]
+    },
+    "LOD1": {
+     "fichier": "modeles/herbe_fine_lod1.glb",
+     "octets": 195052,
+     "triangles": 75,
+     "textures": 512,
+     "primitives": 1,
+     "dimensions": [
+      0.35557,
+      0.40324,
+      0.43325
+     ]
+    }
+   },
+   "fichiers": [
+    {
+     "fichier": "modeles/herbe_fine.glb",
+     "octets": 636040
+    },
+    {
+     "fichier": "modeles/herbe_fine_lod1.glb",
+     "octets": 195052
+    }
+   ],
+   "octets": 831092
+  },
+  "rocher_1": {
+   "nom": "rocher_1",
+   "type": "rocher",
+   "source": {
+    "source": "Poly Haven",
+    "id": "rock_07",
+    "page": "https://polyhaven.com/a/rock_07",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Jenelle van Heerden"
+    ],
+    "fichiers": [
+     "modeles/rock_07/rock_07_1k.gltf",
+     "modeles/rock_07/rock_07.bin",
+     "modeles/rock_07/textures/rock_07_arm_1k.jpg",
+     "modeles/rock_07/textures/rock_07_diff_1k.jpg",
+     "modeles/rock_07/textures/rock_07_nor_gl_1k.jpg"
+    ]
+   },
+   "variante": "rock_07",
+   "triangles_originaux_variante": 14844,
+   "feuillage": "Simplification meshoptimizer avec préservation des attributs et élagage des petites composantes.",
+   "dimensions": [
+    0.16888,
+    0.14372,
+    0.32028
+   ],
+   "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+   "usage": "Instancier ; masquer progressivement au-delà de la distance utile.",
+   "lods": {
+    "LOD0": {
+     "fichier": "modeles/rocher_1.glb",
+     "octets": 821440,
+     "triangles": 3000,
+     "textures": 1024,
+     "primitives": 1,
+     "dimensions": [
+      0.16888,
+      0.14372,
+      0.32028
+     ]
+    },
+    "LOD1": {
+     "fichier": "modeles/rocher_1_lod1.glb",
+     "octets": 249692,
+     "triangles": 748,
+     "textures": 512,
+     "primitives": 1,
+     "dimensions": [
+      0.16888,
+      0.14372,
+      0.32028
+     ]
+    }
+   },
+   "fichiers": [
+    {
+     "fichier": "modeles/rocher_1.glb",
+     "octets": 821440
+    },
+    {
+     "fichier": "modeles/rocher_1_lod1.glb",
+     "octets": 249692
+    }
+   ],
+   "octets": 1071132
+  },
+  "rocher_2": {
+   "nom": "rocher_2",
+   "type": "rocher",
+   "source": {
+    "source": "Poly Haven",
+    "id": "rock_09",
+    "page": "https://polyhaven.com/a/rock_09",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Jenelle van Heerden"
+    ],
+    "fichiers": [
+     "modeles/rock_09/rock_09_1k.gltf",
+     "modeles/rock_09/textures/rock_09_arm_1k.jpg",
+     "modeles/rock_09/textures/rock_09_nor_gl_1k.jpg",
+     "modeles/rock_09/textures/rock_09_diff_1k.jpg",
+     "modeles/rock_09/rock_09.bin"
+    ]
+   },
+   "variante": "rock_09_LOD0",
+   "triangles_originaux_variante": 12416,
+   "feuillage": "Simplification meshoptimizer avec préservation des attributs et élagage des petites composantes.",
+   "dimensions": [
+    0.07401,
+    0.03287,
+    0.14462
+   ],
+   "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+   "usage": "Instancier ; masquer progressivement au-delà de la distance utile.",
+   "lods": {
+    "LOD0": {
+     "fichier": "modeles/rocher_2.glb",
+     "octets": 786008,
+     "triangles": 3000,
+     "textures": 1024,
+     "primitives": 1,
+     "dimensions": [
+      0.07401,
+      0.03287,
+      0.14462
+     ]
+    },
+    "LOD1": {
+     "fichier": "modeles/rocher_2_lod1.glb",
+     "octets": 248152,
+     "triangles": 748,
+     "textures": 512,
+     "primitives": 1,
+     "dimensions": [
+      0.07401,
+      0.03287,
+      0.14462
+     ]
+    }
+   },
+   "fichiers": [
+    {
+     "fichier": "modeles/rocher_2.glb",
+     "octets": 786008
+    },
+    {
+     "fichier": "modeles/rocher_2_lod1.glb",
+     "octets": 248152
+    }
+   ],
+   "octets": 1034160
+  },
+  "rocher_bloc": {
+   "nom": "rocher_bloc",
+   "type": "rocher",
+   "source": {
+    "source": "Poly Haven",
+    "id": "boulder_01",
+    "page": "https://polyhaven.com/a/boulder_01",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Rico Cilliers"
+    ],
+    "fichiers": [
+     "modeles/boulder_01/boulder_01_1k.gltf",
+     "modeles/boulder_01/textures/boulder_01_arm_1k.jpg",
+     "modeles/boulder_01/textures/boulder_01_diff_1k.jpg",
+     "modeles/boulder_01/boulder_01.bin",
+     "modeles/boulder_01/textures/boulder_01_nor_gl_1k.jpg"
+    ]
+   },
+   "variante": "boulder_01",
+   "triangles_originaux_variante": 66122,
+   "feuillage": "Simplification meshoptimizer avec préservation des attributs et élagage des petites composantes.",
+   "dimensions": [
+    1.27214,
+    1.00383,
+    1.83033
+   ],
+   "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+   "usage": "Instancier ; masquer progressivement au-delà de la distance utile.",
+   "lods": {
+    "LOD0": {
+     "fichier": "modeles/rocher_bloc.glb",
+     "octets": 1316028,
+     "triangles": 3000,
+     "textures": 1024,
+     "primitives": 1,
+     "dimensions": [
+      1.27214,
+      1.00383,
+      1.83033
+     ]
+    },
+    "LOD1": {
+     "fichier": "modeles/rocher_bloc_lod1.glb",
+     "octets": 383972,
+     "triangles": 748,
+     "textures": 512,
+     "primitives": 1,
+     "dimensions": [
+      1.27214,
+      1.00383,
+      1.83033
+     ]
+    }
+   },
+   "fichiers": [
+    {
+     "fichier": "modeles/rocher_bloc.glb",
+     "octets": 1316028
+    },
+    {
+     "fichier": "modeles/rocher_bloc_lod1.glb",
+     "octets": 383972
+    }
+   ],
+   "octets": 1700000
+  },
+  "rocher_mousse": {
+   "nom": "rocher_mousse",
+   "type": "rocher",
+   "source": {
+    "source": "Poly Haven",
+    "id": "rock_moss_set_01",
+    "page": "https://polyhaven.com/a/rock_moss_set_01",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Kless Gyzen"
+    ],
+    "fichiers": [
+     "modeles/rock_moss_set_01/rock_moss_set_01_1k.gltf",
+     "modeles/rock_moss_set_01/textures/rock_moss_set_01_nor_gl_1k.jpg",
+     "modeles/rock_moss_set_01/rock_moss_set_01.bin",
+     "modeles/rock_moss_set_01/textures/rock_moss_set_01_rough_1k.jpg",
+     "modeles/rock_moss_set_01/textures/rock_moss_set_01_diff_1k.jpg"
+    ]
+   },
+   "variante": "rock_moss_set_01_rock01",
+   "triangles_originaux_variante": 11000,
+   "feuillage": "Simplification meshoptimizer avec préservation des attributs et élagage des petites composantes.",
+   "dimensions": [
+    2.23763,
+    1.4727,
+    3.3688
+   ],
+   "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+   "usage": "Instancier ; masquer progressivement au-delà de la distance utile.",
+   "lods": {
+    "LOD0": {
+     "fichier": "modeles/rocher_mousse.glb",
+     "octets": 638920,
+     "triangles": 3000,
+     "textures": 1024,
+     "primitives": 1,
+     "dimensions": [
+      2.23763,
+      1.4727,
+      3.3688
+     ]
+    },
+    "LOD1": {
+     "fichier": "modeles/rocher_mousse_lod1.glb",
+     "octets": 192840,
+     "triangles": 748,
+     "textures": 512,
+     "primitives": 1,
+     "dimensions": [
+      2.23763,
+      1.4727,
+      3.3688
+     ]
+    }
+   },
+   "fichiers": [
+    {
+     "fichier": "modeles/rocher_mousse.glb",
+     "octets": 638920
+    },
+    {
+     "fichier": "modeles/rocher_mousse_lod1.glb",
+     "octets": 192840
+    }
+   ],
+   "octets": 831760
+  },
+  "sapin_grand": {
+   "nom": "sapin_grand",
+   "type": "arbre",
+   "source": {
+    "source": "Poly Haven",
+    "id": "fir_tree_01",
+    "page": "https://polyhaven.com/a/fir_tree_01",
+    "auteurs": [
+     "Rob Tuytel",
+     "Rico Cilliers"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+     "api": "https://api.polyhaven.com/info/fir_tree_01",
+     "politique": "https://polyhaven.com/license",
+     "champ_licence_api": null,
+     "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": [
+     "modeles/fir_tree_01/fir_tree_01_1k.gltf",
+     "modeles/fir_tree_01/textures/fir_tree_01_bark_nor_gl_1k.jpg",
+     "modeles/fir_tree_01/textures/fir_tree_01_bark_diff_1k.jpg",
+     "modeles/fir_tree_01/textures/fir_tree_01_bark_arm_1k.jpg",
+     "modeles/fir_tree_01/textures/fir_tree_01_trunk_a_nor_gl_1k.jpg",
+     "modeles/fir_tree_01/textures/fir_tree_01_trunk_a_diff_1k.jpg",
+     "modeles/fir_tree_01/textures/fir_tree_01_trunk_a_arm_1k.jpg",
+     "modeles/fir_tree_01/textures/fir_tree_01_twig_nor_gl_1k.jpg",
+     "modeles/fir_tree_01/textures/fir_tree_01_twig_diff_1k.jpg",
+     "modeles/fir_tree_01/textures/fir_tree_01_twig_arm_1k.jpg",
+     "modeles/fir_tree_01/textures/fir_tree_01_trunk_b_nor_gl_1k.jpg",
+     "modeles/fir_tree_01/textures/fir_tree_01_trunk_b_diff_1k.jpg",
+     "modeles/fir_tree_01/textures/fir_tree_01_trunk_b_arm_1k.jpg",
+     "modeles/fir_tree_01/fir_tree_01.bin",
+     "preparation/alpha/fir_tree_01_twig_alpha_1k.png"
+    ]
+   },
+   "variante": "fir_tree_01_a_LOD0",
+   "triangles_originaux_variante": 4176819,
+   "dimensions": [
+    6.53378,
+    18.92511,
+    6.42682
+   ],
+   "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+   "budgets_triangles": {
+    "LOD0": 24000,
+    "LOD1": 3000
+   },
+   "feuillage": "Grappes spatiales mesurées sur le vrai modèle, rameaux de son atlas alpha en cartes croisées ; densité compensée au LOD1.",
+   "usage": "LOD0 proche, LOD1 moyen, imposteur 8 vues loin.",
+   "lods": {
+    "LOD0": {
+     "fichier": "modeles/sapin_grand.glb",
+     "octets": 5267660,
+     "triangles": 23914,
+     "textures": 1024,
+     "primitives": 4,
+     "dimensions": [
+      6.53378,
+      18.92511,
+      6.42682
+     ]
+    },
+    "LOD1": {
+     "fichier": "modeles/sapin_grand_lod1.glb",
+     "octets": 1174120,
+     "triangles": 2924,
+     "textures": 512,
+     "primitives": 4,
+     "dimensions": [
+      6.53378,
+      18.92511,
+      6.42682
+     ]
+    }
+   },
+   "fichiers": [
+    {
+     "fichier": "modeles/sapin_grand.glb",
+     "octets": 5267660
+    },
+    {
+     "fichier": "modeles/sapin_grand_lod1.glb",
+     "octets": 1174120
+    },
+    {
+     "fichier": "imposteurs/sapin_grand.png",
+     "octets": 584877
+    },
+    {
+     "fichier": "imposteurs/sapin_grand_normales.png",
+     "octets": 889447
+    }
+   ],
+   "imposteur": {
+    "taille_metres": 20.817621000000003,
+    "centre_y": 9.462555,
+    "vues": 8,
+    "pas_angle": 0.7853981633974483,
+    "origine_angle": "+Z vers +X, atan2(x,z), rotation Y du modèle soustraite",
+    "tuile": [
+     512,
+     512
+    ],
+    "colonnes": 8,
+    "lignes": 1,
+    "couleurs": {
+     "fichier": "imposteurs/sapin_grand.png",
+     "octets": 584877
+    },
+    "normales": {
+     "fichier": "imposteurs/sapin_grand_normales.png",
+     "octets": 889447
+    },
+    "dimensions": [
+     4096,
+     512
+    ],
+    "triangles": 2,
+    "usage": "Atlas albédo et normales monde, huit vues du vrai LOD0 ; RGB dilaté sous alpha, mêmes centre et emprise."
+   },
+   "octets": 7916104
+  },
+  "pin_grand": {
+   "nom": "pin_grand",
+   "type": "arbre",
+   "source": {
+    "source": "Poly Haven",
+    "id": "pine_tree_01",
+    "page": "https://polyhaven.com/a/pine_tree_01",
+    "auteurs": [
+     "Rob Tuytel",
+     "Rico Cilliers"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+     "api": "https://api.polyhaven.com/info/pine_tree_01",
+     "politique": "https://polyhaven.com/license",
+     "champ_licence_api": null,
+     "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": [
+     "modeles/pine_tree_01/pine_tree_01_1k.gltf",
+     "modeles/pine_tree_01/textures/pine_tree_01_bark_nor_gl_1k.jpg",
+     "modeles/pine_tree_01/textures/pine_tree_01_bark_diff_1k.jpg",
+     "modeles/pine_tree_01/textures/pine_tree_01_bark_arm_1k.jpg",
+     "modeles/pine_tree_01/textures/pine_tree_01_trunk_a_nor_gl_1k.jpg",
+     "modeles/pine_tree_01/textures/pine_tree_01_trunk_a_diff_1k.jpg",
+     "modeles/pine_tree_01/textures/pine_tree_01_trunk_a_arm_1k.jpg",
+     "modeles/pine_tree_01/textures/pine_tree_01_twig_nor_gl_1k.jpg",
+     "modeles/pine_tree_01/textures/pine_tree_01_twig_diff_1k.jpg",
+     "modeles/pine_tree_01/textures/pine_tree_01_twig_arm_1k.jpg",
+     "modeles/pine_tree_01/textures/pine_tree_01_trunk_b_nor_gl_1k.jpg",
+     "modeles/pine_tree_01/textures/pine_tree_01_trunk_b_diff_1k.jpg",
+     "modeles/pine_tree_01/textures/pine_tree_01_trunk_b_arm_1k.jpg",
+     "modeles/pine_tree_01/pine_tree_01.bin",
+     "preparation/alpha/pine_tree_01_twig_alpha_1k.png"
+    ]
+   },
+   "variante": "pine_tree_01_a_LOD0",
+   "triangles_originaux_variante": 6951524,
+   "dimensions": [
+    7.60101,
+    20.37479,
+    8.31445
+   ],
+   "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+   "budgets_triangles": {
+    "LOD0": 24000,
+    "LOD1": 3000
+   },
+   "feuillage": "Grappes spatiales mesurées sur le vrai modèle, rameaux de son atlas alpha en cartes croisées ; densité compensée au LOD1.",
+   "usage": "LOD0 proche, LOD1 moyen, imposteur 8 vues loin.",
+   "lods": {
+    "LOD0": {
+     "fichier": "modeles/pin_grand.glb",
+     "octets": 5525664,
+     "triangles": 23563,
+     "textures": 1024,
+     "primitives": 4,
+     "dimensions": [
+      7.60101,
+      20.37479,
+      8.31445
+     ]
+    },
+    "LOD1": {
+     "fichier": "modeles/pin_grand_lod1.glb",
+     "octets": 1411608,
+     "triangles": 2988,
+     "textures": 512,
+     "primitives": 4,
+     "dimensions": [
+      7.60101,
+      20.37479,
+      8.31445
+     ]
+    }
+   },
+   "fichiers": [
+    {
+     "fichier": "modeles/pin_grand.glb",
+     "octets": 5525664
+    },
+    {
+     "fichier": "modeles/pin_grand_lod1.glb",
+     "octets": 1411608
+    },
+    {
+     "fichier": "imposteurs/pin_grand.png",
+     "octets": 872714
+    },
+    {
+     "fichier": "imposteurs/pin_grand_normales.png",
+     "octets": 1141000
+    }
+   ],
+   "imposteur": {
+    "taille_metres": 22.412269000000002,
+    "centre_y": 10.187395,
+    "vues": 8,
+    "pas_angle": 0.7853981633974483,
+    "origine_angle": "+Z vers +X, atan2(x,z), rotation Y du modèle soustraite",
+    "tuile": [
+     512,
+     512
+    ],
+    "colonnes": 8,
+    "lignes": 1,
+    "couleurs": {
+     "fichier": "imposteurs/pin_grand.png",
+     "octets": 872714
+    },
+    "normales": {
+     "fichier": "imposteurs/pin_grand_normales.png",
+     "octets": 1141000
+    },
+    "dimensions": [
+     4096,
+     512
+    ],
+    "triangles": 2,
+    "usage": "Atlas albédo et normales monde, huit vues du vrai LOD0 ; RGB dilaté sous alpha, mêmes centre et emprise."
+   },
+   "octets": 8950986
+  },
+  "feuillu": {
+   "nom": "feuillu",
+   "type": "arbre",
+   "source": {
+    "source": "Poly Haven",
+    "id": "tree_small_02",
+    "page": "https://polyhaven.com/a/tree_small_02",
+    "auteurs": [
+     "Rico Cilliers"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+     "api": "https://api.polyhaven.com/info/tree_small_02",
+     "politique": "https://polyhaven.com/license",
+     "champ_licence_api": null,
+     "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": [
+     "modeles/tree_small_02/tree_small_02_1k.gltf",
+     "modeles/tree_small_02/textures/tree_small_02_branch_nor_gl_1k.jpg",
+     "modeles/tree_small_02/textures/tree_small_02_branch_diff_1k.jpg",
+     "modeles/tree_small_02/textures/tree_small_02_branch_arm_1k.jpg",
+     "modeles/tree_small_02/textures/tree_small_02_leaves_nor_gl_1k.jpg",
+     "modeles/tree_small_02/textures/tree_small_02_leaves_diff_1k.jpg",
+     "modeles/tree_small_02/textures/tree_small_02_leaves_arm_1k.jpg",
+     "modeles/tree_small_02/textures/tree_small_02_nor_gl_1k.jpg",
+     "modeles/tree_small_02/textures/tree_small_02_diff_1k.jpg",
+     "modeles/tree_small_02/textures/tree_small_02_arm_1k.jpg",
+     "modeles/tree_small_02/tree_small_02.bin",
+     "preparation/alpha/tree_small_02_leaves_alpha_1k.png"
+    ]
+   },
+   "variante": "tree_small_02_LOD0",
+   "triangles_originaux_variante": 2062487,
+   "dimensions": [
+    2.9167,
+    4.55674,
+    4.29248
+   ],
+   "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+   "budgets_triangles": {
+    "LOD0": 24000,
+    "LOD1": 3000
+   },
+   "feuillage": "Grappes spatiales mesurées sur le vrai modèle, rameaux de son atlas alpha en cartes croisées ; densité compensée au LOD1.",
+   "usage": "LOD0 proche, LOD1 moyen, imposteur 8 vues loin.",
+   "lods": {
+    "LOD0": {
+     "fichier": "modeles/feuillu.glb",
+     "octets": 4695620,
+     "triangles": 23215,
+     "textures": 1024,
+     "primitives": 3,
+     "dimensions": [
+      2.9167,
+      4.55674,
+      4.29248
+     ]
+    },
+    "LOD1": {
+     "fichier": "modeles/feuillu_lod1.glb",
+     "octets": 1207132,
+     "triangles": 2961,
+     "textures": 512,
+     "primitives": 3,
+     "dimensions": [
+      2.9167,
+      4.55674,
+      4.29248
+     ]
+    }
+   },
+   "fichiers": [
+    {
+     "fichier": "modeles/feuillu.glb",
+     "octets": 4695620
+    },
+    {
+     "fichier": "modeles/feuillu_lod1.glb",
+     "octets": 1207132
+    },
+    {
+     "fichier": "imposteurs/feuillu.png",
+     "octets": 1687863
+    },
+    {
+     "fichier": "imposteurs/feuillu_normales.png",
+     "octets": 2230432
+    }
+   ],
+   "imposteur": {
+    "taille_metres": 5.012414,
+    "centre_y": 2.27837,
+    "vues": 8,
+    "pas_angle": 0.7853981633974483,
+    "origine_angle": "+Z vers +X, atan2(x,z), rotation Y du modèle soustraite",
+    "tuile": [
+     512,
+     512
+    ],
+    "colonnes": 8,
+    "lignes": 1,
+    "couleurs": {
+     "fichier": "imposteurs/feuillu.png",
+     "octets": 1687863
+    },
+    "normales": {
+     "fichier": "imposteurs/feuillu_normales.png",
+     "octets": 2230432
+    },
+    "dimensions": [
+     4096,
+     512
+    ],
+    "triangles": 2,
+    "usage": "Atlas albédo et normales monde, huit vues du vrai LOD0 ; RGB dilaté sous alpha, mêmes centre et emprise."
+   },
+   "octets": 9821047
+  },
+  "rocher_namaqualand": {
+   "nom": "rocher_namaqualand",
+   "type": "rocher",
+   "source": {
+    "source": "Poly Haven",
+    "id": "namaqualand_boulder_02",
+    "page": "https://polyhaven.com/a/namaqualand_boulder_02",
+    "auteurs": [
+     "Greg Zaal",
+     "Rico Cilliers"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+     "api": "https://api.polyhaven.com/info/namaqualand_boulder_02",
+     "politique": "https://polyhaven.com/license",
+     "champ_licence_api": null,
+     "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": []
+   },
+   "variante": "boulder_02",
+   "triangles_originaux_variante": 97964,
+   "dimensions": [
+    2.53214,
+    0.88264,
+    1.23426
+   ],
+   "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+   "budgets_triangles": {
+    "LOD0": 3000,
+    "LOD1": 750
+   },
+   "feuillage": "Maillage photographique simplifié avec attributs ; alpha MASK double face.",
+   "usage": "Instancier au bord de la piste ; masquer progressivement au loin.",
+   "lods": {
+    "LOD0": {
+     "fichier": "modeles/rocher_namaqualand.glb",
+     "octets": 1292344,
+     "triangles": 3000,
+     "textures": 1024,
+     "primitives": 1,
+     "dimensions": [
+      2.53214,
+      0.88264,
+      1.23426
+     ]
+    },
+    "LOD1": {
+     "fichier": "modeles/rocher_namaqualand_lod1.glb",
+     "octets": 371288,
+     "triangles": 746,
+     "textures": 512,
+     "primitives": 1,
+     "dimensions": [
+      2.53214,
+      0.88264,
+      1.23426
+     ]
+    }
+   },
+   "fichiers": [
+    {
+     "fichier": "modeles/rocher_namaqualand.glb",
+     "octets": 1292344
+    },
+    {
+     "fichier": "modeles/rocher_namaqualand_lod1.glb",
+     "octets": 371288
+    }
+   ],
+   "octets": 1663632
+  },
+  "pierre_1": {
+   "nom": "pierre_1",
+   "type": "rocher",
+   "source": {
+    "source": "Poly Haven",
+    "id": "stone_01",
+    "page": "https://polyhaven.com/a/stone_01",
+    "auteurs": [
+     "Dario Barresi",
+     "Rico Cilliers"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+     "api": "https://api.polyhaven.com/info/stone_01",
+     "politique": "https://polyhaven.com/license",
+     "champ_licence_api": null,
+     "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": []
+   },
+   "variante": "stone_01",
+   "triangles_originaux_variante": 53520,
+   "dimensions": [
+    0.14686,
+    0.0718,
+    0.08906
+   ],
+   "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+   "budgets_triangles": {
+    "LOD0": 3000,
+    "LOD1": 750
+   },
+   "feuillage": "Maillage photographique simplifié avec attributs ; alpha MASK double face.",
+   "usage": "Instancier au bord de la piste ; masquer progressivement au loin.",
+   "lods": {
+    "LOD0": {
+     "fichier": "modeles/pierre_1.glb",
+     "octets": 1138528,
+     "triangles": 3000,
+     "textures": 1024,
+     "primitives": 1,
+     "dimensions": [
+      0.14686,
+      0.0718,
+      0.08906
+     ]
+    },
+    "LOD1": {
+     "fichier": "modeles/pierre_1_lod1.glb",
+     "octets": 343072,
+     "triangles": 748,
+     "textures": 512,
+     "primitives": 1,
+     "dimensions": [
+      0.14686,
+      0.0718,
+      0.08906
+     ]
+    }
+   },
+   "fichiers": [
+    {
+     "fichier": "modeles/pierre_1.glb",
+     "octets": 1138528
+    },
+    {
+     "fichier": "modeles/pierre_1_lod1.glb",
+     "octets": 343072
+    }
+   ],
+   "octets": 1481600
+  },
+  "rocher_mousse_2": {
+   "nom": "rocher_mousse_2",
+   "type": "rocher",
+   "source": {
+    "source": "Poly Haven",
+    "id": "rock_moss_set_01",
+    "page": "https://polyhaven.com/a/rock_moss_set_01",
+    "auteurs": [
+     "Kless Gyzen"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+     "api": "https://api.polyhaven.com/info/rock_moss_set_01",
+     "politique": "https://polyhaven.com/license",
+     "champ_licence_api": null,
+     "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": []
+   },
+   "variante": "rock_moss_set_01_rock02",
+   "triangles_originaux_variante": 10996,
+   "dimensions": [
+    2.65538,
+    1.26199,
+    3.26372
+   ],
+   "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+   "budgets_triangles": {
+    "LOD0": 3000,
+    "LOD1": 750
+   },
+   "feuillage": "Maillage photographique simplifié avec attributs ; alpha MASK double face.",
+   "usage": "Instancier au bord de la piste ; masquer progressivement au loin.",
+   "lods": {
+    "LOD0": {
+     "fichier": "modeles/rocher_mousse_2.glb",
+     "octets": 638720,
+     "triangles": 2988,
+     "textures": 1024,
+     "primitives": 1,
+     "dimensions": [
+      2.65538,
+      1.26199,
+      3.26372
+     ]
+    },
+    "LOD1": {
+     "fichier": "modeles/rocher_mousse_2_lod1.glb",
+     "octets": 192208,
+     "triangles": 750,
+     "textures": 512,
+     "primitives": 1,
+     "dimensions": [
+      2.65538,
+      1.26199,
+      3.26372
+     ]
+    }
+   },
+   "fichiers": [
+    {
+     "fichier": "modeles/rocher_mousse_2.glb",
+     "octets": 638720
+    },
+    {
+     "fichier": "modeles/rocher_mousse_2_lod1.glb",
+     "octets": 192208
+    }
+   ],
+   "octets": 830928
+  },
+  "herbe_haute_hd": {
+   "nom": "herbe_haute_hd",
+   "type": "herbe",
+   "source": {
+    "source": "Poly Haven",
+    "id": "grass_medium_01",
+    "page": "https://polyhaven.com/a/grass_medium_01",
+    "auteurs": [
+     "Rob Tuytel",
+     "Rico Cilliers"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+     "api": "https://api.polyhaven.com/info/grass_medium_01",
+     "politique": "https://polyhaven.com/license",
+     "champ_licence_api": null,
+     "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": []
+   },
+   "variante": "grass_medium_01_small_a_LOD0",
+   "triangles_originaux_variante": 833,
+   "dimensions": [
+    0.18484,
+    0.14043,
+    0.16231
+   ],
+   "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+   "budgets_triangles": {
+    "LOD0": 1500,
+    "LOD1": 375
+   },
+   "feuillage": "Maillage photographique simplifié avec attributs ; alpha MASK double face.",
+   "usage": "Instancier au bord de la piste ; masquer progressivement au loin.",
+   "lods": {
+    "LOD0": {
+     "fichier": "modeles/herbe_haute_hd.glb",
+     "octets": 2023004,
+     "triangles": 833,
+     "textures": 1024,
+     "primitives": 1,
+     "dimensions": [
+      0.18484,
+      0.14043,
+      0.16231
+     ]
+    },
+    "LOD1": {
+     "fichier": "modeles/herbe_haute_hd_lod1.glb",
+     "octets": 623884,
+     "triangles": 375,
+     "textures": 512,
+     "primitives": 1,
+     "dimensions": [
+      0.18484,
+      0.14043,
+      0.16231
+     ]
+    }
+   },
+   "fichiers": [
+    {
+     "fichier": "modeles/herbe_haute_hd.glb",
+     "octets": 2023004
+    },
+    {
+     "fichier": "modeles/herbe_haute_hd_lod1.glb",
+     "octets": 623884
+    }
+   ],
+   "octets": 2646888
+  },
+  "ortie": {
+   "nom": "ortie",
+   "type": "buisson",
+   "source": {
+    "source": "Poly Haven",
+    "id": "nettle_plant",
+    "page": "https://polyhaven.com/a/nettle_plant",
+    "auteurs": [
+     "Rob Tuytel",
+     "Rico Cilliers"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+     "api": "https://api.polyhaven.com/info/nettle_plant",
+     "politique": "https://polyhaven.com/license",
+     "champ_licence_api": null,
+     "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": [
+     "modeles/nettle_plant/nettle_plant_1k.gltf",
+     "modeles/nettle_plant/textures/nettle_plant_arm_1k.jpg",
+     "modeles/nettle_plant/textures/nettle_plant_nor_gl_1k.jpg",
+     "modeles/nettle_plant/textures/nettle_plant_diff_1k.jpg",
+     "modeles/nettle_plant/nettle_plant.bin",
+     "preparation/alpha/nettle_plant_alpha_1k.png"
+    ]
+   },
+   "variante": "nettle_plant_medium_a_LOD0",
+   "triangles_originaux_variante": 5896,
+   "dimensions": [
+    0.07729,
+    0.13149,
+    0.08906
+   ],
+   "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+   "budgets_triangles": {
+    "LOD0": 4000,
+    "LOD1": 1000
+   },
+   "feuillage": "Maillage photographique simplifié avec attributs ; alpha MASK double face.",
+   "usage": "Instancier au bord de la piste ; masquer progressivement au loin.",
+   "lods": {
+    "LOD0": {
+     "fichier": "modeles/ortie.glb",
+     "octets": 1712428,
+     "triangles": 3999,
+     "textures": 1024,
+     "primitives": 1,
+     "dimensions": [
+      0.07729,
+      0.13149,
+      0.08906
+     ]
+    },
+    "LOD1": {
+     "fichier": "modeles/ortie_lod1.glb",
+     "octets": 519984,
+     "triangles": 1000,
+     "textures": 512,
+     "primitives": 1,
+     "dimensions": [
+      0.07729,
+      0.13149,
+      0.08906
+     ]
+    }
+   },
+   "fichiers": [
+    {
+     "fichier": "modeles/ortie.glb",
+     "octets": 1712428
+    },
+    {
+     "fichier": "modeles/ortie_lod1.glb",
+     "octets": 519984
+    }
+   ],
+   "octets": 2232412
+  },
+  "pissenlit": {
+   "nom": "pissenlit",
+   "type": "herbe",
+   "source": {
+    "source": "Poly Haven",
+    "id": "dandelion_01",
+    "page": "https://polyhaven.com/a/dandelion_01",
+    "auteurs": [
+     "Rob Tuytel",
+     "Rico Cilliers"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+     "api": "https://api.polyhaven.com/info/dandelion_01",
+     "politique": "https://polyhaven.com/license",
+     "champ_licence_api": null,
+     "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": [
+     "modeles/dandelion_01/dandelion_01_1k.gltf",
+     "modeles/dandelion_01/dandelion_01.bin",
+     "modeles/dandelion_01/textures/dandelion_01_nor_gl_1k.jpg",
+     "modeles/dandelion_01/textures/dandelion_01_diff_1k.jpg",
+     "modeles/dandelion_01/textures/dandelion_01_arm_1k.jpg",
+     "preparation/alpha/dandelion_01_alpha_1k.png"
+    ]
+   },
+   "variante": "dandelion_01_a_LOD0",
+   "triangles_originaux_variante": 23542,
+   "dimensions": [
+    0.22035,
+    0.16423,
+    0.25766
+   ],
+   "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+   "budgets_triangles": {
+    "LOD0": 1500,
+    "LOD1": 375
+   },
+   "feuillage": "Maillage photographique simplifié avec attributs ; alpha MASK double face.",
+   "usage": "Instancier au bord de la piste ; masquer progressivement au loin.",
+   "lods": {
+    "LOD0": {
+     "fichier": "modeles/pissenlit.glb",
+     "octets": 1791136,
+     "triangles": 1500,
+     "textures": 1024,
+     "primitives": 1,
+     "dimensions": [
+      0.22035,
+      0.16423,
+      0.25766
+     ]
+    },
+    "LOD1": {
+     "fichier": "modeles/pissenlit_lod1.glb",
+     "octets": 541064,
+     "triangles": 366,
+     "textures": 512,
+     "primitives": 1,
+     "dimensions": [
+      0.22035,
+      0.16423,
+      0.25766
+     ]
+    }
+   },
+   "fichiers": [
+    {
+     "fichier": "modeles/pissenlit.glb",
+     "octets": 1791136
+    },
+    {
+     "fichier": "modeles/pissenlit_lod1.glb",
+     "octets": 541064
+    }
+   ],
+   "octets": 2332200
+  },
+  "buisson_1_hd": {
+   "nom": "buisson_1_hd",
+   "type": "buisson",
+   "source": {
+    "source": "Poly Haven",
+    "id": "shrub_02",
+    "page": "https://polyhaven.com/a/shrub_02",
+    "auteurs": [
+     "Rico Cilliers"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+     "api": "https://api.polyhaven.com/info/shrub_02",
+     "politique": "https://polyhaven.com/license",
+     "champ_licence_api": null,
+     "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": []
+   },
+   "variante": "shrub_02_a",
+   "triangles_originaux_variante": 7590,
+   "dimensions": [
+    1.31201,
+    1.68898,
+    1.64101
+   ],
+   "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+   "budgets_triangles": {
+    "LOD0": 4000,
+    "LOD1": 1000
+   },
+   "feuillage": "Maillage photographique simplifié avec attributs ; alpha MASK double face.",
+   "usage": "Instancier au bord de la piste ; masquer progressivement au loin.",
+   "lods": {
+    "LOD0": {
+     "fichier": "modeles/buisson_1_hd.glb",
+     "octets": 1612504,
+     "triangles": 3997,
+     "textures": 1024,
+     "primitives": 1,
+     "dimensions": [
+      1.31201,
+      1.68898,
+      1.64101
+     ]
+    },
+    "LOD1": {
+     "fichier": "modeles/buisson_1_hd_lod1.glb",
+     "octets": 388048,
+     "triangles": 1000,
+     "textures": 512,
+     "primitives": 1,
+     "dimensions": [
+      1.31201,
+      1.68898,
+      1.64101
+     ]
+    }
+   },
+   "fichiers": [
+    {
+     "fichier": "modeles/buisson_1_hd.glb",
+     "octets": 1612504
+    },
+    {
+     "fichier": "modeles/buisson_1_hd_lod1.glb",
+     "octets": 388048
+    }
+   ],
+   "octets": 2000552
+  },
+  "fougere_hd": {
+   "nom": "fougere_hd",
+   "type": "buisson",
+   "source": {
+    "source": "Poly Haven",
+    "id": "fern_02",
+    "page": "https://polyhaven.com/a/fern_02",
+    "auteurs": [
+     "Rob Tuytel",
+     "Rico Cilliers"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+     "api": "https://api.polyhaven.com/info/fern_02",
+     "politique": "https://polyhaven.com/license",
+     "champ_licence_api": null,
+     "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": []
+   },
+   "variante": "fern_02_b",
+   "triangles_originaux_variante": 2384,
+   "dimensions": [
+    0.98975,
+    0.42769,
+    0.89369
+   ],
+   "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+   "budgets_triangles": {
+    "LOD0": 4000,
+    "LOD1": 1000
+   },
+   "feuillage": "Maillage photographique simplifié avec attributs ; alpha MASK double face.",
+   "usage": "Instancier au bord de la piste ; masquer progressivement au loin.",
+   "lods": {
+    "LOD0": {
+     "fichier": "modeles/fougere_hd.glb",
+     "octets": 1397116,
+     "triangles": 2384,
+     "textures": 1024,
+     "primitives": 1,
+     "dimensions": [
+      0.98975,
+      0.42769,
+      0.89369
+     ]
+    },
+    "LOD1": {
+     "fichier": "modeles/fougere_hd_lod1.glb",
+     "octets": 318804,
+     "triangles": 1000,
+     "textures": 512,
+     "primitives": 1,
+     "dimensions": [
+      0.98975,
+      0.42769,
+      0.89369
+     ]
+    }
+   },
+   "fichiers": [
+    {
+     "fichier": "modeles/fougere_hd.glb",
+     "octets": 1397116
+    },
+    {
+     "fichier": "modeles/fougere_hd_lod1.glb",
+     "octets": 318804
+    }
+   ],
+   "octets": 1715920
+  }
+ },
+ "sons": {
+  "choc_accident": {
+   "nom": "choc_accident",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 237375,
+    "page": "https://freesound.org/people/squareal/sounds/237375/",
+    "titre": "Car Crash by squareal",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "squareal"
+    ],
+    "fichiers": [
+     "sons/choc_accident.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/choc_accident.ogg",
+     "octets": 61718
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 2,
+   "duree": 3.41868,
+   "boucle": false,
+   "lufs": -21.46,
+   "usage": "Effet ponctuel.",
+   "transformations": "Décodage MP3, coupe silence, fondus 5ms, gain constant vers -16 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "octets": 61718
+  },
+  "choc_capot": {
+   "nom": "choc_capot",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 329516,
+    "page": "https://freesound.org/people/LPA134/sounds/329516/",
+    "titre": "Hood Impact by LPA134",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "LPA134"
+    ],
+    "fichiers": [
+     "sons/choc_capot.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/choc_capot.ogg",
+     "octets": 28043
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 2,
+   "duree": 1.48995,
+   "boucle": false,
+   "lufs": -19.71,
+   "usage": "Effet ponctuel.",
+   "transformations": "Décodage MP3, coupe silence, fondus 5ms, gain constant vers -16 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "octets": 28043
+  },
+  "choc_collision": {
+   "nom": "choc_collision",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 332058,
+    "page": "https://freesound.org/people/qubodup/sounds/332058/",
+    "titre": "Collision by qubodup",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "qubodup"
+    ],
+    "fichiers": [
+     "sons/choc_collision.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/choc_collision.ogg",
+     "octets": 15934
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 2,
+   "duree": 0.91574,
+   "boucle": false,
+   "lufs": -16.25,
+   "usage": "Effet ponctuel.",
+   "transformations": "Décodage MP3, coupe silence, fondus 5ms, gain constant vers -16 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "octets": 15934
+  },
+  "choc_metal": {
+   "nom": "choc_metal",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 321482,
+    "page": "https://freesound.org/people/dslrguide/sounds/321482/",
+    "titre": "Metal Hit 2  by dslrguide",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "dslrguide"
+    ],
+    "fichiers": [
+     "sons/choc_metal.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/choc_metal.ogg",
+     "octets": 17036
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 2,
+   "duree": 1.0939,
+   "boucle": false,
+   "lufs": -18.17,
+   "usage": "Effet ponctuel.",
+   "transformations": "Décodage MP3, coupe silence, fondus 5ms, gain constant vers -16 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "octets": 17036
+  },
+  "choc_rapide": {
+   "nom": "choc_rapide",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 332056,
+    "page": "https://freesound.org/people/qubodup/sounds/332056/",
+    "titre": "Fast Collision by qubodup",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "qubodup"
+    ],
+    "fichiers": [
+     "sons/choc_rapide.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/choc_rapide.ogg",
+     "octets": 8511
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 2,
+   "duree": 0.30578,
+   "boucle": false,
+   "lufs": null,
+   "usage": "Effet ponctuel.",
+   "transformations": "Décodage MP3, coupe silence, fondus 5ms, gain constant vers -16 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "octets": 8511
+  },
+  "foule_acclamation": {
+   "nom": "foule_acclamation",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 397434,
+    "page": "https://freesound.org/people/FoolBoyMedia/sounds/397434/",
+    "titre": "Crowd Cheer by FoolBoyMedia",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "FoolBoyMedia"
+    ],
+    "fichiers": [
+     "sons/foule_acclamation.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/foule_acclamation.ogg",
+     "octets": 433084
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 2,
+   "duree": 17.13991,
+   "boucle": true,
+   "lufs": -16.2,
+   "usage": "Ambiance bouclable.",
+   "boucle_debut": 0.12,
+   "boucle_fin": 17.019909297052155,
+   "duree_boucle": 16.89991,
+   "transformations": "Décodage MP3, coupe utile, retrait DC, 0.450s de fondu circulaire, gardes cycliques 0.120s (utiliser boucle_debut/boucle_fin), gain constant vers -16 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "octets": 433084
+  },
+  "foule_rugissement": {
+   "nom": "foule_rugissement",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 130568,
+    "page": "https://freesound.org/people/benfree/sounds/130568/",
+    "titre": "RoaringCrowd.wav by benfree",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "benfree"
+    ],
+    "fichiers": [
+     "sons/foule_rugissement.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/foule_rugissement.ogg",
+     "octets": 186374
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 2,
+   "duree": 19.02635,
+   "boucle": true,
+   "lufs": -16.2,
+   "usage": "Ambiance bouclable.",
+   "boucle_debut": 0.12,
+   "boucle_fin": 18.906349206349205,
+   "duree_boucle": 18.78635,
+   "transformations": "Décodage MP3, coupe utile, retrait DC, 0.450s de fondu circulaire, gardes cycliques 0.120s (utiliser boucle_debut/boucle_fin), gain constant vers -16 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "octets": 186374
+  },
+  "foule_stade": {
+   "nom": "foule_stade",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 203457,
+    "page": "https://freesound.org/people/tonant/sounds/203457/",
+    "titre": "Stadium_1.wav by tonant",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "tonant"
+    ],
+    "fichiers": [
+     "sons/foule_stade.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/foule_stade.ogg",
+     "octets": 356259
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 2,
+   "duree": 19.79,
+   "boucle": true,
+   "lufs": -16.5,
+   "usage": "Ambiance bouclable.",
+   "boucle_debut": 0.12,
+   "boucle_fin": 19.67,
+   "duree_boucle": 19.55,
+   "transformations": "Décodage MP3, coupe utile, retrait DC, 0.450s de fondu circulaire, gardes cycliques 0.120s (utiliser boucle_debut/boucle_fin), gain constant vers -16 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "octets": 356259
+  },
+  "moteur_charge_bas_capot": {
+   "nom": "moteur_charge_bas_capot",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 162507,
+    "page": "https://freesound.org/people/Chippy569/sounds/162507/",
+    "titre": "19_500_4062.wav by Chippy569",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Chippy569"
+    ],
+    "fichiers": [
+     "sons/moteur_charge_bas_capot.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/moteur_charge_bas_capot.ogg",
+     "octets": 21679
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 1,
+   "duree": 1.82249,
+   "boucle": true,
+   "lufs": -19.88,
+   "usage": "Boucle moteur pour fondu selon le régime.",
+   "frequence_allumage_hz": 42.97,
+   "regime_mesure": 1289,
+   "pics_hz": [
+    85.88,
+    42.98,
+    171.85,
+    128.86,
+    213.31,
+    214.91,
+    257.73,
+    87.23,
+    386.5,
+    686.88
+   ],
+   "methode": "FFT Hann avec suréchantillonnage fréquentiel ×4, harmonique dominante plage spectrale bas 16–110 / moyen 65–110 / haut 180–240 Hz (évite les octaves, comparaison des microphones) ; division par 2 pour bas si fondamentale >30% de la dominante. 4 cylindres / 4 temps : RPM=Hz×30.",
+   "confiance": "estimation acoustique ; ambiguïté harmonique possible, aucun compte-tours disponible",
+   "remarque": "Les noms 500/2500/6500 des sources ne garantissent pas le régime acoustique réel. Le bas ne correspond pas à 500 tr/min.",
+   "boucle_debut": 0.12,
+   "boucle_fin": 1.7024943310657596,
+   "duree_boucle": 1.58249,
+   "charge": "charge",
+   "plage": "bas",
+   "micro": "capot",
+   "transformations": "Décodage MP3, coupe utile, retrait DC, 0.093s de fondu circulaire, gardes cycliques 0.120s (utiliser boucle_debut/boucle_fin), gain constant vers -20 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "niveau_moteurs_commun_lufs": -20.24,
+   "octets": 21679
+  },
+  "moteur_charge_bas_echap": {
+   "nom": "moteur_charge_bas_echap",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 162506,
+    "page": "https://freesound.org/people/Chippy569/sounds/162506/",
+    "titre": "19_500_D6.wav by Chippy569",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Chippy569"
+    ],
+    "fichiers": [
+     "sons/moteur_charge_bas_echap.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/moteur_charge_bas_echap.ogg",
+     "octets": 18864
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 1,
+   "duree": 1.82297,
+   "boucle": true,
+   "lufs": -20.26,
+   "usage": "Boucle moteur pour fondu selon le régime.",
+   "frequence_allumage_hz": 42.957,
+   "regime_mesure": 1289,
+   "pics_hz": [
+    85.88,
+    42.98,
+    171.85,
+    128.86,
+    214.74,
+    193.29,
+    182.61,
+    107.41,
+    87.23,
+    150.31
+   ],
+   "methode": "FFT Hann avec suréchantillonnage fréquentiel ×4, harmonique dominante plage spectrale bas 16–110 / moyen 65–110 / haut 180–240 Hz (évite les octaves, comparaison des microphones) ; division par 2 pour bas si fondamentale >30% de la dominante. 4 cylindres / 4 temps : RPM=Hz×30.",
+   "confiance": "estimation acoustique ; ambiguïté harmonique possible, aucun compte-tours disponible",
+   "remarque": "Les noms 500/2500/6500 des sources ne garantissent pas le régime acoustique réel. Le bas ne correspond pas à 500 tr/min.",
+   "boucle_debut": 0.12,
+   "boucle_fin": 1.7029705215419502,
+   "duree_boucle": 1.58297,
+   "charge": "charge",
+   "plage": "bas",
+   "micro": "echap",
+   "transformations": "Décodage MP3, coupe utile, retrait DC, 0.093s de fondu circulaire, gardes cycliques 0.120s (utiliser boucle_debut/boucle_fin), gain constant vers -20 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "niveau_moteurs_commun_lufs": -20.24,
+   "octets": 18864
+  },
+  "moteur_charge_bas_loin": {
+   "nom": "moteur_charge_bas_loin",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 162505,
+    "page": "https://freesound.org/people/Chippy569/sounds/162505/",
+    "titre": "19_500_Distant.wav by Chippy569",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Chippy569"
+    ],
+    "fichiers": [
+     "sons/moteur_charge_bas_loin.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/moteur_charge_bas_loin.ogg",
+     "octets": 21556
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 1,
+   "duree": 1.82297,
+   "boucle": true,
+   "lufs": -20.11,
+   "usage": "Boucle moteur pour fondu selon le régime.",
+   "frequence_allumage_hz": 42.957,
+   "regime_mesure": 1289,
+   "pics_hz": [
+    42.98,
+    171.76,
+    85.88,
+    213.48,
+    128.86,
+    215.58,
+    257.73,
+    268.49,
+    107.41,
+    150.4
+   ],
+   "methode": "FFT Hann avec suréchantillonnage fréquentiel ×4, harmonique dominante plage spectrale bas 16–110 / moyen 65–110 / haut 180–240 Hz (évite les octaves, comparaison des microphones) ; division par 2 pour bas si fondamentale >30% de la dominante. 4 cylindres / 4 temps : RPM=Hz×30.",
+   "confiance": "estimation acoustique ; ambiguïté harmonique possible, aucun compte-tours disponible",
+   "remarque": "Les noms 500/2500/6500 des sources ne garantissent pas le régime acoustique réel. Le bas ne correspond pas à 500 tr/min.",
+   "boucle_debut": 0.12,
+   "boucle_fin": 1.7029705215419502,
+   "duree_boucle": 1.58297,
+   "charge": "charge",
+   "plage": "bas",
+   "micro": "loin",
+   "transformations": "Décodage MP3, coupe utile, retrait DC, 0.093s de fondu circulaire, gardes cycliques 0.120s (utiliser boucle_debut/boucle_fin), gain constant vers -20 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "niveau_moteurs_commun_lufs": -20.24,
+   "octets": 21556
+  },
+  "moteur_charge_haut_capot": {
+   "nom": "moteur_charge_haut_capot",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 162513,
+    "page": "https://freesound.org/people/Chippy569/sounds/162513/",
+    "titre": "20_6500_4062.wav by Chippy569",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Chippy569"
+    ],
+    "fichiers": [
+     "sons/moteur_charge_haut_capot.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/moteur_charge_haut_capot.ogg",
+     "octets": 19444
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 1,
+   "duree": 1.60299,
+   "boucle": true,
+   "lufs": -19.67,
+   "usage": "Boucle moteur pour fondu selon le régime.",
+   "frequence_allumage_hz": 206.897,
+   "regime_mesure": 6207,
+   "pics_hz": [
+    206.92,
+    310.38,
+    517.13,
+    620.43,
+    413.84,
+    258.73,
+    775.36,
+    982.96,
+    930.97,
+    361.86
+   ],
+   "methode": "FFT Hann avec suréchantillonnage fréquentiel ×4, harmonique dominante plage spectrale bas 16–110 / moyen 65–110 / haut 180–240 Hz (évite les octaves, comparaison des microphones) ; division par 2 pour bas si fondamentale >30% de la dominante. 4 cylindres / 4 temps : RPM=Hz×30.",
+   "confiance": "estimation acoustique ; ambiguïté harmonique possible, aucun compte-tours disponible",
+   "remarque": "Les noms 500/2500/6500 des sources ne garantissent pas le régime acoustique réel. Le bas ne correspond pas à 500 tr/min.",
+   "boucle_debut": 0.12,
+   "boucle_fin": 1.4829931972789117,
+   "duree_boucle": 1.36299,
+   "charge": "charge",
+   "plage": "haut",
+   "micro": "capot",
+   "transformations": "Décodage MP3, coupe utile, retrait DC, 0.101s de fondu circulaire, gardes cycliques 0.120s (utiliser boucle_debut/boucle_fin), gain constant vers -20 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "niveau_moteurs_commun_lufs": -20.24,
+   "octets": 19444
+  },
+  "moteur_charge_haut_echap": {
+   "nom": "moteur_charge_haut_echap",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 162512,
+    "page": "https://freesound.org/people/Chippy569/sounds/162512/",
+    "titre": "20_6500_D6.wav by Chippy569",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Chippy569"
+    ],
+    "fichiers": [
+     "sons/moteur_charge_haut_echap.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/moteur_charge_haut_echap.ogg",
+     "octets": 17736
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 1,
+   "duree": 1.60277,
+   "boucle": true,
+   "lufs": -19.75,
+   "usage": "Boucle moteur pour fondu selon le régime.",
+   "frequence_allumage_hz": 206.933,
+   "regime_mesure": 6208,
+   "pics_hz": [
+    206.92,
+    103.46,
+    258.73,
+    58.54,
+    413.84,
+    95.55,
+    310.38,
+    225.93,
+    76.54,
+    286.49
+   ],
+   "methode": "FFT Hann avec suréchantillonnage fréquentiel ×4, harmonique dominante plage spectrale bas 16–110 / moyen 65–110 / haut 180–240 Hz (évite les octaves, comparaison des microphones) ; division par 2 pour bas si fondamentale >30% de la dominante. 4 cylindres / 4 temps : RPM=Hz×30.",
+   "confiance": "estimation acoustique ; ambiguïté harmonique possible, aucun compte-tours disponible",
+   "remarque": "Les noms 500/2500/6500 des sources ne garantissent pas le régime acoustique réel. Le bas ne correspond pas à 500 tr/min.",
+   "boucle_debut": 0.12,
+   "boucle_fin": 1.482766439909297,
+   "duree_boucle": 1.36277,
+   "charge": "charge",
+   "plage": "haut",
+   "micro": "echap",
+   "transformations": "Décodage MP3, coupe utile, retrait DC, 0.101s de fondu circulaire, gardes cycliques 0.120s (utiliser boucle_debut/boucle_fin), gain constant vers -20 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "niveau_moteurs_commun_lufs": -20.24,
+   "octets": 17736
+  },
+  "moteur_charge_haut_loin": {
+   "nom": "moteur_charge_haut_loin",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 162511,
+    "page": "https://freesound.org/people/Chippy569/sounds/162511/",
+    "titre": "20_6500_Distant.wav by Chippy569",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Chippy569"
+    ],
+    "fichiers": [
+     "sons/moteur_charge_haut_loin.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/moteur_charge_haut_loin.ogg",
+     "octets": 18941
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 1,
+   "duree": 1.59968,
+   "boucle": true,
+   "lufs": -19.87,
+   "usage": "Boucle moteur pour fondu selon le régime.",
+   "frequence_allumage_hz": 207.399,
+   "regime_mesure": 6222,
+   "pics_hz": [
+    207.43,
+    622.11,
+    414.85,
+    311.05,
+    830.37,
+    518.31,
+    935.18,
+    570.46,
+    985.82,
+    931.98
+   ],
+   "methode": "FFT Hann avec suréchantillonnage fréquentiel ×4, harmonique dominante plage spectrale bas 16–110 / moyen 65–110 / haut 180–240 Hz (évite les octaves, comparaison des microphones) ; division par 2 pour bas si fondamentale >30% de la dominante. 4 cylindres / 4 temps : RPM=Hz×30.",
+   "confiance": "estimation acoustique ; ambiguïté harmonique possible, aucun compte-tours disponible",
+   "remarque": "Les noms 500/2500/6500 des sources ne garantissent pas le régime acoustique réel. Le bas ne correspond pas à 500 tr/min.",
+   "boucle_debut": 0.12,
+   "boucle_fin": 1.4796825396825397,
+   "duree_boucle": 1.35968,
+   "charge": "charge",
+   "plage": "haut",
+   "micro": "loin",
+   "transformations": "Décodage MP3, coupe utile, retrait DC, 0.101s de fondu circulaire, gardes cycliques 0.120s (utiliser boucle_debut/boucle_fin), gain constant vers -20 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "niveau_moteurs_commun_lufs": -20.24,
+   "octets": 18941
+  },
+  "moteur_charge_moyen_capot": {
+   "nom": "moteur_charge_moyen_capot",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 162510,
+    "page": "https://freesound.org/people/Chippy569/sounds/162510/",
+    "titre": "19_2500_4062.wav by Chippy569",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Chippy569"
+    ],
+    "fichiers": [
+     "sons/moteur_charge_moyen_capot.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/moteur_charge_moyen_capot.ogg",
+     "octets": 23987
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 1,
+   "duree": 2.13068,
+   "boucle": true,
+   "lufs": -19.61,
+   "usage": "Boucle moteur pour fondu selon le régime.",
+   "frequence_allumage_hz": 85.154,
+   "regime_mesure": 2555,
+   "pics_hz": [
+    85.12,
+    340.58,
+    766.36,
+    425.79,
+    468.35,
+    681.24,
+    979.26,
+    447.07,
+    234.17,
+    851.57
+   ],
+   "methode": "FFT Hann avec suréchantillonnage fréquentiel ×4, harmonique dominante plage spectrale bas 16–110 / moyen 65–110 / haut 180–240 Hz (évite les octaves, comparaison des microphones) ; division par 2 pour bas si fondamentale >30% de la dominante. 4 cylindres / 4 temps : RPM=Hz×30.",
+   "confiance": "estimation acoustique ; ambiguïté harmonique possible, aucun compte-tours disponible",
+   "remarque": "Les noms 500/2500/6500 des sources ne garantissent pas le régime acoustique réel. Le bas ne correspond pas à 500 tr/min.",
+   "boucle_debut": 0.12,
+   "boucle_fin": 2.0106802721088437,
+   "duree_boucle": 1.89068,
+   "charge": "charge",
+   "plage": "moyen",
+   "micro": "capot",
+   "transformations": "Décodage MP3, coupe utile, retrait DC, 0.106s de fondu circulaire, gardes cycliques 0.120s (utiliser boucle_debut/boucle_fin), gain constant vers -20 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "niveau_moteurs_commun_lufs": -20.24,
+   "octets": 23987
+  },
+  "moteur_charge_moyen_echap": {
+   "nom": "moteur_charge_moyen_echap",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 162509,
+    "page": "https://freesound.org/people/Chippy569/sounds/162509/",
+    "titre": "19_2500_D6.wav by Chippy569",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Chippy569"
+    ],
+    "fichiers": [
+     "sons/moteur_charge_moyen_echap.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/moteur_charge_moyen_echap.ogg",
+     "octets": 21523
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 1,
+   "duree": 2.13068,
+   "boucle": true,
+   "lufs": -20.16,
+   "usage": "Boucle moteur pour fondu selon le régime.",
+   "frequence_allumage_hz": 85.154,
+   "regime_mesure": 2555,
+   "pics_hz": [
+    85.12,
+    170.33,
+    212.89,
+    127.77,
+    191.61,
+    106.49,
+    340.66,
+    42.56,
+    86.3,
+    63.84
+   ],
+   "methode": "FFT Hann avec suréchantillonnage fréquentiel ×4, harmonique dominante plage spectrale bas 16–110 / moyen 65–110 / haut 180–240 Hz (évite les octaves, comparaison des microphones) ; division par 2 pour bas si fondamentale >30% de la dominante. 4 cylindres / 4 temps : RPM=Hz×30.",
+   "confiance": "estimation acoustique ; ambiguïté harmonique possible, aucun compte-tours disponible",
+   "remarque": "Les noms 500/2500/6500 des sources ne garantissent pas le régime acoustique réel. Le bas ne correspond pas à 500 tr/min.",
+   "boucle_debut": 0.12,
+   "boucle_fin": 2.0106802721088437,
+   "duree_boucle": 1.89068,
+   "charge": "charge",
+   "plage": "moyen",
+   "micro": "echap",
+   "transformations": "Décodage MP3, coupe utile, retrait DC, 0.106s de fondu circulaire, gardes cycliques 0.120s (utiliser boucle_debut/boucle_fin), gain constant vers -20 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "niveau_moteurs_commun_lufs": -20.24,
+   "octets": 21523
+  },
+  "moteur_charge_moyen_loin": {
+   "nom": "moteur_charge_moyen_loin",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 162508,
+    "page": "https://freesound.org/people/Chippy569/sounds/162508/",
+    "titre": "19_2500_Distant.wav by Chippy569",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Chippy569"
+    ],
+    "fichiers": [
+     "sons/moteur_charge_moyen_loin.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/moteur_charge_moyen_loin.ogg",
+     "octets": 24162
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 1,
+   "duree": 2.13088,
+   "boucle": true,
+   "lufs": -19.82,
+   "usage": "Boucle moteur pour fondu selon le régime.",
+   "frequence_allumage_hz": 85.145,
+   "regime_mesure": 2554,
+   "pics_hz": [
+    170.33,
+    340.66,
+    212.89,
+    85.12,
+    553.47,
+    596.12,
+    468.35,
+    510.91,
+    766.36,
+    127.77
+   ],
+   "methode": "FFT Hann avec suréchantillonnage fréquentiel ×4, harmonique dominante plage spectrale bas 16–110 / moyen 65–110 / haut 180–240 Hz (évite les octaves, comparaison des microphones) ; division par 2 pour bas si fondamentale >30% de la dominante. 4 cylindres / 4 temps : RPM=Hz×30.",
+   "confiance": "estimation acoustique ; ambiguïté harmonique possible, aucun compte-tours disponible",
+   "remarque": "Les noms 500/2500/6500 des sources ne garantissent pas le régime acoustique réel. Le bas ne correspond pas à 500 tr/min.",
+   "boucle_debut": 0.12,
+   "boucle_fin": 2.0108843537414964,
+   "duree_boucle": 1.89088,
+   "charge": "charge",
+   "plage": "moyen",
+   "micro": "loin",
+   "transformations": "Décodage MP3, coupe utile, retrait DC, 0.106s de fondu circulaire, gardes cycliques 0.120s (utiliser boucle_debut/boucle_fin), gain constant vers -20 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "niveau_moteurs_commun_lufs": -20.24,
+   "octets": 24162
+  },
+  "moteur_demarrage": {
+   "nom": "moteur_demarrage",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 162525,
+    "page": "https://freesound.org/people/Chippy569/sounds/162525/",
+    "titre": "23_StartBig_D6.wav by Chippy569",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Chippy569"
+    ],
+    "fichiers": [
+     "sons/moteur_demarrage.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/moteur_demarrage.ogg",
+     "octets": 96991
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 2,
+   "duree": 8.25,
+   "boucle": false,
+   "lufs": -19.01,
+   "usage": "Effet ponctuel.",
+   "transformations": "Décodage MP3, coupe silence, fondus 5ms, gain constant vers -16 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "octets": 96991
+  },
+  "moteur_levee_bas_echap": {
+   "nom": "moteur_levee_bas_echap",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 162515,
+    "page": "https://freesound.org/people/Chippy569/sounds/162515/",
+    "titre": "21_500_D6.wav by Chippy569",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Chippy569"
+    ],
+    "fichiers": [
+     "sons/moteur_levee_bas_echap.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/moteur_levee_bas_echap.ogg",
+     "octets": 22255
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 1,
+   "duree": 2.12651,
+   "boucle": true,
+   "lufs": -20.19,
+   "usage": "Boucle moteur pour fondu selon le régime.",
+   "frequence_allumage_hz": 35.515,
+   "regime_mesure": 1065,
+   "pics_hz": [
+    35.5,
+    88.82,
+    70.99,
+    177.48,
+    90.17,
+    87.39,
+    142.07,
+    176.22,
+    178.99,
+    69.65
+   ],
+   "methode": "FFT Hann avec suréchantillonnage fréquentiel ×4, harmonique dominante plage spectrale bas 16–110 / moyen 65–110 / haut 180–240 Hz (évite les octaves, comparaison des microphones) ; division par 2 pour bas si fondamentale >30% de la dominante. 4 cylindres / 4 temps : RPM=Hz×30.",
+   "confiance": "estimation acoustique ; ambiguïté harmonique possible, aucun compte-tours disponible",
+   "remarque": "Les noms 500/2500/6500 des sources ne garantissent pas le régime acoustique réel. Le bas ne correspond pas à 500 tr/min.",
+   "boucle_debut": 0.12,
+   "boucle_fin": 2.0065079365079366,
+   "duree_boucle": 1.88651,
+   "charge": "levee",
+   "plage": "bas",
+   "micro": "echap",
+   "transformations": "Décodage MP3, coupe utile, retrait DC, 0.113s de fondu circulaire, gardes cycliques 0.120s (utiliser boucle_debut/boucle_fin), gain constant vers -20 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "niveau_moteurs_commun_lufs": -20.24,
+   "octets": 22255
+  },
+  "moteur_levee_haut_echap": {
+   "nom": "moteur_levee_haut_echap",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 162521,
+    "page": "https://freesound.org/people/Chippy569/sounds/162521/",
+    "titre": "21_6500_D6.wav by Chippy569",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Chippy569"
+    ],
+    "fichiers": [
+     "sons/moteur_levee_haut_echap.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/moteur_levee_haut_echap.ogg",
+     "octets": 20349
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 1,
+   "duree": 1.89317,
+   "boucle": true,
+   "lufs": -19.69,
+   "usage": "Boucle moteur pour fondu selon le régime.",
+   "frequence_allumage_hz": 209.898,
+   "regime_mesure": 6297,
+   "pics_hz": [
+    209.86,
+    104.89,
+    262.35,
+    629.68,
+    52.4,
+    734.57,
+    314.75,
+    66.79,
+    49.46,
+    367.33
+   ],
+   "methode": "FFT Hann avec suréchantillonnage fréquentiel ×4, harmonique dominante plage spectrale bas 16–110 / moyen 65–110 / haut 180–240 Hz (évite les octaves, comparaison des microphones) ; division par 2 pour bas si fondamentale >30% de la dominante. 4 cylindres / 4 temps : RPM=Hz×30.",
+   "confiance": "estimation acoustique ; ambiguïté harmonique possible, aucun compte-tours disponible",
+   "remarque": "Les noms 500/2500/6500 des sources ne garantissent pas le régime acoustique réel. Le bas ne correspond pas à 500 tr/min.",
+   "boucle_debut": 0.12,
+   "boucle_fin": 1.7731746031746032,
+   "duree_boucle": 1.65317,
+   "charge": "levee",
+   "plage": "haut",
+   "micro": "echap",
+   "transformations": "Décodage MP3, coupe utile, retrait DC, 0.100s de fondu circulaire, gardes cycliques 0.120s (utiliser boucle_debut/boucle_fin), gain constant vers -20 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "niveau_moteurs_commun_lufs": -20.24,
+   "octets": 20349
+  },
+  "moteur_levee_moyen_echap": {
+   "nom": "moteur_levee_moyen_echap",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 162518,
+    "page": "https://freesound.org/people/Chippy569/sounds/162518/",
+    "titre": "21_2500_D6.wav by Chippy569",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "Chippy569"
+    ],
+    "fichiers": [
+     "sons/moteur_levee_moyen_echap.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/moteur_levee_moyen_echap.ogg",
+     "octets": 22394
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 1,
+   "duree": 2.14039,
+   "boucle": true,
+   "lufs": -19.97,
+   "usage": "Boucle moteur pour fondu selon le régime.",
+   "frequence_allumage_hz": 81.035,
+   "regime_mesure": 2431,
+   "pics_hz": [
+    81,
+    202.63,
+    162.09,
+    182.36,
+    60.65,
+    40.46,
+    324.26,
+    243.17,
+    121.54,
+    41.89
+   ],
+   "methode": "FFT Hann avec suréchantillonnage fréquentiel ×4, harmonique dominante plage spectrale bas 16–110 / moyen 65–110 / haut 180–240 Hz (évite les octaves, comparaison des microphones) ; division par 2 pour bas si fondamentale >30% de la dominante. 4 cylindres / 4 temps : RPM=Hz×30.",
+   "confiance": "estimation acoustique ; ambiguïté harmonique possible, aucun compte-tours disponible",
+   "remarque": "Les noms 500/2500/6500 des sources ne garantissent pas le régime acoustique réel. Le bas ne correspond pas à 500 tr/min.",
+   "boucle_debut": 0.12,
+   "boucle_fin": 2.0203854875283445,
+   "duree_boucle": 1.90039,
+   "charge": "levee",
+   "plage": "moyen",
+   "micro": "echap",
+   "transformations": "Décodage MP3, coupe utile, retrait DC, 0.099s de fondu circulaire, gardes cycliques 0.120s (utiliser boucle_debut/boucle_fin), gain constant vers -20 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "niveau_moteurs_commun_lufs": -20.24,
+   "octets": 22394
+  },
+  "passage_voiture": {
+   "nom": "passage_voiture",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 258002,
+    "page": "https://freesound.org/people/DallasBass/sounds/258002/",
+    "titre": "Car drives by by DallasBass",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "DallasBass"
+    ],
+    "fichiers": [
+     "sons/passage_voiture.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/passage_voiture.ogg",
+     "octets": 167885
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 2,
+   "duree": 9.87392,
+   "boucle": false,
+   "lufs": -19.32,
+   "usage": "Effet ponctuel.",
+   "transformations": "Décodage MP3, coupe silence, fondus 5ms, gain constant vers -16 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "octets": 167885
+  },
+  "pneus_crissement_1": {
+   "nom": "pneus_crissement_1",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 71736,
+    "page": "https://freesound.org/people/audible-edge/sounds/71736/",
+    "titre": "Chrysler LHS tire squeal 01 (04-25-2009).wav by audible-edge",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "audible-edge"
+    ],
+    "fichiers": [
+     "sons/pneus_crissement_1.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/pneus_crissement_1.ogg",
+     "octets": 39443
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 1,
+   "duree": 3.79,
+   "boucle": true,
+   "lufs": -21.12,
+   "usage": "Crissement bouclable.",
+   "boucle_debut": 0.12,
+   "boucle_fin": 3.67,
+   "duree_boucle": 3.55,
+   "transformations": "Décodage MP3, coupe utile, retrait DC, 0.450s de fondu circulaire, gardes cycliques 0.120s (utiliser boucle_debut/boucle_fin), gain constant vers -16 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "octets": 39443
+  },
+  "pneus_crissement_2": {
+   "nom": "pneus_crissement_2",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 71737,
+    "page": "https://freesound.org/people/audible-edge/sounds/71737/",
+    "titre": "Chrysler LHS tire squeal 02 (04-25-2009).wav by audible-edge",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "audible-edge"
+    ],
+    "fichiers": [
+     "sons/pneus_crissement_2.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/pneus_crissement_2.ogg",
+     "octets": 39837
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 1,
+   "duree": 3.79,
+   "boucle": true,
+   "lufs": -21.35,
+   "usage": "Crissement bouclable.",
+   "boucle_debut": 0.12,
+   "boucle_fin": 3.67,
+   "duree_boucle": 3.55,
+   "transformations": "Décodage MP3, coupe utile, retrait DC, 0.450s de fondu circulaire, gardes cycliques 0.120s (utiliser boucle_debut/boucle_fin), gain constant vers -16 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "octets": 39837
+  },
+  "pneus_crissement_3": {
+   "nom": "pneus_crissement_3",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 71738,
+    "page": "https://freesound.org/people/audible-edge/sounds/71738/",
+    "titre": "Chrysler LHS tire squeal 03 (04-25-2009).wav by audible-edge",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "audible-edge"
+    ],
+    "fichiers": [
+     "sons/pneus_crissement_3.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/pneus_crissement_3.ogg",
+     "octets": 40215
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 1,
+   "duree": 3.79,
+   "boucle": true,
+   "lufs": -19.86,
+   "usage": "Crissement bouclable.",
+   "boucle_debut": 0.12,
+   "boucle_fin": 3.67,
+   "duree_boucle": 3.55,
+   "transformations": "Décodage MP3, coupe utile, retrait DC, 0.450s de fondu circulaire, gardes cycliques 0.120s (utiliser boucle_debut/boucle_fin), gain constant vers -16 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "octets": 40215
+  },
+  "pneus_crissement_4": {
+   "nom": "pneus_crissement_4",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 71739,
+    "page": "https://freesound.org/people/audible-edge/sounds/71739/",
+    "titre": "Chrysler LHS tire squeal 04 (04-25-2009).wav by audible-edge",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "audible-edge"
+    ],
+    "fichiers": [
+     "sons/pneus_crissement_4.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/pneus_crissement_4.ogg",
+     "octets": 42288
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 1,
+   "duree": 3.79,
+   "boucle": true,
+   "lufs": -16.18,
+   "usage": "Crissement bouclable.",
+   "boucle_debut": 0.12,
+   "boucle_fin": 3.67,
+   "duree_boucle": 3.55,
+   "transformations": "Décodage MP3, coupe utile, retrait DC, 0.450s de fondu circulaire, gardes cycliques 0.120s (utiliser boucle_debut/boucle_fin), gain constant vers -16 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "octets": 42288
+  },
+  "pneus_frein_a_main": {
+   "nom": "pneus_frein_a_main",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 71741,
+    "page": "https://freesound.org/people/audible-edge/sounds/71741/",
+    "titre": "Nissan Maxima handbrake turn (04-25-2009).wav by audible-edge",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "audible-edge"
+    ],
+    "fichiers": [
+     "sons/pneus_frein_a_main.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/pneus_frein_a_main.ogg",
+     "octets": 40009
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 1,
+   "duree": 3.79,
+   "boucle": true,
+   "lufs": -16.19,
+   "usage": "Crissement bouclable.",
+   "boucle_debut": 0.12,
+   "boucle_fin": 3.67,
+   "duree_boucle": 3.55,
+   "transformations": "Décodage MP3, coupe utile, retrait DC, 0.450s de fondu circulaire, gardes cycliques 0.120s (utiliser boucle_debut/boucle_fin), gain constant vers -16 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "octets": 40009
+  },
+  "vent_fort": {
+   "nom": "vent_fort",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 459981,
+    "page": "https://freesound.org/people/florianreichelt/sounds/459981/",
+    "titre": "Strong Wind by florianreichelt",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "florianreichelt"
+    ],
+    "fichiers": [
+     "sons/vent_fort.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/vent_fort.ogg",
+     "octets": 261356
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 2,
+   "duree": 19.79,
+   "boucle": true,
+   "lufs": -17.65,
+   "usage": "Ambiance bouclable.",
+   "boucle_debut": 0.12,
+   "boucle_fin": 19.67,
+   "duree_boucle": 19.55,
+   "transformations": "Décodage MP3, coupe utile, retrait DC, 0.450s de fondu circulaire, gardes cycliques 0.120s (utiliser boucle_debut/boucle_fin), gain constant vers -16 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "octets": 261356
+  },
+  "vent_froid": {
+   "nom": "vent_froid",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 117136,
+    "page": "https://freesound.org/people/cobratronik/sounds/117136/",
+    "titre": "Wind__Artic__Cold.wav by cobratronik",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "cobratronik"
+    ],
+    "fichiers": [
+     "sons/vent_froid.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/vent_froid.ogg",
+     "octets": 282603
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 2,
+   "duree": 19.79,
+   "boucle": true,
+   "lufs": -17.86,
+   "usage": "Ambiance bouclable.",
+   "boucle_debut": 0.12,
+   "boucle_fin": 19.67,
+   "duree_boucle": 19.55,
+   "transformations": "Décodage MP3, coupe utile, retrait DC, 0.450s de fondu circulaire, gardes cycliques 0.120s (utiliser boucle_debut/boucle_fin), gain constant vers -16 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "octets": 282603
+  },
+  "vent_montagne": {
+   "nom": "vent_montagne",
+   "type": "son",
+   "source": {
+    "source": "Freesound (aperçu HQ 128 kbit/s)",
+    "id": 288899,
+    "page": "https://freesound.org/people/petebuchwald/sounds/288899/",
+    "titre": "Rocky Mountain Outdoors:  wind and birds by petebuchwald",
+    "licence": "CC0 1.0",
+    "auteurs": [
+     "petebuchwald"
+    ],
+    "fichiers": [
+     "sons/vent_montagne.mp3"
+    ]
+   },
+   "fichiers": [
+    {
+     "fichier": "sons/vent_montagne.ogg",
+     "octets": 399039
+    }
+   ],
+   "format": "OGG Vorbis",
+   "echantillonnage": 44100,
+   "canaux": 2,
+   "duree": 19.79,
+   "boucle": true,
+   "lufs": -21.39,
+   "usage": "Ambiance bouclable.",
+   "boucle_debut": 0.12,
+   "boucle_fin": 19.67,
+   "duree_boucle": 19.55,
+   "transformations": "Décodage MP3, coupe utile, retrait DC, 0.450s de fondu circulaire, gardes cycliques 0.120s (utiliser boucle_debut/boucle_fin), gain constant vers -16 LUFS sous contrainte de crête, Vorbis q5 44,1kHz.",
+   "octets": 399039
+  }
+ },
+ "notes": [
+  "Aucun réseau au jeu ; HTTP sur 127.0.0.1 uniquement.",
+  "Imposteurs albédo et normales monde à éclairage dynamique, huit vues interpolées.",
+  "Dimensions identiques entre LOD, mètres glTF, pied y=0.",
+  "Les RPM sont des estimations acoustiques : voir la méthode et les pics dans sons-analyse.json.",
+  "Sons bouclables : utiliser boucle_debut/boucle_fin, les gardes cycliques Vorbis sont exclues du son joué.",
+  "Les prises à vide existent uniquement au micro echap ; capot et loin utilisent ce repli pour la couche levee.",
+  "Simulation réaliste : scripts de dérivation HDR et densification dans tests/simu ; originaux 4K conservés, voitures CC-BY créditées dans source.credit_video."
+ ],
+ "poids_ressources_octets": 353125154,
+ "voitures": {}
+}

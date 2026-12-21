@@ -1,0 +1,1337 @@
+{
+  "version": 1,
+  "base": "/lib/ressources/",
+  "unite": "metre",
+  "three": "0.160.0",
+  "textures": {
+    "asphalte": {
+      "nom": "asphalte",
+      "type": "texture",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "espace_couleur": {
+        "couleur": "sRGB",
+        "normale": "lineaire OpenGL",
+        "orm": "lineaire R=AO G=rugosite B=0 (avant JPEG)"
+      },
+      "tuilable": true,
+      "usage": "Sol ou matériau PBR répétable ; repetition = nombre de tuiles par surface.",
+      "source": {
+        "source": "Poly Haven",
+        "id": "asphalt_02",
+        "page": "https://polyhaven.com/a/asphalt_02",
+        "licence": "CC0 1.0",
+        "auteurs": [
+          "Rob Tuytel"
+        ],
+        "fichiers": [
+          "textures/asphalte/couleur.jpg",
+          "textures/asphalte/normale.jpg",
+          "textures/asphalte/rugosite.jpg",
+          "textures/asphalte/ao.jpg"
+        ]
+      },
+      "fichiers": [
+        {
+          "fichier": "textures/asphalte/couleur.jpg",
+          "octets": 2053128
+        },
+        {
+          "fichier": "textures/asphalte/normale.jpg",
+          "octets": 2653733
+        },
+        {
+          "fichier": "textures/asphalte/orm.jpg",
+          "octets": 2358548
+        }
+      ]
+    },
+    "asphalte_piste": {
+      "nom": "asphalte_piste",
+      "type": "texture",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "espace_couleur": {
+        "couleur": "sRGB",
+        "normale": "lineaire OpenGL",
+        "orm": "lineaire R=AO G=rugosite B=0 (avant JPEG)"
+      },
+      "tuilable": true,
+      "usage": "Sol ou matériau PBR répétable ; repetition = nombre de tuiles par surface.",
+      "source": {
+        "source": "Poly Haven",
+        "id": "asphalt_track",
+        "page": "https://polyhaven.com/a/asphalt_track",
+        "licence": "CC0 1.0",
+        "auteurs": [
+          "Dimitrios Savva"
+        ],
+        "fichiers": [
+          "textures/asphalte_piste/couleur.jpg",
+          "textures/asphalte_piste/normale.jpg",
+          "textures/asphalte_piste/rugosite.jpg",
+          "textures/asphalte_piste/ao.jpg"
+        ]
+      },
+      "fichiers": [
+        {
+          "fichier": "textures/asphalte_piste/couleur.jpg",
+          "octets": 1501145
+        },
+        {
+          "fichier": "textures/asphalte_piste/normale.jpg",
+          "octets": 1392568
+        },
+        {
+          "fichier": "textures/asphalte_piste/orm.jpg",
+          "octets": 707865
+        }
+      ]
+    },
+    "herbe": {
+      "nom": "herbe",
+      "type": "texture",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "espace_couleur": {
+        "couleur": "sRGB",
+        "normale": "lineaire OpenGL",
+        "orm": "lineaire R=AO G=rugosite B=0 (avant JPEG)"
+      },
+      "tuilable": true,
+      "usage": "Sol ou matériau PBR répétable ; repetition = nombre de tuiles par surface.",
+      "source": {
+        "source": "Poly Haven",
+        "id": "leafy_grass",
+        "page": "https://polyhaven.com/a/leafy_grass",
+        "licence": "CC0 1.0",
+        "auteurs": [
+          "Charlotte Baglioni"
+        ],
+        "fichiers": [
+          "textures/herbe/couleur.jpg",
+          "textures/herbe/normale.jpg",
+          "textures/herbe/rugosite.jpg",
+          "textures/herbe/ao.jpg"
+        ]
+      },
+      "fichiers": [
+        {
+          "fichier": "textures/herbe/couleur.jpg",
+          "octets": 2201363
+        },
+        {
+          "fichier": "textures/herbe/normale.jpg",
+          "octets": 3090207
+        },
+        {
+          "fichier": "textures/herbe/orm.jpg",
+          "octets": 2357593
+        }
+      ]
+    },
+    "herbe_seche": {
+      "nom": "herbe_seche",
+      "type": "texture",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "espace_couleur": {
+        "couleur": "sRGB",
+        "normale": "lineaire OpenGL",
+        "orm": "lineaire R=AO G=rugosite B=0 (avant JPEG)"
+      },
+      "tuilable": true,
+      "usage": "Sol ou matériau PBR répétable ; repetition = nombre de tuiles par surface.",
+      "source": {
+        "source": "Poly Haven",
+        "id": "sparse_grass",
+        "page": "https://polyhaven.com/a/sparse_grass",
+        "licence": "CC0 1.0",
+        "auteurs": [
+          "Amal Kumar"
+        ],
+        "fichiers": [
+          "textures/herbe_seche/couleur.jpg",
+          "textures/herbe_seche/normale.jpg",
+          "textures/herbe_seche/rugosite.jpg",
+          "textures/herbe_seche/ao.jpg"
+        ]
+      },
+      "fichiers": [
+        {
+          "fichier": "textures/herbe_seche/couleur.jpg",
+          "octets": 1504259
+        },
+        {
+          "fichier": "textures/herbe_seche/normale.jpg",
+          "octets": 2979304
+        },
+        {
+          "fichier": "textures/herbe_seche/orm.jpg",
+          "octets": 2090686
+        }
+      ]
+    },
+    "terre": {
+      "nom": "terre",
+      "type": "texture",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "espace_couleur": {
+        "couleur": "sRGB",
+        "normale": "lineaire OpenGL",
+        "orm": "lineaire R=AO G=rugosite B=0 (avant JPEG)"
+      },
+      "tuilable": true,
+      "usage": "Sol ou matériau PBR répétable ; repetition = nombre de tuiles par surface.",
+      "source": {
+        "source": "Poly Haven",
+        "id": "brown_mud_leaves_01",
+        "page": "https://polyhaven.com/a/brown_mud_leaves_01",
+        "licence": "CC0 1.0",
+        "auteurs": [
+          "Rob Tuytel"
+        ],
+        "fichiers": [
+          "textures/terre/couleur.jpg",
+          "textures/terre/normale.jpg",
+          "textures/terre/rugosite.jpg",
+          "textures/terre/ao.jpg"
+        ]
+      },
+      "fichiers": [
+        {
+          "fichier": "textures/terre/couleur.jpg",
+          "octets": 2080002
+        },
+        {
+          "fichier": "textures/terre/normale.jpg",
+          "octets": 2877674
+        },
+        {
+          "fichier": "textures/terre/orm.jpg",
+          "octets": 2025817
+        }
+      ]
+    },
+    "roche": {
+      "nom": "roche",
+      "type": "texture",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "espace_couleur": {
+        "couleur": "sRGB",
+        "normale": "lineaire OpenGL",
+        "orm": "lineaire R=AO G=rugosite B=0 (avant JPEG)"
+      },
+      "tuilable": true,
+      "usage": "Sol ou matériau PBR répétable ; repetition = nombre de tuiles par surface.",
+      "source": {
+        "source": "Poly Haven",
+        "id": "rock_face_03",
+        "page": "https://polyhaven.com/a/rock_face_03",
+        "licence": "CC0 1.0",
+        "auteurs": [
+          "Dario Barresi",
+          "Rico Cilliers"
+        ],
+        "fichiers": [
+          "textures/roche/couleur.jpg",
+          "textures/roche/normale.jpg",
+          "textures/roche/rugosite.jpg",
+          "textures/roche/ao.jpg"
+        ]
+      },
+      "fichiers": [
+        {
+          "fichier": "textures/roche/couleur.jpg",
+          "octets": 1530848
+        },
+        {
+          "fichier": "textures/roche/normale.jpg",
+          "octets": 1995040
+        },
+        {
+          "fichier": "textures/roche/orm.jpg",
+          "octets": 1304573
+        }
+      ]
+    },
+    "roche_aerienne": {
+      "nom": "roche_aerienne",
+      "type": "texture",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "espace_couleur": {
+        "couleur": "sRGB",
+        "normale": "lineaire OpenGL",
+        "orm": "lineaire R=AO G=rugosite B=0 (avant JPEG)"
+      },
+      "tuilable": true,
+      "usage": "Sol ou matériau PBR répétable ; repetition = nombre de tuiles par surface.",
+      "source": {
+        "source": "Poly Haven",
+        "id": "aerial_rocks_02",
+        "page": "https://polyhaven.com/a/aerial_rocks_02",
+        "licence": "CC0 1.0",
+        "auteurs": [
+          "Rob Tuytel"
+        ],
+        "fichiers": [
+          "textures/roche_aerienne/couleur.jpg",
+          "textures/roche_aerienne/normale.jpg",
+          "textures/roche_aerienne/rugosite.jpg",
+          "textures/roche_aerienne/ao.jpg"
+        ]
+      },
+      "fichiers": [
+        {
+          "fichier": "textures/roche_aerienne/couleur.jpg",
+          "octets": 1718822
+        },
+        {
+          "fichier": "textures/roche_aerienne/normale.jpg",
+          "octets": 2417957
+        },
+        {
+          "fichier": "textures/roche_aerienne/orm.jpg",
+          "octets": 1447774
+        }
+      ]
+    },
+    "neige": {
+      "nom": "neige",
+      "type": "texture",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "espace_couleur": {
+        "couleur": "sRGB",
+        "normale": "lineaire OpenGL",
+        "orm": "lineaire R=AO G=rugosite B=0 (avant JPEG)"
+      },
+      "tuilable": true,
+      "usage": "Sol ou matériau PBR répétable ; repetition = nombre de tuiles par surface.",
+      "source": {
+        "source": "Poly Haven",
+        "id": "snow_02",
+        "page": "https://polyhaven.com/a/snow_02",
+        "licence": "CC0 1.0",
+        "auteurs": [
+          "Rob Tuytel"
+        ],
+        "fichiers": [
+          "textures/neige/couleur.jpg",
+          "textures/neige/normale.jpg",
+          "textures/neige/rugosite.jpg",
+          "textures/neige/ao.jpg"
+        ]
+      },
+      "fichiers": [
+        {
+          "fichier": "textures/neige/couleur.jpg",
+          "octets": 723888
+        },
+        {
+          "fichier": "textures/neige/normale.jpg",
+          "octets": 2477546
+        },
+        {
+          "fichier": "textures/neige/orm.jpg",
+          "octets": 708377
+        }
+      ]
+    },
+    "ecorce": {
+      "nom": "ecorce",
+      "type": "texture",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "espace_couleur": {
+        "couleur": "sRGB",
+        "normale": "lineaire OpenGL",
+        "orm": "lineaire R=AO G=rugosite B=0 (avant JPEG)"
+      },
+      "tuilable": true,
+      "usage": "Sol ou matériau PBR répétable ; repetition = nombre de tuiles par surface.",
+      "source": {
+        "source": "Poly Haven",
+        "id": "bark_brown_02",
+        "page": "https://polyhaven.com/a/bark_brown_02",
+        "licence": "CC0 1.0",
+        "auteurs": [
+          "Rob Tuytel"
+        ],
+        "fichiers": [
+          "textures/ecorce/couleur.jpg",
+          "textures/ecorce/normale.jpg",
+          "textures/ecorce/rugosite.jpg",
+          "textures/ecorce/ao.jpg"
+        ]
+      },
+      "fichiers": [
+        {
+          "fichier": "textures/ecorce/couleur.jpg",
+          "octets": 1500472
+        },
+        {
+          "fichier": "textures/ecorce/normale.jpg",
+          "octets": 2068037
+        },
+        {
+          "fichier": "textures/ecorce/orm.jpg",
+          "octets": 1481570
+        }
+      ]
+    },
+    "ecorce_pin": {
+      "nom": "ecorce_pin",
+      "type": "texture",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "espace_couleur": {
+        "couleur": "sRGB",
+        "normale": "lineaire OpenGL",
+        "orm": "lineaire R=AO G=rugosite B=0 (avant JPEG)"
+      },
+      "tuilable": true,
+      "usage": "Sol ou matériau PBR répétable ; repetition = nombre de tuiles par surface.",
+      "source": {
+        "source": "Poly Haven",
+        "id": "pine_bark",
+        "page": "https://polyhaven.com/a/pine_bark",
+        "licence": "CC0 1.0",
+        "auteurs": [
+          "Dimitrios Savva"
+        ],
+        "fichiers": [
+          "textures/ecorce_pin/couleur.jpg",
+          "textures/ecorce_pin/normale.jpg",
+          "textures/ecorce_pin/rugosite.jpg",
+          "textures/ecorce_pin/ao.jpg"
+        ]
+      },
+      "fichiers": [
+        {
+          "fichier": "textures/ecorce_pin/couleur.jpg",
+          "octets": 1210598
+        },
+        {
+          "fichier": "textures/ecorce_pin/normale.jpg",
+          "octets": 2109127
+        },
+        {
+          "fichier": "textures/ecorce_pin/orm.jpg",
+          "octets": 1358758
+        }
+      ]
+    },
+    "gravier": {
+      "nom": "gravier",
+      "type": "texture",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "espace_couleur": {
+        "couleur": "sRGB",
+        "normale": "lineaire OpenGL",
+        "orm": "lineaire R=AO G=rugosite B=0 (avant JPEG)"
+      },
+      "tuilable": true,
+      "usage": "Sol ou matériau PBR répétable ; repetition = nombre de tuiles par surface.",
+      "source": {
+        "source": "Poly Haven",
+        "id": "gravelly_sand",
+        "page": "https://polyhaven.com/a/gravelly_sand",
+        "licence": "CC0 1.0",
+        "auteurs": [
+          "Dario Barresi"
+        ],
+        "fichiers": [
+          "textures/gravier/couleur.jpg",
+          "textures/gravier/normale.jpg",
+          "textures/gravier/rugosite.jpg",
+          "textures/gravier/ao.jpg"
+        ]
+      },
+      "fichiers": [
+        {
+          "fichier": "textures/gravier/couleur.jpg",
+          "octets": 1934016
+        },
+        {
+          "fichier": "textures/gravier/normale.jpg",
+          "octets": 2994721
+        },
+        {
+          "fichier": "textures/gravier/orm.jpg",
+          "octets": 1596428
+        }
+      ]
+    }
+  },
+  "ciels": {
+    "jour": {
+      "nom": "jour",
+      "type": "ciel",
+      "dimensions": [
+        4096,
+        2048
+      ],
+      "format": "Radiance RGBE HDR 4K, décodé en float16 ; original conservé pour le fond, PMREM séparée pour environment.",
+      "usage": "Un seul téléchargement ; fond non flouté, sans quantification JPEG. Environ 750 pixels source sur un champ de 66° : le détail angulaire reste celui du HDRI 4K.",
+      "source": {
+        "source": "Poly Haven",
+        "id": "kloofendal_48d_partly_cloudy_puresky",
+        "page": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+        "licence": "CC0 1.0",
+        "auteurs": [
+          "Greg Zaal",
+          "Jarod Guest"
+        ],
+        "fichiers": [
+          "ciels/jour_4k.hdr"
+        ]
+      },
+      "fichiers": [
+        {
+          "fichier": "ciels/jour_4k.hdr",
+          "octets": 20674857
+        }
+      ]
+    },
+    "coucher": {
+      "nom": "coucher",
+      "type": "ciel",
+      "dimensions": [
+        4096,
+        2048
+      ],
+      "format": "Radiance RGBE HDR 4K, décodé en float16 ; original conservé pour le fond, PMREM séparée pour environment.",
+      "usage": "Un seul téléchargement ; fond non flouté, sans quantification JPEG. Environ 750 pixels source sur un champ de 66° : le détail angulaire reste celui du HDRI 4K.",
+      "source": {
+        "source": "Poly Haven",
+        "id": "kloppenheim_06_puresky",
+        "page": "https://polyhaven.com/a/kloppenheim_06_puresky",
+        "licence": "CC0 1.0",
+        "auteurs": [
+          "Greg Zaal",
+          "Jarod Guest"
+        ],
+        "fichiers": [
+          "ciels/coucher_4k.hdr"
+        ]
+      },
+      "fichiers": [
+        {
+          "fichier": "ciels/coucher_4k.hdr",
+          "octets": 17385661
+        }
+      ]
+    },
+    "nuit": {
+      "nom": "nuit",
+      "type": "ciel",
+      "dimensions": [
+        4096,
+        2048
+      ],
+      "format": "Radiance RGBE HDR 4K, décodé en float16 ; original conservé pour le fond, PMREM séparée pour environment.",
+      "usage": "Un seul téléchargement ; fond non flouté, sans quantification JPEG. Environ 750 pixels source sur un champ de 66° : le détail angulaire reste celui du HDRI 4K.",
+      "source": {
+        "source": "Poly Haven",
+        "id": "kloppenheim_02_puresky",
+        "page": "https://polyhaven.com/a/kloppenheim_02_puresky",
+        "licence": "CC0 1.0",
+        "auteurs": [
+          "Greg Zaal",
+          "Jarod Guest"
+        ],
+        "fichiers": [
+          "ciels/nuit_4k.hdr"
+        ]
+      },
+      "fichiers": [
+        {
+          "fichier": "ciels/nuit_4k.hdr",
+          "octets": 21972975
+        }
+      ]
+    }
+  },
+  "modeles": {
+    "sapin": {
+      "nom": "sapin",
+      "type": "arbre",
+      "source": {
+        "source": "Poly Haven",
+        "id": "fir_sapling_medium",
+        "page": "https://polyhaven.com/a/fir_sapling_medium",
+        "licence": "CC0 1.0",
+        "auteurs": [
+          "Rob Tuytel",
+          "Rico Cilliers"
+        ],
+        "fichiers": [
+          "modeles/fir_sapling_medium/fir_sapling_medium_1k.gltf",
+          "modeles/fir_sapling_medium/textures/fir_sapling_medium_branches_nor_gl_1k.jpg",
+          "modeles/fir_sapling_medium/textures/fir_sapling_medium_branches_diff_1k.jpg",
+          "modeles/fir_sapling_medium/textures/fir_sapling_medium_branches_arm_1k.jpg",
+          "modeles/fir_sapling_medium/textures/fir_sapling_medium_twigs_nor_gl_1k.jpg",
+          "modeles/fir_sapling_medium/textures/fir_sapling_medium_twigs_diff_1k.jpg",
+          "modeles/fir_sapling_medium/textures/fir_sapling_medium_twigs_arm_1k.jpg",
+          "modeles/fir_sapling_medium/fir_sapling_medium.bin"
+        ]
+      },
+      "variante": "fir_sapling_medium_a_LOD0",
+      "triangles_originaux_variante": 685046,
+      "feuillage": "Regroupement spatial des aiguilles ou folioles en bouquets de cartes croisées utilisant le rameau alpha original ; densité compensée au LOD1.",
+      "dimensions": [
+        4.98789,
+        8.82633,
+        5.27587
+      ],
+      "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+      "usage": "Instancier ; LOD0 proche, LOD1 moyen, atlas 8 vues loin.",
+      "lods": {
+        "LOD0": {
+          "fichier": "modeles/sapin.glb",
+          "octets": 3028860,
+          "triangles": 11985,
+          "textures": 1024,
+          "primitives": 3,
+          "dimensions": [
+            4.98789,
+            8.82633,
+            5.27587
+          ]
+        },
+        "LOD1": {
+          "fichier": "modeles/sapin_lod1.glb",
+          "octets": 874176,
+          "triangles": 2878,
+          "textures": 512,
+          "primitives": 3,
+          "dimensions": [
+            4.98789,
+            8.82633,
+            5.27587
+          ]
+        }
+      }
+    },
+    "pin": {
+      "nom": "pin",
+      "type": "arbre",
+      "source": {
+        "source": "Poly Haven",
+        "id": "pine_sapling_small",
+        "page": "https://polyhaven.com/a/pine_sapling_small",
+        "licence": "CC0 1.0",
+        "auteurs": [
+          "Rob Tuytel",
+          "Rico Cilliers"
+        ],
+        "fichiers": [
+          "modeles/pine_sapling_small/pine_sapling_small_1k.gltf",
+          "modeles/pine_sapling_small/textures/pine_sapling_small_twig_arm_1k.jpg",
+          "modeles/pine_sapling_small/textures/pine_sapling_small_twig_diff_1k.jpg",
+          "modeles/pine_sapling_small/textures/pine_sapling_small_bark_nor_gl_1k.jpg",
+          "modeles/pine_sapling_small/pine_sapling_small.bin",
+          "modeles/pine_sapling_small/textures/pine_sapling_small_bark_diff_1k.jpg",
+          "modeles/pine_sapling_small/textures/pine_sapling_small_bark_arm_1k.jpg",
+          "modeles/pine_sapling_small/textures/pine_sapling_small_twig_nor_gl_1k.jpg"
+        ]
+      },
+      "variante": "pine_sapling_small_a",
+      "triangles_originaux_variante": 142506,
+      "feuillage": "Simplification meshoptimizer avec préservation des attributs et élagage des petites composantes.",
+      "dimensions": [
+        0.78767,
+        1.29896,
+        0.72742
+      ],
+      "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+      "usage": "Instancier ; LOD0 proche, LOD1 moyen, atlas 8 vues loin.",
+      "lods": {
+        "LOD0": {
+          "fichier": "modeles/pin.glb",
+          "octets": 3531700,
+          "triangles": 11840,
+          "textures": 1024,
+          "primitives": 2,
+          "dimensions": [
+            0.78767,
+            1.29896,
+            0.72742
+          ]
+        },
+        "LOD1": {
+          "fichier": "modeles/pin_lod1.glb",
+          "octets": 1033544,
+          "triangles": 2944,
+          "textures": 512,
+          "primitives": 2,
+          "dimensions": [
+            0.78767,
+            1.29896,
+            0.72742
+          ]
+        }
+      }
+    },
+    "jacaranda": {
+      "nom": "jacaranda",
+      "type": "arbre",
+      "source": {
+        "source": "Poly Haven",
+        "id": "jacaranda_tree",
+        "page": "https://polyhaven.com/a/jacaranda_tree",
+        "licence": "CC0 1.0",
+        "auteurs": [
+          "Rob Tuytel",
+          "Rico Cilliers"
+        ],
+        "fichiers": [
+          "modeles/jacaranda_tree/jacaranda_tree_1k.gltf",
+          "modeles/jacaranda_tree/textures/jacaranda_tree_branches_nor_gl_1k.jpg",
+          "modeles/jacaranda_tree/textures/jacaranda_tree_branches_diff_1k.jpg",
+          "modeles/jacaranda_tree/textures/jacaranda_tree_branches_arm_1k.jpg",
+          "modeles/jacaranda_tree/textures/jacaranda_tree_trunk_nor_gl_1k.jpg",
+          "modeles/jacaranda_tree/textures/jacaranda_tree_trunk_diff_1k.jpg",
+          "modeles/jacaranda_tree/textures/jacaranda_tree_trunk_arm_1k.jpg",
+          "modeles/jacaranda_tree/textures/jacaranda_tree_leaves_nor_gl_1k.jpg",
+          "modeles/jacaranda_tree/textures/jacaranda_tree_leaves_diff_1k.jpg",
+          "modeles/jacaranda_tree/textures/jacaranda_tree_leaves_arm_1k.jpg",
+          "modeles/jacaranda_tree/jacaranda_tree.bin"
+        ]
+      },
+      "variante": "jacaranda_tree_LOD0",
+      "triangles_originaux_variante": 3863832,
+      "feuillage": "Regroupement spatial des aiguilles ou folioles en bouquets de cartes croisées utilisant le rameau alpha original ; densité compensée au LOD1.",
+      "dimensions": [
+        24.41705,
+        19.46888,
+        19.15458
+      ],
+      "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+      "usage": "Instancier ; LOD0 proche, LOD1 moyen, atlas 8 vues loin.",
+      "lods": {
+        "LOD0": {
+          "fichier": "modeles/jacaranda.glb",
+          "octets": 4470960,
+          "triangles": 11741,
+          "textures": 1024,
+          "primitives": 3,
+          "dimensions": [
+            24.41705,
+            19.46888,
+            19.15458
+          ]
+        },
+        "LOD1": {
+          "fichier": "modeles/jacaranda_lod1.glb",
+          "octets": 1276208,
+          "triangles": 2752,
+          "textures": 512,
+          "primitives": 3,
+          "dimensions": [
+            24.41705,
+            19.46888,
+            19.15458
+          ]
+        }
+      }
+    },
+    "arbre_ile": {
+      "nom": "arbre_ile",
+      "type": "arbre",
+      "source": {
+        "source": "Poly Haven",
+        "id": "island_tree_02",
+        "page": "https://polyhaven.com/a/island_tree_02",
+        "licence": "CC0 1.0",
+        "auteurs": [
+          "Rob Tuytel",
+          "Rico Cilliers"
+        ],
+        "fichiers": [
+          "modeles/island_tree_02/island_tree_02_1k.gltf",
+          "modeles/island_tree_02/textures/island_tree_02_nor_gl_1k.jpg",
+          "modeles/island_tree_02/textures/island_tree_02_diff_1k.jpg",
+          "modeles/island_tree_02/textures/island_tree_02_arm_1k.jpg",
+          "modeles/island_tree_02/textures/island_tree_02_leaves_nor_gl_1k.jpg",
+          "modeles/island_tree_02/textures/island_tree_02_leaves_diff_1k.jpg",
+          "modeles/island_tree_02/textures/island_tree_02_leaves_arm_1k.jpg",
+          "modeles/island_tree_02/textures/island_tree_02_branches_nor_gl_1k.jpg",
+          "modeles/island_tree_02/textures/island_tree_02_branches_diff_1k.jpg",
+          "modeles/island_tree_02/textures/island_tree_02_branches_arm_1k.jpg",
+          "modeles/island_tree_02/island_tree_02.bin"
+        ]
+      },
+      "variante": "island_tree_02_LOD0",
+      "triangles_originaux_variante": 1072213,
+      "feuillage": "Simplification meshoptimizer avec préservation des attributs et élagage des petites composantes.",
+      "dimensions": [
+        4.20775,
+        3.40661,
+        4.0707
+      ],
+      "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+      "usage": "Instancier ; LOD0 proche, LOD1 moyen, atlas 8 vues loin.",
+      "lods": {
+        "LOD0": {
+          "fichier": "modeles/arbre_ile.glb",
+          "octets": 3765084,
+          "triangles": 11674,
+          "textures": 1024,
+          "primitives": 3,
+          "dimensions": [
+            4.20775,
+            3.40661,
+            4.0707
+          ]
+        },
+        "LOD1": {
+          "fichier": "modeles/arbre_ile_lod1.glb",
+          "octets": 1117924,
+          "triangles": 2914,
+          "textures": 512,
+          "primitives": 3,
+          "dimensions": [
+            4.20775,
+            3.40661,
+            4.0707
+          ]
+        }
+      }
+    },
+    "buisson_1": {
+      "nom": "buisson_1",
+      "type": "buisson",
+      "source": {
+        "source": "Poly Haven",
+        "id": "shrub_02",
+        "page": "https://polyhaven.com/a/shrub_02",
+        "licence": "CC0 1.0",
+        "auteurs": [
+          "Rico Cilliers"
+        ],
+        "fichiers": [
+          "modeles/shrub_02/shrub_02_1k.gltf",
+          "modeles/shrub_02/textures/shrub_02_arm_1k.jpg",
+          "modeles/shrub_02/textures/shrub_02_nor_gl_1k.jpg",
+          "modeles/shrub_02/shrub_02.bin",
+          "modeles/shrub_02/textures/shrub_02_diff_1k.jpg"
+        ]
+      },
+      "variante": "shrub_02_a",
+      "triangles_originaux_variante": 7590,
+      "feuillage": "Simplification meshoptimizer avec préservation des attributs et élagage des petites composantes.",
+      "dimensions": [
+        1.31201,
+        1.68898,
+        1.64101
+      ],
+      "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+      "usage": "Instancier ; masquer progressivement au-delà de la distance utile.",
+      "lods": {
+        "LOD0": {
+          "fichier": "modeles/buisson_1.glb",
+          "octets": 1571064,
+          "triangles": 2498,
+          "textures": 1024,
+          "primitives": 1,
+          "dimensions": [
+            1.31201,
+            1.68898,
+            1.64101
+          ]
+        },
+        "LOD1": {
+          "fichier": "modeles/buisson_1_lod1.glb",
+          "octets": 377212,
+          "triangles": 613,
+          "textures": 512,
+          "primitives": 1,
+          "dimensions": [
+            1.31201,
+            1.68898,
+            1.64101
+          ]
+        }
+      }
+    },
+    "buisson_2": {
+      "nom": "buisson_2",
+      "type": "buisson",
+      "source": {
+        "source": "Poly Haven",
+        "id": "shrub_03",
+        "page": "https://polyhaven.com/a/shrub_03",
+        "licence": "CC0 1.0",
+        "auteurs": [
+          "Rico Cilliers"
+        ],
+        "fichiers": [
+          "modeles/shrub_03/shrub_03_1k.gltf",
+          "modeles/shrub_03/shrub_03.bin",
+          "modeles/shrub_03/textures/shrub_03_arm_1k.jpg",
+          "modeles/shrub_03/textures/shrub_03_diff_1k.jpg",
+          "modeles/shrub_03/textures/shrub_03_nor_gl_1k.jpg"
+        ]
+      },
+      "variante": "shrub_03_a",
+      "triangles_originaux_variante": 2385,
+      "feuillage": "Simplification meshoptimizer avec préservation des attributs et élagage des petites composantes.",
+      "dimensions": [
+        0.20062,
+        0.40278,
+        0.1512
+      ],
+      "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+      "usage": "Instancier ; masquer progressivement au-delà de la distance utile.",
+      "lods": {
+        "LOD0": {
+          "fichier": "modeles/buisson_2.glb",
+          "octets": 1950208,
+          "triangles": 2385,
+          "textures": 1024,
+          "primitives": 1,
+          "dimensions": [
+            0.20062,
+            0.40278,
+            0.1512
+          ]
+        },
+        "LOD1": {
+          "fichier": "modeles/buisson_2_lod1.glb",
+          "octets": 400160,
+          "triangles": 625,
+          "textures": 512,
+          "primitives": 1,
+          "dimensions": [
+            0.20062,
+            0.40278,
+            0.1512
+          ]
+        }
+      }
+    },
+    "fougere": {
+      "nom": "fougere",
+      "type": "buisson",
+      "source": {
+        "source": "Poly Haven",
+        "id": "fern_02",
+        "page": "https://polyhaven.com/a/fern_02",
+        "licence": "CC0 1.0",
+        "auteurs": [
+          "Rob Tuytel",
+          "Rico Cilliers"
+        ],
+        "fichiers": [
+          "modeles/fern_02/fern_02_1k.gltf",
+          "modeles/fern_02/textures/fern_02_arm_1k.jpg",
+          "modeles/fern_02/textures/fern_02_diff_1k.jpg",
+          "modeles/fern_02/textures/fern_02_nor_gl_1k.jpg",
+          "modeles/fern_02/fern_02.bin"
+        ]
+      },
+      "variante": "fern_02_b",
+      "triangles_originaux_variante": 2384,
+      "feuillage": "Simplification meshoptimizer avec préservation des attributs et élagage des petites composantes.",
+      "dimensions": [
+        0.98975,
+        0.42769,
+        0.89369
+      ],
+      "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+      "usage": "Instancier ; masquer progressivement au-delà de la distance utile.",
+      "lods": {
+        "LOD0": {
+          "fichier": "modeles/fougere.glb",
+          "octets": 1397116,
+          "triangles": 2384,
+          "textures": 1024,
+          "primitives": 1,
+          "dimensions": [
+            0.98975,
+            0.42769,
+            0.89369
+          ]
+        },
+        "LOD1": {
+          "fichier": "modeles/fougere_lod1.glb",
+          "octets": 308620,
+          "triangles": 625,
+          "textures": 512,
+          "primitives": 1,
+          "dimensions": [
+            0.98975,
+            0.42769,
+            0.89369
+          ]
+        }
+      }
+    },
+    "herbe_haute": {
+      "nom": "herbe_haute",
+      "type": "herbe",
+      "source": {
+        "source": "Poly Haven",
+        "id": "grass_medium_01",
+        "page": "https://polyhaven.com/a/grass_medium_01",
+        "licence": "CC0 1.0",
+        "auteurs": [
+          "Rob Tuytel",
+          "Rico Cilliers"
+        ],
+        "fichiers": [
+          "modeles/grass_medium_01/grass_medium_01_1k.gltf",
+          "modeles/grass_medium_01/textures/grass_medium_01_nor_gl_1k.jpg",
+          "modeles/grass_medium_01/textures/grass_medium_01_diff_1k.jpg",
+          "modeles/grass_medium_01/textures/grass_medium_01_arm_1k.jpg",
+          "modeles/grass_medium_01/grass_medium_01.bin"
+        ]
+      },
+      "variante": "grass_medium_01_tall_a_LOD0",
+      "triangles_originaux_variante": 290,
+      "feuillage": "Simplification meshoptimizer avec préservation des attributs et élagage des petites composantes.",
+      "dimensions": [
+        0.16096,
+        0.32255,
+        0.15853
+      ],
+      "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+      "usage": "Instancier ; masquer progressivement au-delà de la distance utile.",
+      "lods": {
+        "LOD0": {
+          "fichier": "modeles/herbe_haute.glb",
+          "octets": 2001884,
+          "triangles": 290,
+          "textures": 1024,
+          "primitives": 1,
+          "dimensions": [
+            0.16096,
+            0.32255,
+            0.15853
+          ]
+        },
+        "LOD1": {
+          "fichier": "modeles/herbe_haute_lod1.glb",
+          "octets": 611900,
+          "triangles": 75,
+          "textures": 512,
+          "primitives": 1,
+          "dimensions": [
+            0.16096,
+            0.32255,
+            0.15853
+          ]
+        }
+      }
+    },
+    "herbe_fine": {
+      "nom": "herbe_fine",
+      "type": "herbe",
+      "source": {
+        "source": "Poly Haven",
+        "id": "grass_medium_02",
+        "page": "https://polyhaven.com/a/grass_medium_02",
+        "licence": "CC0 1.0",
+        "auteurs": [
+          "Rico Cilliers"
+        ],
+        "fichiers": [
+          "modeles/grass_medium_02/grass_medium_02_1k.gltf",
+          "modeles/grass_medium_02/textures/grass_medium_02_nor_gl_1k.jpg",
+          "modeles/grass_medium_02/textures/grass_medium_02_diff_1k.jpg",
+          "modeles/grass_medium_02/textures/grass_medium_02_arm_1k.jpg",
+          "modeles/grass_medium_02/grass_medium_02.bin"
+        ]
+      },
+      "variante": "grass_medium_02_e",
+      "triangles_originaux_variante": 1664,
+      "feuillage": "Simplification meshoptimizer avec préservation des attributs et élagage des petites composantes.",
+      "dimensions": [
+        0.35557,
+        0.40324,
+        0.43325
+      ],
+      "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+      "usage": "Instancier ; masquer progressivement au-delà de la distance utile.",
+      "lods": {
+        "LOD0": {
+          "fichier": "modeles/herbe_fine.glb",
+          "octets": 636040,
+          "triangles": 300,
+          "textures": 1024,
+          "primitives": 1,
+          "dimensions": [
+            0.35557,
+            0.40324,
+            0.43325
+          ]
+        },
+        "LOD1": {
+          "fichier": "modeles/herbe_fine_lod1.glb",
+          "octets": 195052,
+          "triangles": 75,
+          "textures": 512,
+          "primitives": 1,
+          "dimensions": [
+            0.35557,
+            0.40324,
+            0.43325
+          ]
+        }
+      }
+    },
+    "rocher_1": {
+      "nom": "rocher_1",
+      "type": "rocher",
+      "source": {
+        "source": "Poly Haven",
+        "id": "rock_07",
+        "page": "https://polyhaven.com/a/rock_07",
+        "licence": "CC0 1.0",
+        "auteurs": [
+          "Jenelle van Heerden"
+        ],
+        "fichiers": [
+          "modeles/rock_07/rock_07_1k.gltf",
+          "modeles/rock_07/rock_07.bin",
+          "modeles/rock_07/textures/rock_07_arm_1k.jpg",
+          "modeles/rock_07/textures/rock_07_diff_1k.jpg",
+          "modeles/rock_07/textures/rock_07_nor_gl_1k.jpg"
+        ]
+      },
+      "variante": "rock_07",
+      "triangles_originaux_variante": 14844,
+      "feuillage": "Simplification meshoptimizer avec préservation des attributs et élagage des petites composantes.",
+      "dimensions": [
+        0.16888,
+        0.14372,
+        0.32028
+      ],
+      "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+      "usage": "Instancier ; masquer progressivement au-delà de la distance utile.",
+      "lods": {
+        "LOD0": {
+          "fichier": "modeles/rocher_1.glb",
+          "octets": 821440,
+          "triangles": 3000,
+          "textures": 1024,
+          "primitives": 1,
+          "dimensions": [
+            0.16888,
+            0.14372,
+            0.32028
+          ]
+        },
+        "LOD1": {
+          "fichier": "modeles/rocher_1_lod1.glb",
+          "octets": 249692,
+          "triangles": 748,
+          "textures": 512,
+          "primitives": 1,
+          "dimensions": [
+            0.16888,
+            0.14372,
+            0.32028
+          ]
+        }
+      }
+    },
+    "rocher_2": {
+      "nom": "rocher_2",
+      "type": "rocher",
+      "source": {
+        "source": "Poly Haven",
+        "id": "rock_09",
+        "page": "https://polyhaven.com/a/rock_09",
+        "licence": "CC0 1.0",
+        "auteurs": [
+          "Jenelle van Heerden"
+        ],
+        "fichiers": [
+          "modeles/rock_09/rock_09_1k.gltf",
+          "modeles/rock_09/textures/rock_09_arm_1k.jpg",
+          "modeles/rock_09/textures/rock_09_nor_gl_1k.jpg",
+          "modeles/rock_09/textures/rock_09_diff_1k.jpg",
+          "modeles/rock_09/rock_09.bin"
+        ]
+      },
+      "variante": "rock_09_LOD0",
+      "triangles_originaux_variante": 12416,
+      "feuillage": "Simplification meshoptimizer avec préservation des attributs et élagage des petites composantes.",
+      "dimensions": [
+        0.07401,
+        0.03287,
+        0.14462
+      ],
+      "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+      "usage": "Instancier ; masquer progressivement au-delà de la distance utile.",
+      "lods": {
+        "LOD0": {
+          "fichier": "modeles/rocher_2.glb",
+          "octets": 786008,
+          "triangles": 3000,
+          "textures": 1024,
+          "primitives": 1,
+          "dimensions": [
+            0.07401,
+            0.03287,
+            0.14462
+          ]
+        },
+        "LOD1": {
+          "fichier": "modeles/rocher_2_lod1.glb",
+          "octets": 248152,
+          "triangles": 748,
+          "textures": 512,
+          "primitives": 1,
+          "dimensions": [
+            0.07401,
+            0.03287,
+            0.14462
+          ]
+        }
+      }
+    },
+    "rocher_bloc": {
+      "nom": "rocher_bloc",
+      "type": "rocher",
+      "source": {
+        "source": "Poly Haven",
+        "id": "boulder_01",
+        "page": "https://polyhaven.com/a/boulder_01",
+        "licence": "CC0 1.0",
+        "auteurs": [
+          "Rico Cilliers"
+        ],
+        "fichiers": [
+          "modeles/boulder_01/boulder_01_1k.gltf",
+          "modeles/boulder_01/textures/boulder_01_arm_1k.jpg",
+          "modeles/boulder_01/textures/boulder_01_diff_1k.jpg",
+          "modeles/boulder_01/boulder_01.bin",
+          "modeles/boulder_01/textures/boulder_01_nor_gl_1k.jpg"
+        ]
+      },
+      "variante": "boulder_01",
+      "triangles_originaux_variante": 66122,
+      "feuillage": "Simplification meshoptimizer avec préservation des attributs et élagage des petites composantes.",
+      "dimensions": [
+        1.27214,
+        1.00383,
+        1.83033
+      ],
+      "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+      "usage": "Instancier ; masquer progressivement au-delà de la distance utile.",
+      "lods": {
+        "LOD0": {
+          "fichier": "modeles/rocher_bloc.glb",
+          "octets": 1316028,
+          "triangles": 3000,
+          "textures": 1024,
+          "primitives": 1,
+          "dimensions": [
+            1.27214,
+            1.00383,
+            1.83033
+          ]
+        },
+        "LOD1": {
+          "fichier": "modeles/rocher_bloc_lod1.glb",
+          "octets": 383972,
+          "triangles": 748,
+          "textures": 512,
+          "primitives": 1,
+          "dimensions": [
+            1.27214,
+            1.00383,
+            1.83033
+          ]
+        }
+      }
+    },
+    "rocher_mousse": {
+      "nom": "rocher_mousse",
+      "type": "rocher",
+      "source": {
+        "source": "Poly Haven",
+        "id": "rock_moss_set_01",
+        "page": "https://polyhaven.com/a/rock_moss_set_01",
+        "licence": "CC0 1.0",
+        "auteurs": [
+          "Kless Gyzen"
+        ],
+        "fichiers": [
+          "modeles/rock_moss_set_01/rock_moss_set_01_1k.gltf",
+          "modeles/rock_moss_set_01/textures/rock_moss_set_01_nor_gl_1k.jpg",
+          "modeles/rock_moss_set_01/rock_moss_set_01.bin",
+          "modeles/rock_moss_set_01/textures/rock_moss_set_01_rough_1k.jpg",
+          "modeles/rock_moss_set_01/textures/rock_moss_set_01_diff_1k.jpg"
+        ]
+      },
+      "variante": "rock_moss_set_01_rock01",
+      "triangles_originaux_variante": 11000,
+      "feuillage": "Simplification meshoptimizer avec préservation des attributs et élagage des petites composantes.",
+      "dimensions": [
+        2.23763,
+        1.4727,
+        3.3688
+      ],
+      "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+      "usage": "Instancier ; masquer progressivement au-delà de la distance utile.",
+      "lods": {
+        "LOD0": {
+          "fichier": "modeles/rocher_mousse.glb",
+          "octets": 638920,
+          "triangles": 3000,
+          "textures": 1024,
+          "primitives": 1,
+          "dimensions": [
+            2.23763,
+            1.4727,
+            3.3688
+          ]
+        },
+        "LOD1": {
+          "fichier": "modeles/rocher_mousse_lod1.glb",
+          "octets": 192840,
+          "triangles": 748,
+          "textures": 512,
+          "primitives": 1,
+          "dimensions": [
+            2.23763,
+            1.4727,
+            3.3688
+          ]
+        }
+      }
+    }
+  },
+  "sons": {}
+}

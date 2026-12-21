@@ -1,0 +1,839 @@
+{
+  "sapin_grand": {
+    "nom": "sapin_grand",
+    "type": "arbre",
+    "source": {
+      "source": "Poly Haven",
+      "id": "fir_tree_01",
+      "page": "https://polyhaven.com/a/fir_tree_01",
+      "auteurs": [
+        "Rob Tuytel",
+        "Rico Cilliers"
+      ],
+      "licence": "CC0 1.0",
+      "verification": {
+        "api": "https://api.polyhaven.com/info/fir_tree_01",
+        "politique": "https://polyhaven.com/license",
+        "champ_licence_api": null,
+        "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+      },
+      "fichiers": [
+        "modeles/fir_tree_01/fir_tree_01_1k.gltf",
+        "modeles/fir_tree_01/textures/fir_tree_01_bark_nor_gl_1k.jpg",
+        "modeles/fir_tree_01/textures/fir_tree_01_bark_diff_1k.jpg",
+        "modeles/fir_tree_01/textures/fir_tree_01_bark_arm_1k.jpg",
+        "modeles/fir_tree_01/textures/fir_tree_01_trunk_a_nor_gl_1k.jpg",
+        "modeles/fir_tree_01/textures/fir_tree_01_trunk_a_diff_1k.jpg",
+        "modeles/fir_tree_01/textures/fir_tree_01_trunk_a_arm_1k.jpg",
+        "modeles/fir_tree_01/textures/fir_tree_01_twig_nor_gl_1k.jpg",
+        "modeles/fir_tree_01/textures/fir_tree_01_twig_diff_1k.jpg",
+        "modeles/fir_tree_01/textures/fir_tree_01_twig_arm_1k.jpg",
+        "modeles/fir_tree_01/textures/fir_tree_01_trunk_b_nor_gl_1k.jpg",
+        "modeles/fir_tree_01/textures/fir_tree_01_trunk_b_diff_1k.jpg",
+        "modeles/fir_tree_01/textures/fir_tree_01_trunk_b_arm_1k.jpg",
+        "modeles/fir_tree_01/fir_tree_01.bin",
+        "preparation/alpha/fir_tree_01_twig_alpha_1k.png"
+      ]
+    },
+    "variante": "fir_tree_01_a_LOD0",
+    "triangles_originaux_variante": 4176819,
+    "dimensions": [
+      6.53378,
+      18.92511,
+      6.42682
+    ],
+    "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+    "budgets_triangles": {
+      "LOD0": 24000,
+      "LOD1": 3000
+    },
+    "feuillage": "Grappes spatiales mesurées sur le vrai modèle, rameaux de son atlas alpha en cartes croisées ; densité compensée au LOD1.",
+    "usage": "LOD0 proche, LOD1 moyen, imposteur 8 vues loin.",
+    "lods": {
+      "LOD0": {
+        "fichier": "modeles/sapin_grand.glb",
+        "octets": 5267660,
+        "triangles": 23914,
+        "textures": 1024,
+        "primitives": 4,
+        "dimensions": [
+          6.53378,
+          18.92511,
+          6.42682
+        ]
+      },
+      "LOD1": {
+        "fichier": "modeles/sapin_grand_lod1.glb",
+        "octets": 1174120,
+        "triangles": 2924,
+        "textures": 512,
+        "primitives": 4,
+        "dimensions": [
+          6.53378,
+          18.92511,
+          6.42682
+        ]
+      }
+    },
+    "fichiers": [
+      {
+        "fichier": "modeles/sapin_grand.glb",
+        "octets": 5267660
+      },
+      {
+        "fichier": "modeles/sapin_grand_lod1.glb",
+        "octets": 1174120
+      }
+    ]
+  },
+  "pin_grand": {
+    "nom": "pin_grand",
+    "type": "arbre",
+    "source": {
+      "source": "Poly Haven",
+      "id": "pine_tree_01",
+      "page": "https://polyhaven.com/a/pine_tree_01",
+      "auteurs": [
+        "Rob Tuytel",
+        "Rico Cilliers"
+      ],
+      "licence": "CC0 1.0",
+      "verification": {
+        "api": "https://api.polyhaven.com/info/pine_tree_01",
+        "politique": "https://polyhaven.com/license",
+        "champ_licence_api": null,
+        "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+      },
+      "fichiers": [
+        "modeles/pine_tree_01/pine_tree_01_1k.gltf",
+        "modeles/pine_tree_01/textures/pine_tree_01_bark_nor_gl_1k.jpg",
+        "modeles/pine_tree_01/textures/pine_tree_01_bark_diff_1k.jpg",
+        "modeles/pine_tree_01/textures/pine_tree_01_bark_arm_1k.jpg",
+        "modeles/pine_tree_01/textures/pine_tree_01_trunk_a_nor_gl_1k.jpg",
+        "modeles/pine_tree_01/textures/pine_tree_01_trunk_a_diff_1k.jpg",
+        "modeles/pine_tree_01/textures/pine_tree_01_trunk_a_arm_1k.jpg",
+        "modeles/pine_tree_01/textures/pine_tree_01_twig_nor_gl_1k.jpg",
+        "modeles/pine_tree_01/textures/pine_tree_01_twig_diff_1k.jpg",
+        "modeles/pine_tree_01/textures/pine_tree_01_twig_arm_1k.jpg",
+        "modeles/pine_tree_01/textures/pine_tree_01_trunk_b_nor_gl_1k.jpg",
+        "modeles/pine_tree_01/textures/pine_tree_01_trunk_b_diff_1k.jpg",
+        "modeles/pine_tree_01/textures/pine_tree_01_trunk_b_arm_1k.jpg",
+        "modeles/pine_tree_01/pine_tree_01.bin",
+        "preparation/alpha/pine_tree_01_twig_alpha_1k.png"
+      ]
+    },
+    "variante": "pine_tree_01_a_LOD0",
+    "triangles_originaux_variante": 6951524,
+    "dimensions": [
+      7.60101,
+      20.37479,
+      8.31445
+    ],
+    "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+    "budgets_triangles": {
+      "LOD0": 24000,
+      "LOD1": 3000
+    },
+    "feuillage": "Grappes spatiales mesurées sur le vrai modèle, rameaux de son atlas alpha en cartes croisées ; densité compensée au LOD1.",
+    "usage": "LOD0 proche, LOD1 moyen, imposteur 8 vues loin.",
+    "lods": {
+      "LOD0": {
+        "fichier": "modeles/pin_grand.glb",
+        "octets": 5525664,
+        "triangles": 23563,
+        "textures": 1024,
+        "primitives": 4,
+        "dimensions": [
+          7.60101,
+          20.37479,
+          8.31445
+        ]
+      },
+      "LOD1": {
+        "fichier": "modeles/pin_grand_lod1.glb",
+        "octets": 1411608,
+        "triangles": 2988,
+        "textures": 512,
+        "primitives": 4,
+        "dimensions": [
+          7.60101,
+          20.37479,
+          8.31445
+        ]
+      }
+    },
+    "fichiers": [
+      {
+        "fichier": "modeles/pin_grand.glb",
+        "octets": 5525664
+      },
+      {
+        "fichier": "modeles/pin_grand_lod1.glb",
+        "octets": 1411608
+      }
+    ]
+  },
+  "feuillu": {
+    "nom": "feuillu",
+    "type": "arbre",
+    "source": {
+      "source": "Poly Haven",
+      "id": "tree_small_02",
+      "page": "https://polyhaven.com/a/tree_small_02",
+      "auteurs": [
+        "Rico Cilliers"
+      ],
+      "licence": "CC0 1.0",
+      "verification": {
+        "api": "https://api.polyhaven.com/info/tree_small_02",
+        "politique": "https://polyhaven.com/license",
+        "champ_licence_api": null,
+        "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+      },
+      "fichiers": [
+        "modeles/tree_small_02/tree_small_02_1k.gltf",
+        "modeles/tree_small_02/textures/tree_small_02_branch_nor_gl_1k.jpg",
+        "modeles/tree_small_02/textures/tree_small_02_branch_diff_1k.jpg",
+        "modeles/tree_small_02/textures/tree_small_02_branch_arm_1k.jpg",
+        "modeles/tree_small_02/textures/tree_small_02_leaves_nor_gl_1k.jpg",
+        "modeles/tree_small_02/textures/tree_small_02_leaves_diff_1k.jpg",
+        "modeles/tree_small_02/textures/tree_small_02_leaves_arm_1k.jpg",
+        "modeles/tree_small_02/textures/tree_small_02_nor_gl_1k.jpg",
+        "modeles/tree_small_02/textures/tree_small_02_diff_1k.jpg",
+        "modeles/tree_small_02/textures/tree_small_02_arm_1k.jpg",
+        "modeles/tree_small_02/tree_small_02.bin",
+        "preparation/alpha/tree_small_02_leaves_alpha_1k.png"
+      ]
+    },
+    "variante": "tree_small_02_LOD0",
+    "triangles_originaux_variante": 2062487,
+    "dimensions": [
+      2.9167,
+      4.55674,
+      4.29248
+    ],
+    "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+    "budgets_triangles": {
+      "LOD0": 24000,
+      "LOD1": 3000
+    },
+    "feuillage": "Grappes spatiales mesurées sur le vrai modèle, rameaux de son atlas alpha en cartes croisées ; densité compensée au LOD1.",
+    "usage": "LOD0 proche, LOD1 moyen, imposteur 8 vues loin.",
+    "lods": {
+      "LOD0": {
+        "fichier": "modeles/feuillu.glb",
+        "octets": 4695620,
+        "triangles": 23215,
+        "textures": 1024,
+        "primitives": 3,
+        "dimensions": [
+          2.9167,
+          4.55674,
+          4.29248
+        ]
+      },
+      "LOD1": {
+        "fichier": "modeles/feuillu_lod1.glb",
+        "octets": 1207132,
+        "triangles": 2961,
+        "textures": 512,
+        "primitives": 3,
+        "dimensions": [
+          2.9167,
+          4.55674,
+          4.29248
+        ]
+      }
+    },
+    "fichiers": [
+      {
+        "fichier": "modeles/feuillu.glb",
+        "octets": 4695620
+      },
+      {
+        "fichier": "modeles/feuillu_lod1.glb",
+        "octets": 1207132
+      }
+    ]
+  },
+  "rocher_namaqualand": {
+    "nom": "rocher_namaqualand",
+    "type": "rocher",
+    "source": {
+      "source": "Poly Haven",
+      "id": "namaqualand_boulder_02",
+      "page": "https://polyhaven.com/a/namaqualand_boulder_02",
+      "auteurs": [
+        "Greg Zaal",
+        "Rico Cilliers"
+      ],
+      "licence": "CC0 1.0",
+      "verification": {
+        "api": "https://api.polyhaven.com/info/namaqualand_boulder_02",
+        "politique": "https://polyhaven.com/license",
+        "champ_licence_api": null,
+        "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+      },
+      "fichiers": []
+    },
+    "variante": "boulder_02",
+    "triangles_originaux_variante": 97964,
+    "dimensions": [
+      2.53214,
+      0.88264,
+      1.23426
+    ],
+    "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+    "budgets_triangles": {
+      "LOD0": 3000,
+      "LOD1": 750
+    },
+    "feuillage": "Maillage photographique simplifié avec attributs ; alpha MASK double face.",
+    "usage": "Instancier au bord de la piste ; masquer progressivement au loin.",
+    "lods": {
+      "LOD0": {
+        "fichier": "modeles/rocher_namaqualand.glb",
+        "octets": 1292344,
+        "triangles": 3000,
+        "textures": 1024,
+        "primitives": 1,
+        "dimensions": [
+          2.53214,
+          0.88264,
+          1.23426
+        ]
+      },
+      "LOD1": {
+        "fichier": "modeles/rocher_namaqualand_lod1.glb",
+        "octets": 371288,
+        "triangles": 746,
+        "textures": 512,
+        "primitives": 1,
+        "dimensions": [
+          2.53214,
+          0.88264,
+          1.23426
+        ]
+      }
+    },
+    "fichiers": [
+      {
+        "fichier": "modeles/rocher_namaqualand.glb",
+        "octets": 1292344
+      },
+      {
+        "fichier": "modeles/rocher_namaqualand_lod1.glb",
+        "octets": 371288
+      }
+    ]
+  },
+  "pierre_1": {
+    "nom": "pierre_1",
+    "type": "rocher",
+    "source": {
+      "source": "Poly Haven",
+      "id": "stone_01",
+      "page": "https://polyhaven.com/a/stone_01",
+      "auteurs": [
+        "Dario Barresi",
+        "Rico Cilliers"
+      ],
+      "licence": "CC0 1.0",
+      "verification": {
+        "api": "https://api.polyhaven.com/info/stone_01",
+        "politique": "https://polyhaven.com/license",
+        "champ_licence_api": null,
+        "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+      },
+      "fichiers": []
+    },
+    "variante": "stone_01",
+    "triangles_originaux_variante": 53520,
+    "dimensions": [
+      0.14686,
+      0.0718,
+      0.08906
+    ],
+    "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+    "budgets_triangles": {
+      "LOD0": 3000,
+      "LOD1": 750
+    },
+    "feuillage": "Maillage photographique simplifié avec attributs ; alpha MASK double face.",
+    "usage": "Instancier au bord de la piste ; masquer progressivement au loin.",
+    "lods": {
+      "LOD0": {
+        "fichier": "modeles/pierre_1.glb",
+        "octets": 1138528,
+        "triangles": 3000,
+        "textures": 1024,
+        "primitives": 1,
+        "dimensions": [
+          0.14686,
+          0.0718,
+          0.08906
+        ]
+      },
+      "LOD1": {
+        "fichier": "modeles/pierre_1_lod1.glb",
+        "octets": 343072,
+        "triangles": 748,
+        "textures": 512,
+        "primitives": 1,
+        "dimensions": [
+          0.14686,
+          0.0718,
+          0.08906
+        ]
+      }
+    },
+    "fichiers": [
+      {
+        "fichier": "modeles/pierre_1.glb",
+        "octets": 1138528
+      },
+      {
+        "fichier": "modeles/pierre_1_lod1.glb",
+        "octets": 343072
+      }
+    ]
+  },
+  "rocher_mousse_2": {
+    "nom": "rocher_mousse_2",
+    "type": "rocher",
+    "source": {
+      "source": "Poly Haven",
+      "id": "rock_moss_set_01",
+      "page": "https://polyhaven.com/a/rock_moss_set_01",
+      "auteurs": [
+        "Kless Gyzen"
+      ],
+      "licence": "CC0 1.0",
+      "verification": {
+        "api": "https://api.polyhaven.com/info/rock_moss_set_01",
+        "politique": "https://polyhaven.com/license",
+        "champ_licence_api": null,
+        "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+      },
+      "fichiers": []
+    },
+    "variante": "rock_moss_set_01_rock02",
+    "triangles_originaux_variante": 10996,
+    "dimensions": [
+      2.65538,
+      1.26199,
+      3.26372
+    ],
+    "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+    "budgets_triangles": {
+      "LOD0": 3000,
+      "LOD1": 750
+    },
+    "feuillage": "Maillage photographique simplifié avec attributs ; alpha MASK double face.",
+    "usage": "Instancier au bord de la piste ; masquer progressivement au loin.",
+    "lods": {
+      "LOD0": {
+        "fichier": "modeles/rocher_mousse_2.glb",
+        "octets": 638720,
+        "triangles": 2988,
+        "textures": 1024,
+        "primitives": 1,
+        "dimensions": [
+          2.65538,
+          1.26199,
+          3.26372
+        ]
+      },
+      "LOD1": {
+        "fichier": "modeles/rocher_mousse_2_lod1.glb",
+        "octets": 192208,
+        "triangles": 750,
+        "textures": 512,
+        "primitives": 1,
+        "dimensions": [
+          2.65538,
+          1.26199,
+          3.26372
+        ]
+      }
+    },
+    "fichiers": [
+      {
+        "fichier": "modeles/rocher_mousse_2.glb",
+        "octets": 638720
+      },
+      {
+        "fichier": "modeles/rocher_mousse_2_lod1.glb",
+        "octets": 192208
+      }
+    ]
+  },
+  "herbe_haute_hd": {
+    "nom": "herbe_haute_hd",
+    "type": "herbe",
+    "source": {
+      "source": "Poly Haven",
+      "id": "grass_medium_01",
+      "page": "https://polyhaven.com/a/grass_medium_01",
+      "auteurs": [
+        "Rob Tuytel",
+        "Rico Cilliers"
+      ],
+      "licence": "CC0 1.0",
+      "verification": {
+        "api": "https://api.polyhaven.com/info/grass_medium_01",
+        "politique": "https://polyhaven.com/license",
+        "champ_licence_api": null,
+        "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+      },
+      "fichiers": []
+    },
+    "variante": "grass_medium_01_small_a_LOD0",
+    "triangles_originaux_variante": 833,
+    "dimensions": [
+      0.18484,
+      0.14043,
+      0.16231
+    ],
+    "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+    "budgets_triangles": {
+      "LOD0": 1500,
+      "LOD1": 375
+    },
+    "feuillage": "Maillage photographique simplifié avec attributs ; alpha MASK double face.",
+    "usage": "Instancier au bord de la piste ; masquer progressivement au loin.",
+    "lods": {
+      "LOD0": {
+        "fichier": "modeles/herbe_haute_hd.glb",
+        "octets": 2023004,
+        "triangles": 833,
+        "textures": 1024,
+        "primitives": 1,
+        "dimensions": [
+          0.18484,
+          0.14043,
+          0.16231
+        ]
+      },
+      "LOD1": {
+        "fichier": "modeles/herbe_haute_hd_lod1.glb",
+        "octets": 623884,
+        "triangles": 375,
+        "textures": 512,
+        "primitives": 1,
+        "dimensions": [
+          0.18484,
+          0.14043,
+          0.16231
+        ]
+      }
+    },
+    "fichiers": [
+      {
+        "fichier": "modeles/herbe_haute_hd.glb",
+        "octets": 2023004
+      },
+      {
+        "fichier": "modeles/herbe_haute_hd_lod1.glb",
+        "octets": 623884
+      }
+    ]
+  },
+  "ortie": {
+    "nom": "ortie",
+    "type": "buisson",
+    "source": {
+      "source": "Poly Haven",
+      "id": "nettle_plant",
+      "page": "https://polyhaven.com/a/nettle_plant",
+      "auteurs": [
+        "Rob Tuytel",
+        "Rico Cilliers"
+      ],
+      "licence": "CC0 1.0",
+      "verification": {
+        "api": "https://api.polyhaven.com/info/nettle_plant",
+        "politique": "https://polyhaven.com/license",
+        "champ_licence_api": null,
+        "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+      },
+      "fichiers": [
+        "modeles/nettle_plant/nettle_plant_1k.gltf",
+        "modeles/nettle_plant/textures/nettle_plant_arm_1k.jpg",
+        "modeles/nettle_plant/textures/nettle_plant_nor_gl_1k.jpg",
+        "modeles/nettle_plant/textures/nettle_plant_diff_1k.jpg",
+        "modeles/nettle_plant/nettle_plant.bin",
+        "preparation/alpha/nettle_plant_alpha_1k.png"
+      ]
+    },
+    "variante": "nettle_plant_medium_a_LOD0",
+    "triangles_originaux_variante": 5896,
+    "dimensions": [
+      0.07729,
+      0.13149,
+      0.08906
+    ],
+    "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+    "budgets_triangles": {
+      "LOD0": 4000,
+      "LOD1": 1000
+    },
+    "feuillage": "Maillage photographique simplifié avec attributs ; alpha MASK double face.",
+    "usage": "Instancier au bord de la piste ; masquer progressivement au loin.",
+    "lods": {
+      "LOD0": {
+        "fichier": "modeles/ortie.glb",
+        "octets": 1712428,
+        "triangles": 3999,
+        "textures": 1024,
+        "primitives": 1,
+        "dimensions": [
+          0.07729,
+          0.13149,
+          0.08906
+        ]
+      },
+      "LOD1": {
+        "fichier": "modeles/ortie_lod1.glb",
+        "octets": 519984,
+        "triangles": 1000,
+        "textures": 512,
+        "primitives": 1,
+        "dimensions": [
+          0.07729,
+          0.13149,
+          0.08906
+        ]
+      }
+    },
+    "fichiers": [
+      {
+        "fichier": "modeles/ortie.glb",
+        "octets": 1712428
+      },
+      {
+        "fichier": "modeles/ortie_lod1.glb",
+        "octets": 519984
+      }
+    ]
+  },
+  "pissenlit": {
+    "nom": "pissenlit",
+    "type": "herbe",
+    "source": {
+      "source": "Poly Haven",
+      "id": "dandelion_01",
+      "page": "https://polyhaven.com/a/dandelion_01",
+      "auteurs": [
+        "Rob Tuytel",
+        "Rico Cilliers"
+      ],
+      "licence": "CC0 1.0",
+      "verification": {
+        "api": "https://api.polyhaven.com/info/dandelion_01",
+        "politique": "https://polyhaven.com/license",
+        "champ_licence_api": null,
+        "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+      },
+      "fichiers": [
+        "modeles/dandelion_01/dandelion_01_1k.gltf",
+        "modeles/dandelion_01/dandelion_01.bin",
+        "modeles/dandelion_01/textures/dandelion_01_nor_gl_1k.jpg",
+        "modeles/dandelion_01/textures/dandelion_01_diff_1k.jpg",
+        "modeles/dandelion_01/textures/dandelion_01_arm_1k.jpg",
+        "preparation/alpha/dandelion_01_alpha_1k.png"
+      ]
+    },
+    "variante": "dandelion_01_a_LOD0",
+    "triangles_originaux_variante": 23542,
+    "dimensions": [
+      0.22035,
+      0.16423,
+      0.25766
+    ],
+    "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+    "budgets_triangles": {
+      "LOD0": 1500,
+      "LOD1": 375
+    },
+    "feuillage": "Maillage photographique simplifié avec attributs ; alpha MASK double face.",
+    "usage": "Instancier au bord de la piste ; masquer progressivement au loin.",
+    "lods": {
+      "LOD0": {
+        "fichier": "modeles/pissenlit.glb",
+        "octets": 1791136,
+        "triangles": 1500,
+        "textures": 1024,
+        "primitives": 1,
+        "dimensions": [
+          0.22035,
+          0.16423,
+          0.25766
+        ]
+      },
+      "LOD1": {
+        "fichier": "modeles/pissenlit_lod1.glb",
+        "octets": 541064,
+        "triangles": 366,
+        "textures": 512,
+        "primitives": 1,
+        "dimensions": [
+          0.22035,
+          0.16423,
+          0.25766
+        ]
+      }
+    },
+    "fichiers": [
+      {
+        "fichier": "modeles/pissenlit.glb",
+        "octets": 1791136
+      },
+      {
+        "fichier": "modeles/pissenlit_lod1.glb",
+        "octets": 541064
+      }
+    ]
+  },
+  "buisson_1_hd": {
+    "nom": "buisson_1_hd",
+    "type": "buisson",
+    "source": {
+      "source": "Poly Haven",
+      "id": "shrub_02",
+      "page": "https://polyhaven.com/a/shrub_02",
+      "auteurs": [
+        "Rico Cilliers"
+      ],
+      "licence": "CC0 1.0",
+      "verification": {
+        "api": "https://api.polyhaven.com/info/shrub_02",
+        "politique": "https://polyhaven.com/license",
+        "champ_licence_api": null,
+        "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+      },
+      "fichiers": []
+    },
+    "variante": "shrub_02_a",
+    "triangles_originaux_variante": 7590,
+    "dimensions": [
+      1.31201,
+      1.68898,
+      1.64101
+    ],
+    "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+    "budgets_triangles": {
+      "LOD0": 4000,
+      "LOD1": 1000
+    },
+    "feuillage": "Maillage photographique simplifié avec attributs ; alpha MASK double face.",
+    "usage": "Instancier au bord de la piste ; masquer progressivement au loin.",
+    "lods": {
+      "LOD0": {
+        "fichier": "modeles/buisson_1_hd.glb",
+        "octets": 1612504,
+        "triangles": 3997,
+        "textures": 1024,
+        "primitives": 1,
+        "dimensions": [
+          1.31201,
+          1.68898,
+          1.64101
+        ]
+      },
+      "LOD1": {
+        "fichier": "modeles/buisson_1_hd_lod1.glb",
+        "octets": 388048,
+        "triangles": 1000,
+        "textures": 512,
+        "primitives": 1,
+        "dimensions": [
+          1.31201,
+          1.68898,
+          1.64101
+        ]
+      }
+    },
+    "fichiers": [
+      {
+        "fichier": "modeles/buisson_1_hd.glb",
+        "octets": 1612504
+      },
+      {
+        "fichier": "modeles/buisson_1_hd_lod1.glb",
+        "octets": 388048
+      }
+    ]
+  },
+  "fougere_hd": {
+    "nom": "fougere_hd",
+    "type": "buisson",
+    "source": {
+      "source": "Poly Haven",
+      "id": "fern_02",
+      "page": "https://polyhaven.com/a/fern_02",
+      "auteurs": [
+        "Rob Tuytel",
+        "Rico Cilliers"
+      ],
+      "licence": "CC0 1.0",
+      "verification": {
+        "api": "https://api.polyhaven.com/info/fern_02",
+        "politique": "https://polyhaven.com/license",
+        "champ_licence_api": null,
+        "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+      },
+      "fichiers": []
+    },
+    "variante": "fern_02_b",
+    "triangles_originaux_variante": 2384,
+    "dimensions": [
+      0.98975,
+      0.42769,
+      0.89369
+    ],
+    "pivot": "pied y=0, centre x/z ; échelle glTF en mètres",
+    "budgets_triangles": {
+      "LOD0": 4000,
+      "LOD1": 1000
+    },
+    "feuillage": "Maillage photographique simplifié avec attributs ; alpha MASK double face.",
+    "usage": "Instancier au bord de la piste ; masquer progressivement au loin.",
+    "lods": {
+      "LOD0": {
+        "fichier": "modeles/fougere_hd.glb",
+        "octets": 1397116,
+        "triangles": 2384,
+        "textures": 1024,
+        "primitives": 1,
+        "dimensions": [
+          0.98975,
+          0.42769,
+          0.89369
+        ]
+      },
+      "LOD1": {
+        "fichier": "modeles/fougere_hd_lod1.glb",
+        "octets": 318804,
+        "triangles": 1000,
+        "textures": 512,
+        "primitives": 1,
+        "dimensions": [
+          0.98975,
+          0.42769,
+          0.89369
+        ]
+      }
+    },
+    "fichiers": [
+      {
+        "fichier": "modeles/fougere_hd.glb",
+        "octets": 1397116
+      },
+      {
+        "fichier": "modeles/fougere_hd_lod1.glb",
+        "octets": 318804
+      }
+    ]
+  }
+}

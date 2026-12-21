@@ -1,0 +1,341 @@
+{
+  "modele:fir_tree_01": {
+    "source": "Poly Haven",
+    "id": "fir_tree_01",
+    "page": "https://polyhaven.com/a/fir_tree_01",
+    "auteurs": [
+      "Rob Tuytel",
+      "Rico Cilliers"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+      "api": "https://api.polyhaven.com/info/fir_tree_01",
+      "politique": "https://polyhaven.com/license",
+      "champ_licence_api": null,
+      "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": [
+      "modeles/fir_tree_01/fir_tree_01_1k.gltf",
+      "modeles/fir_tree_01/textures/fir_tree_01_bark_nor_gl_1k.jpg",
+      "modeles/fir_tree_01/textures/fir_tree_01_bark_diff_1k.jpg",
+      "modeles/fir_tree_01/textures/fir_tree_01_bark_arm_1k.jpg",
+      "modeles/fir_tree_01/textures/fir_tree_01_trunk_a_nor_gl_1k.jpg",
+      "modeles/fir_tree_01/textures/fir_tree_01_trunk_a_diff_1k.jpg",
+      "modeles/fir_tree_01/textures/fir_tree_01_trunk_a_arm_1k.jpg",
+      "modeles/fir_tree_01/textures/fir_tree_01_twig_nor_gl_1k.jpg",
+      "modeles/fir_tree_01/textures/fir_tree_01_twig_diff_1k.jpg",
+      "modeles/fir_tree_01/textures/fir_tree_01_twig_arm_1k.jpg",
+      "modeles/fir_tree_01/textures/fir_tree_01_trunk_b_nor_gl_1k.jpg",
+      "modeles/fir_tree_01/textures/fir_tree_01_trunk_b_diff_1k.jpg",
+      "modeles/fir_tree_01/textures/fir_tree_01_trunk_b_arm_1k.jpg",
+      "modeles/fir_tree_01/fir_tree_01.bin",
+      "preparation/alpha/fir_tree_01_twig_alpha_1k.png"
+    ]
+  },
+  "modele:pine_tree_01": {
+    "source": "Poly Haven",
+    "id": "pine_tree_01",
+    "page": "https://polyhaven.com/a/pine_tree_01",
+    "auteurs": [
+      "Rob Tuytel",
+      "Rico Cilliers"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+      "api": "https://api.polyhaven.com/info/pine_tree_01",
+      "politique": "https://polyhaven.com/license",
+      "champ_licence_api": null,
+      "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": [
+      "modeles/pine_tree_01/pine_tree_01_1k.gltf",
+      "modeles/pine_tree_01/textures/pine_tree_01_bark_nor_gl_1k.jpg",
+      "modeles/pine_tree_01/textures/pine_tree_01_bark_diff_1k.jpg",
+      "modeles/pine_tree_01/textures/pine_tree_01_bark_arm_1k.jpg",
+      "modeles/pine_tree_01/textures/pine_tree_01_trunk_a_nor_gl_1k.jpg",
+      "modeles/pine_tree_01/textures/pine_tree_01_trunk_a_diff_1k.jpg",
+      "modeles/pine_tree_01/textures/pine_tree_01_trunk_a_arm_1k.jpg",
+      "modeles/pine_tree_01/textures/pine_tree_01_twig_nor_gl_1k.jpg",
+      "modeles/pine_tree_01/textures/pine_tree_01_twig_diff_1k.jpg",
+      "modeles/pine_tree_01/textures/pine_tree_01_twig_arm_1k.jpg",
+      "modeles/pine_tree_01/textures/pine_tree_01_trunk_b_nor_gl_1k.jpg",
+      "modeles/pine_tree_01/textures/pine_tree_01_trunk_b_diff_1k.jpg",
+      "modeles/pine_tree_01/textures/pine_tree_01_trunk_b_arm_1k.jpg",
+      "modeles/pine_tree_01/pine_tree_01.bin",
+      "preparation/alpha/pine_tree_01_twig_alpha_1k.png"
+    ]
+  },
+  "modele:tree_small_02": {
+    "source": "Poly Haven",
+    "id": "tree_small_02",
+    "page": "https://polyhaven.com/a/tree_small_02",
+    "auteurs": [
+      "Rico Cilliers"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+      "api": "https://api.polyhaven.com/info/tree_small_02",
+      "politique": "https://polyhaven.com/license",
+      "champ_licence_api": null,
+      "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": [
+      "modeles/tree_small_02/tree_small_02_1k.gltf",
+      "modeles/tree_small_02/textures/tree_small_02_branch_nor_gl_1k.jpg",
+      "modeles/tree_small_02/textures/tree_small_02_branch_diff_1k.jpg",
+      "modeles/tree_small_02/textures/tree_small_02_branch_arm_1k.jpg",
+      "modeles/tree_small_02/textures/tree_small_02_leaves_nor_gl_1k.jpg",
+      "modeles/tree_small_02/textures/tree_small_02_leaves_diff_1k.jpg",
+      "modeles/tree_small_02/textures/tree_small_02_leaves_arm_1k.jpg",
+      "modeles/tree_small_02/textures/tree_small_02_nor_gl_1k.jpg",
+      "modeles/tree_small_02/textures/tree_small_02_diff_1k.jpg",
+      "modeles/tree_small_02/textures/tree_small_02_arm_1k.jpg",
+      "modeles/tree_small_02/tree_small_02.bin",
+      "preparation/alpha/tree_small_02_leaves_alpha_1k.png"
+    ]
+  },
+  "modele:nettle_plant": {
+    "source": "Poly Haven",
+    "id": "nettle_plant",
+    "page": "https://polyhaven.com/a/nettle_plant",
+    "auteurs": [
+      "Rob Tuytel",
+      "Rico Cilliers"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+      "api": "https://api.polyhaven.com/info/nettle_plant",
+      "politique": "https://polyhaven.com/license",
+      "champ_licence_api": null,
+      "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": [
+      "modeles/nettle_plant/nettle_plant_1k.gltf",
+      "modeles/nettle_plant/textures/nettle_plant_arm_1k.jpg",
+      "modeles/nettle_plant/textures/nettle_plant_nor_gl_1k.jpg",
+      "modeles/nettle_plant/textures/nettle_plant_diff_1k.jpg",
+      "modeles/nettle_plant/nettle_plant.bin",
+      "preparation/alpha/nettle_plant_alpha_1k.png"
+    ]
+  },
+  "modele:dandelion_01": {
+    "source": "Poly Haven",
+    "id": "dandelion_01",
+    "page": "https://polyhaven.com/a/dandelion_01",
+    "auteurs": [
+      "Rob Tuytel",
+      "Rico Cilliers"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+      "api": "https://api.polyhaven.com/info/dandelion_01",
+      "politique": "https://polyhaven.com/license",
+      "champ_licence_api": null,
+      "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": [
+      "modeles/dandelion_01/dandelion_01_1k.gltf",
+      "modeles/dandelion_01/dandelion_01.bin",
+      "modeles/dandelion_01/textures/dandelion_01_nor_gl_1k.jpg",
+      "modeles/dandelion_01/textures/dandelion_01_diff_1k.jpg",
+      "modeles/dandelion_01/textures/dandelion_01_arm_1k.jpg",
+      "preparation/alpha/dandelion_01_alpha_1k.png"
+    ]
+  },
+  "modele:boulder_01": {
+    "source": "Poly Haven",
+    "id": "boulder_01",
+    "page": "https://polyhaven.com/a/boulder_01",
+    "auteurs": [
+      "Rico Cilliers"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+      "api": "https://api.polyhaven.com/info/boulder_01",
+      "politique": "https://polyhaven.com/license",
+      "champ_licence_api": null,
+      "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": []
+  },
+  "modele:namaqualand_boulder_02": {
+    "source": "Poly Haven",
+    "id": "namaqualand_boulder_02",
+    "page": "https://polyhaven.com/a/namaqualand_boulder_02",
+    "auteurs": [
+      "Greg Zaal",
+      "Rico Cilliers"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+      "api": "https://api.polyhaven.com/info/namaqualand_boulder_02",
+      "politique": "https://polyhaven.com/license",
+      "champ_licence_api": null,
+      "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": []
+  },
+  "modele:rock_moss_set_01": {
+    "source": "Poly Haven",
+    "id": "rock_moss_set_01",
+    "page": "https://polyhaven.com/a/rock_moss_set_01",
+    "auteurs": [
+      "Kless Gyzen"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+      "api": "https://api.polyhaven.com/info/rock_moss_set_01",
+      "politique": "https://polyhaven.com/license",
+      "champ_licence_api": null,
+      "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": []
+  },
+  "modele:stone_01": {
+    "source": "Poly Haven",
+    "id": "stone_01",
+    "page": "https://polyhaven.com/a/stone_01",
+    "auteurs": [
+      "Dario Barresi",
+      "Rico Cilliers"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+      "api": "https://api.polyhaven.com/info/stone_01",
+      "politique": "https://polyhaven.com/license",
+      "champ_licence_api": null,
+      "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": []
+  },
+  "modele:grass_medium_01": {
+    "source": "Poly Haven",
+    "id": "grass_medium_01",
+    "page": "https://polyhaven.com/a/grass_medium_01",
+    "auteurs": [
+      "Rob Tuytel",
+      "Rico Cilliers"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+      "api": "https://api.polyhaven.com/info/grass_medium_01",
+      "politique": "https://polyhaven.com/license",
+      "champ_licence_api": null,
+      "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": []
+  },
+  "modele:shrub_02": {
+    "source": "Poly Haven",
+    "id": "shrub_02",
+    "page": "https://polyhaven.com/a/shrub_02",
+    "auteurs": [
+      "Rico Cilliers"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+      "api": "https://api.polyhaven.com/info/shrub_02",
+      "politique": "https://polyhaven.com/license",
+      "champ_licence_api": null,
+      "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": []
+  },
+  "modele:fern_02": {
+    "source": "Poly Haven",
+    "id": "fern_02",
+    "page": "https://polyhaven.com/a/fern_02",
+    "auteurs": [
+      "Rob Tuytel",
+      "Rico Cilliers"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+      "api": "https://api.polyhaven.com/info/fern_02",
+      "politique": "https://polyhaven.com/license",
+      "champ_licence_api": null,
+      "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": []
+  },
+  "ciel:coucher_dore": {
+    "source": "Poly Haven",
+    "id": "belfast_sunset_puresky",
+    "page": "https://polyhaven.com/a/belfast_sunset_puresky",
+    "auteurs": [
+      "Greg Zaal",
+      "Dimitrios Savva",
+      "Jarod Guest"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+      "api": "https://api.polyhaven.com/info/belfast_sunset_puresky",
+      "politique": "https://polyhaven.com/license",
+      "champ_licence_api": null,
+      "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": [
+      "ciels/belfast_sunset_puresky_4k.hdr"
+    ]
+  },
+  "ciel:couvert": {
+    "source": "Poly Haven",
+    "id": "kloofendal_overcast_puresky",
+    "page": "https://polyhaven.com/a/kloofendal_overcast_puresky",
+    "auteurs": [
+      "Greg Zaal"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+      "api": "https://api.polyhaven.com/info/kloofendal_overcast_puresky",
+      "politique": "https://polyhaven.com/license",
+      "champ_licence_api": null,
+      "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": [
+      "ciels/couvert_4k.hdr"
+    ]
+  },
+  "texture:sol_foret": {
+    "source": "Poly Haven",
+    "id": "forest_floor",
+    "page": "https://polyhaven.com/a/forest_floor",
+    "auteurs": [
+      "eye-candy.xyz"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+      "api": "https://api.polyhaven.com/info/forest_floor",
+      "politique": "https://polyhaven.com/license",
+      "champ_licence_api": null,
+      "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": [
+      "textures/sol_foret/couleur.jpg",
+      "textures/sol_foret/normale.jpg",
+      "textures/sol_foret/rugosite.jpg",
+      "textures/sol_foret/ao.jpg"
+    ]
+  },
+  "texture:sol_rocheux": {
+    "source": "Poly Haven",
+    "id": "rocky_terrain_02",
+    "page": "https://polyhaven.com/a/rocky_terrain_02",
+    "auteurs": [
+      "Amal Kumar"
+    ],
+    "licence": "CC0 1.0",
+    "verification": {
+      "api": "https://api.polyhaven.com/info/rocky_terrain_02",
+      "politique": "https://polyhaven.com/license",
+      "champ_licence_api": null,
+      "note": "Licence CC0 globale ; pas de champ licence par asset dans info."
+    },
+    "fichiers": [
+      "textures/sol_rocheux/couleur.jpg",
+      "textures/sol_rocheux/normale.jpg",
+      "textures/sol_rocheux/rugosite.jpg",
+      "textures/sol_rocheux/ao.jpg"
+    ]
+  }
+}

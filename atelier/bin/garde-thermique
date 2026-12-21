@@ -1,0 +1,145 @@
+#!/usr/bin/env python3
+"""Garde thermique de l'atelier (service systemd « atelier-garde-thermique », root), installée par l'installeur.
+
+Mesure B6 (08/12/2026) : réglages d'usine (300 W, ventilateur d'usine), la mémoire de la R9700 atteint 92 °C en
+11 minutes de créations enchaînées (la courbe du ventilateur d'usine ne suit que la jonction). Ce service garde la carte
+au frais sans réglage du noyau (le pilotage du ventilateur exige un paramètre de démarrage : il n'est pas utilisé),
+avec un seuil par capteur (la jonction, point chaud de la puce, chauffe normalement bien plus que le bord ; la carte
+annonce ses limites : bord et jonction 110 °C, mémoire 108 °C) :
+  - limite de puissance 260 W au lieu de 300 W ;
+  - capteur « chaud » (bord 80, jonction 95, mémoire 86 °C) : paliers plus prudents toutes les 10 s
+    (245, 230, 210 W, puis fréquence mémoire plafonnée) ; mémoire à 90 °C : dernier palier d'un coup ;
+    retour progressif après 60 s où chaque capteur est sous son seuil « frais » (72, 88, 82 °C) ;
+  - arrêt immédiat des calculs (processus ouvrant /dev/kfd) au-delà du seuil d'arrêt de l'un des capteurs
+    (bord 95, jonction 105, mémoire 96 °C ; toujours au moins 4 °C sous la limite annoncée), consigné dans le journal.
+État lisible par l'atelier : /run/atelier-garde-thermique.json.
+"""
+import glob, json, os, signal, subprocess, time
+
+PALIERS = [(260, 5), (245, 5), (230, 5), (210, 5), (210, 4), (210, 3)]   # (limite W, niveau mémoire max)
+# Seuils par capteur (°C) : capteur hwmon -> (chaud, frais, arrêt). Arrêt ramené à (limite annoncée - 4) si plus bas.
+SEUILS = {"bord": (80, 72, 95), "jonction": (95, 88, 105), "memoire": (86, 82, 96)}
+CAPTEURS = {"bord": 1, "jonction": 2, "memoire": 3}
+URGENCE_MEM = 90
+JOURNAL = "/var/log/atelier-garde-thermique.log"
+ETAT = "/run/atelier-garde-thermique.json"
+
+
+def carte():
+    for p in glob.glob("/sys/bus/pci/devices/*/device"):
+        if open(p).read().strip() == "0x7551":
+            return os.path.dirname(p)
+    best = None
+    for p in glob.glob("/sys/bus/pci/devices/*/mem_info_vram_total"):
+        v = int(open(p).read())
+        if v > 30e9 and (best is None or v > best[0]):
+            best = (v, os.path.dirname(p))
+    return best and best[1]
+
+
+def lire(chemin, defaut=-1):
+    try:
+        return int(open(chemin).read().split()[0])
+    except (OSError, ValueError, IndexError):
+        return defaut
+
+
+def ecrire(chemin, val):
+    try:
+        with open(chemin, "w") as f:
+            f.write(str(val))
+        return True
+    except OSError:
+        return False
+
+
+def journal(msg):
+    with open(JOURNAL, "a") as f:
+        f.write(time.strftime("%Y-%m-%d %H:%M:%S ") + msg + "\n")
+
+
+def appliquer(dev, hw, palier):
+    w, niveau = PALIERS[palier]
+    ecrire(hw + "/power1_cap", max(w * 1_000_000, lire(hw + "/power1_cap_min", 0)))
+    if niveau >= 5:
+        ecrire(dev + "/power_dpm_force_performance_level", "auto")
+    else:
+        ecrire(dev + "/power_dpm_force_performance_level", "manual")
+        ecrire(dev + "/pp_dpm_mclk", " ".join(str(i) for i in range(niveau + 1)))
+
+
+def pids_calcul():
+    out = subprocess.run(["fuser", "/dev/kfd"], capture_output=True, text=True).stdout
+    return [int(p) for p in out.split() if p.strip().isdigit()]
+
+
+def surveiller():
+    dev = None
+    while not dev:                 # carte absente (passage direct vers une VM, pilote pas encore chargé) : attendre
+        dev = carte()
+        hws = glob.glob(dev + "/hwmon/hwmon*") if dev else []
+        if not hws:
+            dev = None
+            time.sleep(10)
+    hw = hws[0]
+    arret = {c: min(s[2], lire(hw + f"/temp{CAPTEURS[c]}_crit", 999_000) // 1000 - 4) for c, s in SEUILS.items()}
+    palier, change, frais_depuis = 0, 0.0, None
+    appliquer(dev, hw, palier)
+    journal(f"démarrage : {os.path.basename(dev)}, limite {PALIERS[0][0]} W ; seuils d'arrêt {arret}")
+    dernier_etat = 0.0
+    while True:
+        if not os.path.exists(hw + "/temp3_input"):        # carte retirée : recommencer la recherche
+            time.sleep(10)
+            return
+        b, j, m = (lire(hw + f"/temp{i}_input") // 1000 for i in (1, 2, 3))
+        t = {"bord": b, "jonction": j, "memoire": m}
+        now = time.time()
+        depasse = [c for c in t if t[c] > arret[c]]
+        chaud = [c for c in t if t[c] >= SEUILS[c][0]]
+        if depasse:
+            pids = pids_calcul()
+            for pid in pids:
+                try:
+                    os.kill(pid, signal.SIGKILL)
+                except ProcessLookupError:
+                    pass
+            journal(f"ARRÊT : bord {b}, jonction {j}, mémoire {m} °C ; seuil dépassé : "
+                    + ", ".join(f"{c} > {arret[c]} °C" for c in depasse) + f" ; calculs arrêtés : {pids}")
+            palier = len(PALIERS) - 1
+            appliquer(dev, hw, palier)
+            change = now
+        elif m >= URGENCE_MEM and palier < len(PALIERS) - 1:
+            palier = len(PALIERS) - 1
+            appliquer(dev, hw, palier)
+            change = now
+            journal(f"urgence : mémoire {m} °C -> palier {palier} {PALIERS[palier]}")
+        elif chaud and palier < len(PALIERS) - 1 and now - change >= 10:
+            palier += 1
+            appliquer(dev, hw, palier)
+            change = now
+            journal(f"chaud ({', '.join(chaud)}) : bord {b}, jonction {j}, mémoire {m} °C -> palier {palier} {PALIERS[palier]}")
+        if all(t[c] <= SEUILS[c][1] for c in t):
+            frais_depuis = frais_depuis or now
+            if palier > 0 and now - frais_depuis >= 60 and now - change >= 60:
+                palier -= 1
+                appliquer(dev, hw, palier)
+                change = now
+                journal(f"refroidi : bord {b}, jonction {j}, mémoire {m} °C -> palier {palier} {PALIERS[palier]}")
+        else:
+            frais_depuis = None
+        if now - dernier_etat >= 5:
+            dernier_etat = now
+            ecrire(ETAT, json.dumps({"bord": b, "jonction": j, "memoire": m, "palier": palier,
+                                     "limite_w": PALIERS[palier][0], "niveau_memoire": PALIERS[palier][1],
+                                     "puissance_w": lire(hw + "/power1_average") // 1_000_000, "temps": int(now),
+                                     "seuils_arret": arret}))
+        time.sleep(2)
+
+
+def main():
+    while True:
+        surveiller()
+
+
+if __name__ == "__main__":
+    main()

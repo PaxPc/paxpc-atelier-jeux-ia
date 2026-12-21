@@ -1,0 +1,15 @@
+# Paquets Ubuntu 26.04 (archive officielle) installés par l'installeur
+curl ca-certificates xdg-user-dirs psmisc openssl
+# ROCm (archive Ubuntu) et compilation
+hipcc libhipblas-dev librocblas-dev librocwmma-dev rocminfo cmake make g++ libssl-dev
+# Python et Node.js (vérification de la syntaxe JavaScript des jeux : node --check)
+python3-venv nodejs
+# son (PipeWire : enregistrement du micro et lecture de la voix)
+pipewire-bin
+# Firefox de vérification (Playwright) : bibliothèques graphiques (présentes sur Ubuntu Bureau, ajoutées par sécurité)
+libxcb-shm0 libxrandr2 libxcomposite1 libxcursor1 libxdamage1 libxi6 libxext6 libxfixes3 libgtk-3-0t64
+libpangocairo-1.0-0 libpango-1.0-0 libatk1.0-0t64 libcairo-gobject2 libcairo2 libgdk-pixbuf-2.0-0 libxrender1
+libfreetype6 libfontconfig1 libgl1-mesa-dri libegl1 libegl-mesa0 libgbm1 libglx-mesa0 libgl1 fonts-dejavu-core
+# générateur 3D : compilation des extensions HIP (CuMesh, FlexGEMM, o-voxel) et correctifs ; en-têtes ROCm inclus par
+# PyTorch (vérifié par dpkg -S sur torch/include : hipblaslt manquait, découvert sur la VM vierge le 15/12)
+python3-dev patch librocprim-dev libhipcub-dev librocthrust-dev libhipsparse-dev libhipsolver-dev libhipblaslt-dev
